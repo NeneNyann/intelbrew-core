@@ -23,8 +23,8 @@ class Llvm < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/llvm-23.1.6-b26bd0e5097a4f44eeeb3c4aa"
-    sha256 cellar: :any, sequoia: "345ae80addcc0b8199b9f3fc86c61cf3d0b4046c53aa73df12157d082bff6017"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/llvm-23.1.6-b730dce254583423859b7d69b"
+    sha256 cellar: :any, sequoia: "853c0bc0eaa38abe238ab828a23bd71ca1bda42bc3ce375aefab11b3a7d77812"
   end
 
   keg_only :provided_by_macos
