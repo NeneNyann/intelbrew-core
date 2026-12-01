@@ -8,8 +8,8 @@ class Automake < Formula
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/automake-1.20-bda8ad79b26fbdf83de264a64"
-    sha256 cellar: :any_skip_relocation, sequoia: "0a38fb5975872c4faa133a14d2927940acfe058b869b8a4ad1da107e12ba2860"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/automake-1.20-b7474fa0713d4ee3a52917815"
+    sha256 cellar: :any_skip_relocation, sequoia: "907e3c57a0da566bdc1d74ae4b1d0fae21cea63681b7ad506e666a6576ae007d"
   end
 
   depends_on "autoconf"
