@@ -9,8 +9,8 @@ class Libunistring < Formula
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libunistring-1.5-b75870bb1fee9301b56200ed3"
-    sha256 cellar: :any, sequoia: "256872e3e1f7e1553479b12f2e2b3c97bbe06f1e69e111576b12754b5b489fc8"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libunistring-1.5-b0d293be5d452fa0ceb1b7a34"
+    sha256 cellar: :any, sequoia: "e75f2b130d6543d5577d00e6cca3f2e91751cae9f69d4198c05a64058bf5f9d0"
   end
 
   deny_network_access!
