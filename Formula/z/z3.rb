@@ -14,8 +14,8 @@ class Z3 < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/z3-5.4.1-b7dc88a1b06f07c6cfbe49c04"
-    sha256 cellar: :any, sequoia: "3c7a3639e4b3f98467802c0c5e1981cd5fab378f6932ab56c16e1e5e6dd39962"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/z3-5.4.1-bc634c411c395d436c8ff2305"
+    sha256 cellar: :any, sequoia: "3d28dd14a762db1d7dce34d4cc2dcb612a17acf7b91754311c6579e12ed07b50"
   end
 
   depends_on "cmake" => :build
