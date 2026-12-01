@@ -11,8 +11,8 @@ class Gettext < Formula
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/gettext-1.0-b12d583824ddc9a8f5f21d534"
-    sha256 cellar: "/usr/local/Cellar", sequoia: "a43f3882dcdc6a032ec0198f72b5694bc16bd20ab5c6e995d667bce8c3ae35ea"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/gettext-1.0-b2763df94b837aa9b1878e5be"
+    sha256 cellar: "/usr/local/Cellar", sequoia: "257e3d62974d4846de9fe454f465efdb498684718803697d6665735f2258075c"
   end
 
   depends_on "json-c" # for spit
