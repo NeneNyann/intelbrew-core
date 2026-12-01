@@ -12,8 +12,8 @@ class Libzip < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libzip-1.12.1-ba6dbdf7bc8cb3cd823fd55c2"
-    sha256 cellar: :any, sequoia: "0d8b11bb5068e466c8d6b72e1470f1633415bc1cff6e986a7b69cfe6ee5ca141"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libzip-1.12.1-b24c191f0ecd679fae3b653c9"
+    sha256 cellar: :any, sequoia: "03d7b6dfd4c994d047d96b5c70c20b7f90d87daafe79d6997c59491a5692fc6d"
   end
 
   depends_on "cmake" => :build
