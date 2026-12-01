@@ -19,8 +19,8 @@ class Gnupg < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/gnupg-2.5.24_1-b66e9d972a59cda79f41e351a"
-    sha256 cellar: "/usr/local/Cellar", sequoia: "9cf910153bc427a9a0ef66a87a9f3f1e829b341816b2edb882b79c2b13cf15aa"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/gnupg-2.5.24_1-b64bc08f6b61f9f4f8a765ec0"
+    sha256 cellar: "/usr/local/Cellar", sequoia: "e76d4d2567a9ea267ffd55ab4b6e9bf19988e39a9b71dc8c5c043d005a4f521e"
   end
 
   depends_on "pkgconf" => :build
