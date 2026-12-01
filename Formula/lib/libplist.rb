@@ -8,8 +8,8 @@ class Libplist < Formula
   head "https://github.com/libimobiledevice/libplist.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libplist-2.8.1-b306bee5a839484fdb2c901fc"
-    sha256 cellar: :any, sequoia: "f897b74337feac807d58a7d47baa7a20de078ae7228b9ec906747868f15b94b0"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libplist-2.8.1-b58f773d38ff5eafdd09d7fbb"
+    sha256 cellar: :any, sequoia: "d79af93d5e4b57ae8c680c42fcfe9aee338db704f05634f855359325019aad91"
   end
 
   depends_on "autoconf" => :build
