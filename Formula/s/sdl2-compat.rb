@@ -8,8 +8,8 @@ class Sdl2Compat < Formula
   head "https://github.com/libsdl-org/sdl2-compat.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/sdl2-compat-2.32.74-b25587a4258b077b668d2c8e9"
-    sha256 cellar: :any, sequoia: "25b0d363a9992bf6185bb26b9ab7112bfaddb0c8bdc45763396a02c8ecbd5ff0"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/sdl2-compat-2.32.74-bb95b27a22d9086779bc700d6"
+    sha256 cellar: :any, sequoia: "da2f568a9c41b4a875b073ee80745c61dcdd919ffbdc42adce49aee81d047470"
   end
 
   depends_on "cmake" => :build
