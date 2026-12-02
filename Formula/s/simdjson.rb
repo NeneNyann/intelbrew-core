@@ -8,8 +8,8 @@ class Simdjson < Formula
   head "https://github.com/simdjson/simdjson.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/simdjson-5.3.0-bcf36b9469963a1192fa0b639"
-    sha256 cellar: :any, sequoia: "5ca7775afb9a2aea1c30a5c837552122f3f2a5fc6112b8a06173136681612deb"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/simdjson-5.3.0-bd0e0ecef79e6e23f01da92b3"
+    sha256 cellar: :any, sequoia: "8be1e5661b88f0e05049171e167525d797a14c99437f884def6576ebca78b427"
   end
 
   depends_on "cmake" => :build
