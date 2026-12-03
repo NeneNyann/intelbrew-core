@@ -15,8 +15,8 @@ class Libuv < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libuv-1.53.0-b001b5540f36c45b9a264885b"
-    sha256 cellar: :any, sequoia: "27acb98174ca8154cbb1a6ede238fce05f3b07d2fd5cd76bd866e631d5816aa5"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libuv-1.53.0-b55f257e3690db3e0ed62f293"
+    sha256 cellar: :any, sequoia: "d59313b50700089a675b4af90289d6d3dacf18b37826963b9507ec1c5714334d"
   end
 
   depends_on "cmake" => :build
