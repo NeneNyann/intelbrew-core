@@ -1,8 +1,8 @@
 class Libffi < Formula
   desc "Portable Foreign Function Interface library"
   homepage "https://sourceware.org/libffi/"
-  url "https://github.com/libffi/libffi/releases/download/v3.8.2/libffi-3.8.2.tar.gz"
-  sha256 "a699fda2b090c4b46cb79cf60c4dacfce480eb05742c0de66acf3af174a47f92"
+  url "https://github.com/libffi/libffi/releases/download/v3.8.3/libffi-3.8.3.tar.gz"
+  sha256 "ec4eced49619165c5a18a66b00a0a501250e74eb1b0e7b6547c8beabf95a98e2"
   license "MIT"
   compatibility_version 1
 
@@ -12,8 +12,12 @@ class Libffi < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libffi-3.8.2-b6bf2241d3ddc1629ab8141b8"
-    sha256 cellar: :any, sequoia: "4fd36416e6e34bf605f9a07b87d7f0f70eabc10f858e2b71e8cfcad410b89474"
+    manifest_sha256 "1b075931659cc5012641b3aba56046836e532b4080edbe692049eed97d34fb2b"
+    sha256 cellar: :any, arm64_golden_gate: "4204300c0da4b37f954dae5b9758a9ed130669d03c9dfbca6ff9326e0fee22eb"
+    sha256 cellar: :any, arm64_tahoe:       "6d7501c8356dd3d2adbe7415e76c62a8a17b164d9a865a3e4012f91694c0b6a4"
+    sha256 cellar: :any, arm64_sequoia:     "431e90ee6a5321dbfe5ef4080a95cde6d2dbfa848799a35c0f1ccff2a2f5242e"
+    sha256 cellar: :any, arm64_linux:       "ac2a53bbc849d1f1cb290e335294dcc1fe3c643070d31d202de51fd65dadf367"
+    sha256 cellar: :any, x86_64_linux:      "9d07d36474c86dff6294f97117eca1af4d8bc97cdf4e9480a7f8f0e8cca6a39c"
   end
 
   head do

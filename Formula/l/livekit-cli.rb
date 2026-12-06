@@ -1,8 +1,8 @@
 class LivekitCli < Formula
   desc "Command-line interface to LiveKit"
   homepage "https://livekit.io"
-  url "https://github.com/livekit/livekit-cli/archive/refs/tags/v2.20.1.tar.gz"
-  sha256 "87ef9b068bda914e11bc942e670e74e3d129aadfcc3d01c543d8974c13923cfb"
+  url "https://github.com/livekit/livekit-cli/archive/refs/tags/v2.20.2.tar.gz"
+  sha256 "6ee27198b12dac9ae8e782eb17491b5c192aacfe5c6ec651927030ea8ee44bf1"
   license "Apache-2.0"
   head "https://github.com/livekit/livekit-cli.git", branch: "main"
 
@@ -12,12 +12,13 @@ class LivekitCli < Formula
   end
 
   bottle do
-    manifest_sha256 "fff84ddc47bb5091086bd6df605cc0de6fa6963f646ee686023062eb551b2644"
-    sha256 cellar: :any, arm64_golden_gate: "30b6caf77c8cdc483fc1e4b2fe40e09b1de867a56279d1c36c668595db2a5a2b"
-    sha256 cellar: :any, arm64_tahoe:       "dc21cc76c2320914b208b82ff180a4c5d6dbc6222d2287a3dfd5838b3e08864b"
-    sha256 cellar: :any, arm64_sequoia:     "bdf435003b8cafbd4b977ea333761f0bd3a65ccb77b0c8064e13b16fffef7286"
-    sha256 cellar: :any, arm64_linux:       "8107e7b83afb001cb733142ab3c4201cc17c026e6384ebd032809a9de8bec289"
-    sha256 cellar: :any, x86_64_linux:      "637908f0a272cb486028bd314f4cdfe1e0cda07b255f2fbd1cf31fcbdeef8dee"
+    rebuild 1
+    manifest_sha256 "172bdc30b5535e2f6906c502bb3483d223ecb25d85ba7c59e9e2115b8737deb3"
+    sha256 cellar: :any, arm64_golden_gate: "2379545a0b270b0528030fce20e4c2228f8d83f66adfb69ce051937f79668bcd"
+    sha256 cellar: :any, arm64_tahoe:       "b602593f89f6bc1ef69e769b27b03192711ef11735165f3dd2aae5b889683e19"
+    sha256 cellar: :any, arm64_sequoia:     "6238aebf56d701aa95f9086c65be580e3530008884487ac738075413ceb9a4fc"
+    sha256 cellar: :any, arm64_linux:       "0c01adaf2f56df96b3e204d61137ac5a614ccba68eaf297965802fedf7b965b2"
+    sha256 cellar: :any, x86_64_linux:      "43753b74549454ca3c435128a3641aa510e19f622088e0c5bd0048b8d60c3044"
   end
 
   depends_on "go" => :build
@@ -33,8 +34,6 @@ class LivekitCli < Formula
   def install
     ENV["CGO_ENABLED"] = "1"
     system "go", "build", *std_go_args(tags: "portaudio_system", output: bin/"lk"), "./cmd/lk"
-
-    bin.install_symlink "lk" => "livekit-cli"
 
     bash_completion.install "autocomplete/bash_autocomplete" => "lk"
     zsh_completion.install "autocomplete/zsh_autocomplete" => "_lk"

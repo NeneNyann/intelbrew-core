@@ -18,8 +18,13 @@ class Sqlite < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/sqlite-3.54.1-b7160ab26906b61b9dcb8e680"
-    sha256 cellar: :any, sequoia: "46643cbfca40067a0848ef0d77cd4c437db7dd1cf01372e0c6c25b8130bd1428"
+    rebuild 1
+    manifest_sha256 "0c4591315cebaeb3c6b843a65a4801297a2d28a60f6fe2f77e4b0c4142948e05"
+    sha256 cellar: :any, arm64_golden_gate: "bdb409d92f3f3676b9eb082e06fd699f3e2ecab00d0f0728d77cb898afa5a18e"
+    sha256 cellar: :any, arm64_tahoe:       "58d002589fa7704cdd0a962f2d6569cc3685c1c9ce5e91a465429b5e45f521b4"
+    sha256 cellar: :any, arm64_sequoia:     "fc35a547433ca408eec60cd969b0d7675669b9c01c7e1260fc90060571fafeac"
+    sha256 cellar: :any, arm64_linux:       "d10f4d5d20625272d44f1a962550b4cfddeffadde1eed503f8c3d2f2064122ef"
+    sha256 cellar: :any, x86_64_linux:      "d89991c94f235a5b4721f857843d0efc425ce5c4d74fb7239873998584a87e7d"
   end
 
   keg_only :provided_by_macos
@@ -33,6 +38,9 @@ class Sqlite < Formula
   deny_network_access!
 
   def install
+    # Remove unused zlib linkage from libsqlite
+    ENV.append "LDFLAGS", "-Wl,-dead_strip_dylibs" if OS.mac?
+
     # Default value of MAX_VARIABLE_NUMBER is 999 which is too low for many
     # applications. Set to 250000 (Same value used in Debian and Ubuntu).
     ENV.append "CPPFLAGS", %w[
@@ -53,6 +61,7 @@ class Sqlite < Formula
     ].join(" ")
 
     args = [
+      "--disable-static-shell",
       "--enable-readline",
       "--disable-editline",
       "--enable-session",

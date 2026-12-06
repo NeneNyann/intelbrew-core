@@ -3,18 +3,18 @@ class Skillspector < Formula
 
   desc "Security scanner for AI agent skills"
   homepage "https://github.com/NVIDIA/SkillSpector"
-  url "https://github.com/NVIDIA/SkillSpector/archive/refs/tags/v2.13.7.tar.gz"
-  sha256 "786da6285fe40accaed7e1aaec10671c4eb1b379779a31043e3c0d455f2f2f3a"
+  url "https://github.com/NVIDIA/SkillSpector/archive/refs/tags/v2.13.9.tar.gz"
+  sha256 "a0fed86c066b34deadb45066499c749fae0f740d0fe5e3d6226cbdcbc9bbc544"
   license "Apache-2.0"
   head "https://github.com/NVIDIA/SkillSpector.git", branch: "main"
 
   bottle do
-    manifest_sha256 "e1e56ece1143b2d977e4773438633abbf573d7172ce9b4c1c36d082431a8592e"
-    sha256 cellar: :any, arm64_golden_gate: "36e3b48a0b26a0d836b29f93d990ea70f163dadae2ad9128809e62a6cff052c8"
-    sha256 cellar: :any, arm64_tahoe:       "e3b098f2fad7efa49271c0fe18160b73a4bf29ade0628fa701955202f5c4ed1b"
-    sha256 cellar: :any, arm64_sequoia:     "24d81b4497273bb8e3b7b2b596407a9b6f9cb1acc2391ab2ecee031cf1789936"
-    sha256 cellar: :any, arm64_linux:       "7b1927413bc92df30f14ecac8f073eff085ea7c5bd4539b8c75276b91a907902"
-    sha256 cellar: :any, x86_64_linux:      "dc859f9d1db70e11da0de4cf288c518ad319922f8147d42547279f131754a135"
+    manifest_sha256 "90a28c6f7d5ba688ea4cae00976a308443510b9339557e570c3c41ad0c9ba8ee"
+    sha256 cellar: :any, arm64_golden_gate: "67cd970ba4b56f65dd75880a920a37c2b9a2f8b576e18076e5cb5116668185e0"
+    sha256 cellar: :any, arm64_tahoe:       "d91f0051374f5476fe8197523e2fa59c4f7fcd349e14e63d38dd44e7cace2f54"
+    sha256 cellar: :any, arm64_sequoia:     "318dd97b250cc50ba1a9ce69edc33dca90ab1d415b5ed837b1f5c45e6fe16016"
+    sha256 cellar: :any, arm64_linux:       "e4eee3914489e52988e1c0c7c6b3561d088fca7717ebe295c75d91200e9daab3"
+    sha256 cellar: :any, x86_64_linux:      "94a874047412fcf2e0a318095c80335db5647bed0c25d928bf68a7c7b5730c45"
   end
 
   depends_on "pkgconf" => :build
@@ -37,8 +37,8 @@ class Skillspector < Formula
   end
 
   resource "anthropic" do
-    url "https://files.pythonhosted.org/packages/26/05/fdf767b3da8fc8e2d78eef15c98a5ead03be2753b4e9cfcda58f0995f0b0/anthropic-2.12.0.tar.gz"
-    sha256 "571e6d250bcd6bbaf5fd5f3c764b8e11af9901ad2e44b025f8e773c6cc7a7173"
+    url "https://files.pythonhosted.org/packages/e1/59/01a1d6c753dad07b2f977e39002f6ada598f3b677dbfdc1f2c8606b5118a/anthropic-2.16.0.tar.gz"
+    sha256 "c6386ded247ae56db35e34a3d828229cf07847934f1cbdc7dbb696b2944b4510"
   end
 
   resource "anyio" do
@@ -47,13 +47,13 @@ class Skillspector < Formula
   end
 
   resource "boto3" do
-    url "https://files.pythonhosted.org/packages/24/43/993eec3594eab145ec751af0ef1dadbad0beb01b304b99d7ed0b68c31a71/boto3-1.44.9.tar.gz"
-    sha256 "da4199076833547445a7181e38e833f476808142df95084b2b46c8b2a107aa66"
+    url "https://files.pythonhosted.org/packages/32/20/88578d1af4a43f0f7af294b7acc5950659331389b0e80bff675f89672623/boto3-1.44.18.tar.gz"
+    sha256 "232b51762ec4dc19e3d309f06494b5107101fd487aac9a976f7dfab2a2277304"
   end
 
   resource "botocore" do
-    url "https://files.pythonhosted.org/packages/04/10/cf5cb95dee4b956eb785e5225aa47054872bbcf263241e926fa796c388ce/botocore-1.44.9.tar.gz"
-    sha256 "1f783e0b31f0053f41f4239b7a7e2e73957f25cdc6b2f45d113f1b575a4db10b"
+    url "https://files.pythonhosted.org/packages/02/4c/8b1727b2f2ca0de756e4c5c74093a6cf782658179891087af959737cd252/botocore-1.44.18.tar.gz"
+    sha256 "c78f0a2346b4700d77702530d04c1fed525ef0bb9723218eb8a7cfeae07b6b28"
   end
 
   resource "charset-normalizer" do
@@ -77,8 +77,8 @@ class Skillspector < Formula
   end
 
   resource "google-auth" do
-    url "https://files.pythonhosted.org/packages/35/0e/e8125c650f126f8703feabca892277f258af7c761fd93f7d51a404e56d75/google_auth-2.63.1.tar.gz"
-    sha256 "f69f387dba9abe536fec87483a749485f2ef0c81bfa79f609d9873e57054a1a5"
+    url "https://files.pythonhosted.org/packages/71/ad/e555c57b05c7797cefe088fbde63a13020ace81879b7bd7611c2864363b8/google_auth-2.63.2.tar.gz"
+    sha256 "e9617f32e8483af38e8b01391ad0757b82d4b6208622c029285dbc3b050141c4"
   end
 
   resource "h11" do
@@ -92,18 +92,18 @@ class Skillspector < Formula
   end
 
   resource "httpcore2" do
-    url "https://files.pythonhosted.org/packages/92/9d/df40b41f7db0370f82019820709244e7b660c52aa3da3c9e5c4e8141f6e6/httpcore2-2.16.2.tar.gz"
-    sha256 "6c519d0f7b44f7269fa9bbb4d2763db395a4a2370f046d8e8e0a4b38227815d2"
+    url "https://files.pythonhosted.org/packages/ae/c2/5ceabefc58023fb8d40d16f35e389d6ce1f0641e07852e20b10a17723ada/httpcore2-2.17.0.tar.gz"
+    sha256 "cf652b1f8e892ada4ab189b395c444ca3afbea4cb9a05f9a8359431228c0d040"
   end
 
   resource "httpx" do
-    url "https://files.pythonhosted.org/packages/b1/df/48c586a5fe32a0f01324ee087459e112ebb7224f646c0b5023f5e79e9956/httpx-0.28.1.tar.gz"
-    sha256 "75e98c5f16b0f35b567856f597f06ff2270a374470a5c2392242528e3e3e42fc"
+    url "https://files.pythonhosted.org/packages/9a/d5/b4d2c4d397b7c0222635cd069098f232fb5cba31f6749e77b339e263b52c/httpx-0.29.0.tar.gz"
+    sha256 "700928ee6c1f4213795e67c47eba8f8553639069fea89199f71d654e38edc593"
   end
 
   resource "httpx2" do
-    url "https://files.pythonhosted.org/packages/1c/77/6515121dc5ac3c743ad1bff5afe635bcd1a3f23cc40db3c5c89f7d02917d/httpx2-2.16.2.tar.gz"
-    sha256 "748b615678f07d8e3b183efe81ad13b655ca88bfc56ce4589219b2d442860574"
+    url "https://files.pythonhosted.org/packages/65/39/26097287d6ff579ce0e74e5d2e0559bc38cbfe193aa6b816d922ae8ec4c2/httpx2-2.17.0.tar.gz"
+    sha256 "807d9eb393c8d8c20accf33a6a596343dfda6c7cdbcb972ed4163c900dcdf89f"
   end
 
   resource "idna" do
@@ -132,8 +132,8 @@ class Skillspector < Formula
   end
 
   resource "langchain-anthropic" do
-    url "https://files.pythonhosted.org/packages/cc/67/55c6fdcd7d569327cf0ff0687c510afa1d2ed790e58bf34cece4a039f56d/langchain_anthropic-1.7.12.tar.gz"
-    sha256 "63a330696a06e44b5c347dcd9cafb52dbf9acd840c447cd0ec8298518e3b9d3e"
+    url "https://files.pythonhosted.org/packages/52/27/06778a10338d75053df77207e3e2a0d2e218c07b41a441d23f842ffac86e/langchain_anthropic-1.7.13.tar.gz"
+    sha256 "c0d243b46ba5ff1c8db5b013752aaf213d003322b7e0fd2d3db829f2da8dd802"
   end
 
   resource "langchain-aws" do
@@ -142,8 +142,8 @@ class Skillspector < Formula
   end
 
   resource "langchain-core" do
-    url "https://files.pythonhosted.org/packages/75/ba/281e953ec491deda5c9ef8633b47647c41836c6b6fe1395e9d99567dbb44/langchain_core-1.8.4.tar.gz"
-    sha256 "af8976d6df0b3338dc7c830ebf1c505c0fc05a0e3eb564f4901ed7546a418ab6"
+    url "https://files.pythonhosted.org/packages/8d/6c/467e7f073aa29d8b9338f699545b8618ec6fd221ec838711dea902455246/langchain_core-1.8.5.tar.gz"
+    sha256 "f0391367c1058ccec34dc248238415d8fccfa42db1727b937357888ff1da75cb"
   end
 
   resource "langchain-openai" do
@@ -157,8 +157,8 @@ class Skillspector < Formula
   end
 
   resource "langgraph" do
-    url "https://files.pythonhosted.org/packages/dd/78/cfe1c6601ae7f6c95c29faae1f884b7eaa5eb1ae624d2d89f4b57ac91dfb/langgraph-1.2.24.tar.gz"
-    sha256 "86b0dd611b7201cb393da2de0e064029c1bef520f11a5e6ee04be53c2a815bc7"
+    url "https://files.pythonhosted.org/packages/ce/4a/50117deccec1d56aad4019c623b809083ea0c39aa45e43741e3c42d6d2a0/langgraph-1.2.25.tar.gz"
+    sha256 "7bc29df1258c46fb4d55dcfa0f9fb5aae4753741569ba8843ac74c1d21e1b119"
   end
 
   resource "langgraph-checkpoint" do
@@ -177,8 +177,8 @@ class Skillspector < Formula
   end
 
   resource "langsmith" do
-    url "https://files.pythonhosted.org/packages/e9/d0/48f803bba3f2032739095779977f38771a350d0b527d44de2ddb0ce067ca/langsmith-0.16.0.tar.gz"
-    sha256 "8111f149c720bc838ee16104d9eec59fe9379d67015dbce00b4fd2dcd910ca69"
+    url "https://files.pythonhosted.org/packages/a8/25/a8c6bb6d8b8523cc86d2ab54ab8c467598ad4d0463e85636e1b6659eab71/langsmith-0.16.6.tar.gz"
+    sha256 "428b40a98cf1dabf35e5d5cd6269bf5fe7058a0bcb9d2af477e5d4f8f84636b6"
   end
 
   resource "markdown-it-py" do
@@ -192,13 +192,13 @@ class Skillspector < Formula
   end
 
   resource "openai" do
-    url "https://files.pythonhosted.org/packages/90/b2/97780581dab39384d1de4bc15f1f6cbaff26ce965a46c23a10bd948b71a8/openai-3.57.0.tar.gz"
-    sha256 "5a0a89d6a542efc85e2a8cec701ca9265b795d578c777828e10fafdf80e333b6"
+    url "https://files.pythonhosted.org/packages/a3/f9/8cd6cb229260dd80be128079f27c705ffe2e828cad446b73d3b72b3da942/openai-3.63.0.tar.gz"
+    sha256 "d97e2cc745641c855140205671aea7b5d262219764340916ee4d96b94c806ce4"
   end
 
   resource "opentelemetry-api" do
-    url "https://files.pythonhosted.org/packages/19/14/cf3a6b6448849656e1e5f4e2101f3988dc6789724050096aba1bc5ccf592/opentelemetry_api-1.45.2.tar.gz"
-    sha256 "d7b0008e21e5fd61cbe7a7f34ca3b6905a78ab677d9bc395e299359c75cda6b4"
+    url "https://files.pythonhosted.org/packages/c1/6f/232335085d0f5b1fd61fcbae1099a2d433ac4d0e5ab5f8423a1a9861a8d8/opentelemetry_api-1.45.3.tar.gz"
+    sha256 "3b8b2769fffe5118a310c93639da9c02cbbcfde488866c721b0e7bc0d67a4ab5"
   end
 
   resource "orjson" do
@@ -212,8 +212,8 @@ class Skillspector < Formula
   end
 
   resource "packaging" do
-    url "https://files.pythonhosted.org/packages/7d/fa/3944b40b07da9ce895c0e6303a5ab7d53da063554f534556b134a54d6093/packaging-26.3.tar.gz"
-    sha256 "94edc256424af38762eb31306eed28beb9f0efc50a8837492c9d6fd6004aed79"
+    url "https://files.pythonhosted.org/packages/c3/75/ffb1dc0ed12352139fb4ca0e3fde4325a23e3d0f3f40efe89717bc4f557b/packaging-26.4.tar.gz"
+    sha256 "c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a"
   end
 
   resource "pyasn1" do
@@ -269,6 +269,11 @@ class Skillspector < Formula
   resource "s3transfer" do
     url "https://files.pythonhosted.org/packages/49/c5/0a5ce655109cb96b8dfad36908a4e108d15f5dc2eff8fbc3146c4312e704/s3transfer-0.19.3.tar.gz"
     sha256 "8326acc3d056d7f7b8a37110c7d2aea41f67e83f6ae79cd3b5fbcca34c726406"
+  end
+
+  resource "semver" do
+    url "https://files.pythonhosted.org/packages/00/72/8b815ec1af19017aa9eacebb242715017d9950490a43319087af7758b19d/semver-3.2.0.tar.gz"
+    sha256 "adf2c822d2d8908a1dce0121da7da6511851fbd33080e61da8d2ba1e0677e8f3"
   end
 
   resource "shellingham" do
@@ -332,8 +337,8 @@ class Skillspector < Formula
   end
 
   resource "uuid-utils" do
-    url "https://files.pythonhosted.org/packages/f1/0f/cd9b3e495e514441e9af3a42c5c63436aee620f61412cafcce67e259228b/uuid_utils-0.19.0.tar.gz"
-    sha256 "4b2996bb9d12da9b62f6f4c64a066b26926fa75dbe47b4f8e309e24e187abf1d"
+    url "https://files.pythonhosted.org/packages/17/3a/f84d9705d5023f2ac6006c57d35063e727e21ba12ce108a545e179965718/uuid_utils-0.20.0.tar.gz"
+    sha256 "754182d6fddcf2fca3ee4c9172c8f36a8b1ea42c0a17528c51cfeb2233afdfc1"
   end
 
   resource "websockets" do

@@ -1,8 +1,8 @@
 class Opencode < Formula
   desc "AI coding agent, built for the terminal"
   homepage "https://opencode.ai"
-  url "https://github.com/anomalyco/opencode/archive/refs/tags/v2.4.3.tar.gz"
-  sha256 "d91c6b946249011ba86a93442daf0b4ffff7da2bb88d0260df265acc172e8c14"
+  url "https://github.com/anomalyco/opencode/archive/refs/tags/v2.4.5.tar.gz"
+  sha256 "053bcf461a4a9e9fdaa61a78e3b184689da1dbf91bded696b6dc29cd4843a20f"
   license "MIT"
 
   livecheck do
@@ -12,12 +12,12 @@ class Opencode < Formula
   end
 
   bottle do
-    manifest_sha256 "a259ad1ee7195390cfeba7eadd5d338f7ca1bf9c4cc382b755a5a184d6f07e15"
-    sha256 arm64_golden_gate: "322f91c7c6e434203d7ec73a75e860cd0f9ef3050f722c2e77cfe3c8f9b0a318"
-    sha256 arm64_tahoe:       "37c36bd3e05847bcf5677475021b3c96ced9d633984edf49c90ae7c07d10cdd3"
-    sha256 arm64_sequoia:     "d3e9a62dd9ab3fcce7089f54bfc33233fe98bbe96dbe756d12c0cb1da1c2366b"
-    sha256 arm64_linux:       "c2d03e86f7755c2f45873fbe8f1f1fb50a8f43cc68d13f7ff29674cd7d8d8138"
-    sha256 x86_64_linux:      "7736350d486c518248cd5c265199bb65c9d519ecadd98274c01525a5ee7b8295"
+    manifest_sha256 "816db68509ea1baa8bbf5f26ef153af8f977dc8d6fe9804c8a5dc8163458b4ec"
+    sha256 arm64_golden_gate: "9ad2ddeeac239f579cdf081766e6d8c92a6825b3ee5bea6970b2ab8cf5ace642"
+    sha256 arm64_tahoe:       "91ae003b064287ad33d001d7ea4a5582d533c4044340cd79736acc79bb560f8b"
+    sha256 arm64_sequoia:     "720c12fe4ac23b80e56f91274d92edef150f64f392ec91dec99e1e1290a57e63"
+    sha256 arm64_linux:       "19559159034129502081962b1f3c7c573090c0156b33e32fa411e6231c331745"
+    sha256 x86_64_linux:      "a71ab990ffab2338e38fad643c34e8435206b902c8bef4cff8030756dfaf703b"
   end
 
   depends_on "bun" => :build
@@ -63,7 +63,7 @@ class Opencode < Formula
     system "cargo", "install", *std_cargo_args(path: "packages/process-daemon", root: buildpath/"opencode-pty")
 
     cd "packages/cli" do
-      system "bun", "--bun", "./script/build.ts", "--single", "--skip-install"
+      system "bun", "--bun", "./script/build.ts", "--single", "--skip-install", "--skip-ripgrep"
       bin.install Pathname.pwd.glob("dist/cli-*/bin/opencode").first
     end
 

@@ -1,8 +1,8 @@
 class Oxen < Formula
   desc "Data VCS for structured and unstructured machine learning datasets"
   homepage "https://www.oxen.ai/", browsed: "2026-10-12"
-  url "https://github.com/Oxen-AI/Oxen/archive/refs/tags/v0.69.0.tar.gz"
-  sha256 "1fad231f6204683e517bd44cbc0c9b393ebe35802b4a27324e4460cc1e5fa41b"
+  url "https://github.com/Oxen-AI/Oxen/archive/refs/tags/v0.70.1.tar.gz"
+  sha256 "e948d5b7680fa1c0b813ca6fc0993479f72076a44c1c78f53976bdd46fada166"
   license "Apache-2.0"
   head "https://github.com/Oxen-AI/Oxen.git", branch: "main"
 
@@ -17,12 +17,12 @@ class Oxen < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "d2d1c7ca630762373415a2c6f0b3943467fa848afd2dbdee5063aeec9369d1e2"
-    sha256 cellar: :any, arm64_golden_gate: "3bdb19db6b134a8819999eb2e1a0095e36770b8ca2d26c1b25925dbc9ad4aedd"
-    sha256 cellar: :any, arm64_tahoe:       "cd4a5ea52548fe389d737892bdfbb45b7f020f2abbed6cde0e29812452009b45"
-    sha256 cellar: :any, arm64_sequoia:     "c027e4eb6ec383f1377d6bb4678dc1f6ad0171b28444533b89bea8e126e5d2da"
-    sha256 cellar: :any, arm64_linux:       "a0aafbb1ea4d90b27ff79b2808916ee96a225dd35f63c4b8ba537e2fb7e6ad59"
-    sha256 cellar: :any, x86_64_linux:      "da56a0f9d15bdf361b24246527ff248719d7217a90d2d5373e77e5fe372524cf"
+    manifest_sha256 "3b91f80f4a04ed59639c65eb59679c9d8851f9f0e72d6f8ca469e46744645c7a"
+    sha256 cellar: :any, arm64_golden_gate: "64dfddf8f6eeddebea50117344d7851fd0457f8eea4ae37df5d32977a25b8d41"
+    sha256 cellar: :any, arm64_tahoe:       "5bcfd2a45871e7efddf5818146a6968a14d28a4a6e85184d990bafe0d8944e7b"
+    sha256 cellar: :any, arm64_sequoia:     "db821e6c2a195e242ab9afdb3aca9687f21e28cc6a732df9a7345198ff0587eb"
+    sha256 cellar: :any, arm64_linux:       "20450340d73b8219f60edc7658c162d2323251c10dcdbedeb747ee2a3e7410c6"
+    sha256 cellar: :any, x86_64_linux:      "5c7dd795f36a795f8c453feadf5f1a8354e3c81463ba72e317dbce9125f1985e"
   end
 
   depends_on "cmake" => :build # for libz-ng-sys

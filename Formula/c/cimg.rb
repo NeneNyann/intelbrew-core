@@ -1,8 +1,8 @@
 class Cimg < Formula
   desc "C++ toolkit for image processing"
   homepage "https://cimg.eu/"
-  url "https://cimg.eu/files/CImg_4.0.8.zip"
-  sha256 "ac19142becada361283b18b27f6eaf49b121e857224117d52c214d1650e53b92"
+  url "https://cimg.eu/files/CImg_4.1.1.zip"
+  sha256 "8205d7c4dbb859cdc88bfcfb99d740f1bccc447cd2bc925a49b00a52790c3944"
   license "CECILL-2.0"
   compatibility_version 1
 
@@ -12,8 +12,8 @@ class Cimg < Formula
   end
 
   bottle do
-    manifest_sha256 "9b5dedc4232c27aad65155b304164daeb2dc47b84965ce530701fddfff381406"
-    sha256 cellar: :any_skip_relocation, all: "062e0ee6c28da0a74dcfc1e2407844ca62c17e6c6dd2c7f34c6b023af02541a4"
+    manifest_sha256 "df4e836dbb7b6bd07d590ee84a8d6ed205c650f486afa5b1a084945e324503b8"
+    sha256 cellar: :any_skip_relocation, all: "1f42cc8334bcbee79b01b857652df6e0fe0054e51319cb80dfa2590327256a21"
   end
 
   deny_network_access!

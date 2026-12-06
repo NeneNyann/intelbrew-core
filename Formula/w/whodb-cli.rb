@@ -4,12 +4,12 @@ class WhodbCli < Formula
   license "Apache-2.0"
 
   stable do
-    url "https://github.com/clidey/whodb/archive/refs/tags/0.139.0.tar.gz"
-    sha256 "ae7dbf583abe552caf83b1e535f3a3b753d9fdc062a537c76fe69864b86cf186"
+    url "https://github.com/clidey/whodb/archive/refs/tags/0.142.0.tar.gz"
+    sha256 "5243a4fd7523a9a6ec03fa8fe293bb6029b6ff4cb05c3f992fe5ddebc0178f57"
 
     resource "baml" do
-      url "https://github.com/BoundaryML/baml/archive/refs/tags/0.226.2.tar.gz"
-      sha256 "09aa8182dd9bb674a6aa78733052b35720c2d9c763422e579fcd2b846f3e26b9"
+      url "https://github.com/BoundaryML/baml/archive/refs/tags/0.226.3.tar.gz"
+      sha256 "49e6863ba52eaacd8dbc08997e977923489940a97e23930c8802edb569476fcb"
 
       livecheck do
         url "https://raw.githubusercontent.com/clidey/whodb/#{LATEST_VERSION}/core/go.mod"
@@ -24,12 +24,12 @@ class WhodbCli < Formula
   end
 
   bottle do
-    manifest_sha256 "a9a4adc13fba769264b9b29515ad644055c07996fea97d33f36e2c436fe871f6"
-    sha256 cellar: :any, arm64_golden_gate: "4e8ffb6940e4967f97a4861fac7650fae1c1aad58faf6806ca60c205d99e8342"
-    sha256 cellar: :any, arm64_tahoe:       "6318d3a3f41867b0c98631ac21c8193f70bc5c0167adf78e66e33a5c0412ee39"
-    sha256 cellar: :any, arm64_sequoia:     "24168db3b776a5ea739185e86483fbfdc6f89dfcb25f8f27878586fb2f576544"
-    sha256 cellar: :any, arm64_linux:       "fc69cd0d1301bce4d491dca216023c8de48cb45b8b0f951aae5dd4bf0704766f"
-    sha256 cellar: :any, x86_64_linux:      "df80b9715e5587a9a07c7c2410d6eec3b1f35003cfc62402d662c2cac68221a9"
+    manifest_sha256 "009bb593c478b3cc9d12b3ed6afbaa0b8fdc61916f658de1131b7b51c9487d80"
+    sha256 cellar: :any, arm64_golden_gate: "3c82c98737fa2fcc8f0ea596f037fe3f84693d1a102fe6478bfdc5222af66078"
+    sha256 cellar: :any, arm64_tahoe:       "3975a3c8b22ea7bea4efb50dd8ff5bef3d4156823712aed7b7aa07f9099efdbf"
+    sha256 cellar: :any, arm64_sequoia:     "e1fcd167cc4c1f8d83d6927ef3bab4526b51a3ca0957cb9eea7aaa0e34935e5b"
+    sha256 cellar: :any, arm64_linux:       "53a3baa48f09e6a1327168c9c77556a0d934a54caaea969295919e9d58c799c1"
+    sha256 cellar: :any, x86_64_linux:      "1203ac1b5e7c88b6859a93b313c32c48ee4dd4217879cd7b38cedd910ba2ee91"
   end
 
   head do

@@ -1,8 +1,8 @@
 class PhraseCli < Formula
   desc "Tool to interact with the Phrase API"
   homepage "https://phrase.com/"
-  url "https://github.com/phrase/phrase-cli/archive/refs/tags/2.78.0.tar.gz"
-  sha256 "57f739d42c16026a288ab9d0a752d59a552bf42af01e56e69e0c7e1ba70e109a"
+  url "https://github.com/phrase/phrase-cli/archive/refs/tags/2.80.0.tar.gz"
+  sha256 "01f7546efdf876b1bc334c361d338417f480ef11723ed87159d520b984d98dc1"
   license "MIT"
 
   livecheck do
@@ -13,12 +13,12 @@ class PhraseCli < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "671f21c8703b64162fcc27fd8425036ee483936a6ed5ec94083ea6669627645a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6b473e036b4d16af9b0cf146a88b55f92b62c44b379c51db3b8462f4bd48981b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6b473e036b4d16af9b0cf146a88b55f92b62c44b379c51db3b8462f4bd48981b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6b473e036b4d16af9b0cf146a88b55f92b62c44b379c51db3b8462f4bd48981b"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "01a4e8eb10a423d99229337f9483c7a48af8d3d8dc5ca23d4302454ebf642e55"
-    sha256 cellar: :any,                 x86_64_linux:      "6d069393bd102ff36cfdd47c8fc8c96cc8b65930303efcefa81737fc4be1a450"
+    manifest_sha256 "8b7291f853007ad73ca09ec6bfef7e8b6f311026cdf9cf50492cb728ce254f85"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9a9ccee90e4bdf280a51aaa9423f85add2b3cdbe8cdbdca84672e5ae88efb4e1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9a9ccee90e4bdf280a51aaa9423f85add2b3cdbe8cdbdca84672e5ae88efb4e1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9a9ccee90e4bdf280a51aaa9423f85add2b3cdbe8cdbdca84672e5ae88efb4e1"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "8f26e5888f7555401866e1fb7a36e74932b7bcfefcbd169eb5eeaf16482403cd"
+    sha256 cellar: :any,                 x86_64_linux:      "977e68b1569554b0d1eebfd3937022accd88eb6417e104ad340aa7776ddf8659"
   end
 
   depends_on "go" => :build

@@ -3,17 +3,17 @@ class Specify < Formula
 
   desc "Toolkit to help you get started with Spec-Driven Development"
   homepage "https://github.github.com/spec-kit/"
-  url "https://github.com/github/spec-kit/archive/refs/tags/v1.4.5.tar.gz"
-  sha256 "41a077fd78c22475aea02e36e86ebf180712d56a7a35d2d069d3cb54a1cb975d"
+  url "https://github.com/github/spec-kit/archive/refs/tags/v1.4.8.tar.gz"
+  sha256 "178924b275c6f21be3d18c7cee3cdaaa2b1ebd2b8a28ec248e1fa8bfb875e73f"
   license "MIT"
 
   bottle do
-    manifest_sha256 "cc5fb34ad7744d7563b4e8ffe75bc96c6f977408ded7b2013b7187677bfbf25d"
-    sha256 cellar: :any, arm64_golden_gate: "5f4f5b384b6d2858954343b93017b3bb3b9f1632a17debc2d6eb191a1701ff48"
-    sha256 cellar: :any, arm64_tahoe:       "331b61f9925f6056412b3e08e292f704aafcdfc2c8f2d6c0cc78c81e08758b5d"
-    sha256 cellar: :any, arm64_sequoia:     "e8d2a886f0080389e16ffb6119a13b824c17a9a3972c0b881c7ab06dd368719d"
-    sha256 cellar: :any, arm64_linux:       "a7c1cf891e8689209ecf4ea9a4b58e7bb4cca022dcf2cf28828a7ca862d2de3f"
-    sha256 cellar: :any, x86_64_linux:      "20480949fe3fe79b6a2e4caadc7a8d5f2f0d288967148acd7cc59c81896bbae1"
+    manifest_sha256 "9174bb5695ee04d087b23c4bfb0c3655bb32e454180579d14f797277bad59eac"
+    sha256 cellar: :any, arm64_golden_gate: "5f0854311fb1ac619210043fde4098316f16d1e90f7e99e5877d43ca6d6ec2dd"
+    sha256 cellar: :any, arm64_tahoe:       "99be87beb264ed3df90feed4ae9e0c866596be6cf99ea87205028a04e918526c"
+    sha256 cellar: :any, arm64_sequoia:     "f1264db600e06e1a013c7c040ad3fa5d163b6bc658f19801a3086203d9814fb6"
+    sha256 cellar: :any, arm64_linux:       "b606deffd78cb46b985250ca65c9ac28bd4c18c9318d749d4e8ca83fa61501f1"
+    sha256 cellar: :any, x86_64_linux:      "1310f5952b6a9c46bc595d646ba5ac87db18b190d191a99eac3ae383d99e218f"
   end
 
   depends_on "certifi" => :no_linkage
@@ -51,13 +51,13 @@ class Specify < Formula
   end
 
   resource "httpcore2" do
-    url "https://files.pythonhosted.org/packages/92/9d/df40b41f7db0370f82019820709244e7b660c52aa3da3c9e5c4e8141f6e6/httpcore2-2.16.2.tar.gz"
-    sha256 "6c519d0f7b44f7269fa9bbb4d2763db395a4a2370f046d8e8e0a4b38227815d2"
+    url "https://files.pythonhosted.org/packages/7c/bb/5f89529f945a2d9c100694ba38b0f2629e80ebcd4eae1722ecd4f5005afa/httpcore2-2.17.1.tar.gz"
+    sha256 "5bc23de02364943da9b1171a554a25f2ff318fca4c8812c0d1bd42890e47e8b0"
   end
 
   resource "httpx2" do
-    url "https://files.pythonhosted.org/packages/1c/77/6515121dc5ac3c743ad1bff5afe635bcd1a3f23cc40db3c5c89f7d02917d/httpx2-2.16.2.tar.gz"
-    sha256 "748b615678f07d8e3b183efe81ad13b655ca88bfc56ce4589219b2d442860574"
+    url "https://files.pythonhosted.org/packages/c3/06/10c186f8d1a72d7e025260ce5c2b2509e59a0d18e41813fc604018838c38/httpx2-2.17.1.tar.gz"
+    sha256 "8d5130ce59b9fd78e1ee0c5bee4fe738ada7968897580e1037b7f68aba064dd3"
   end
 
   resource "idna" do
@@ -106,8 +106,8 @@ class Specify < Formula
   end
 
   resource "opentelemetry-api" do
-    url "https://files.pythonhosted.org/packages/19/14/cf3a6b6448849656e1e5f4e2101f3988dc6789724050096aba1bc5ccf592/opentelemetry_api-1.45.2.tar.gz"
-    sha256 "d7b0008e21e5fd61cbe7a7f34ca3b6905a78ab677d9bc395e299359c75cda6b4"
+    url "https://files.pythonhosted.org/packages/c1/6f/232335085d0f5b1fd61fcbae1099a2d433ac4d0e5ab5f8423a1a9861a8d8/opentelemetry_api-1.45.3.tar.gz"
+    sha256 "3b8b2769fffe5118a310c93639da9c02cbbcfde488866c721b0e7bc0d67a4ab5"
   end
 
   resource "packaging" do
@@ -176,13 +176,13 @@ class Specify < Formula
   end
 
   resource "typer" do
-    url "https://files.pythonhosted.org/packages/bf/21/37383ece7d0a4995fb8ea97729207c4292b3ff94085002f37b2387063cfb/typer-0.29.2.tar.gz"
-    sha256 "b1998dc5f2c3dedafa1517a9521fa944cc4dc1fadcea085d81a3b10ebcaeb075"
+    url "https://files.pythonhosted.org/packages/f4/8f/4583099c74623e04610d9df01ff58a9217935e88fdbd4b14167ebe99c134/typer-0.29.3.tar.gz"
+    sha256 "8189a53bb9684dc551e0b61e71904b323214884f2eb14bfe71aa859ae980d10a"
   end
 
   resource "uvicorn" do
-    url "https://files.pythonhosted.org/packages/da/34/30e9280707135d2cfc589dfff3cb796bd07a3aeb1a3e415ba09dd89d7bb4/uvicorn-0.54.0.tar.gz"
-    sha256 "a2e33cbfaa0306f8e6b0c13e0cb89d7d7a2da3e62b90c66e18c33d9807b28620"
+    url "https://files.pythonhosted.org/packages/60/32/ed1b49f4eca183639f1048bc48494c8e24386c865dce1357cd108d5871ea/uvicorn-0.55.0.tar.gz"
+    sha256 "b65ae5f0f30cdcbc26a104b93d7d19723aa5f46fec3915a6c247d5795449331c"
   end
 
   def install
