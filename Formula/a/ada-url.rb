@@ -9,8 +9,8 @@ class AdaUrl < Formula
   head "https://github.com/ada-url/ada.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/ada-url-4.1.1_1-b3e8a76e1c6469ae06a9d23d7"
-    sha256 cellar: :any, sequoia: "bb178c445811335ebfd4ef2436bc1c94cc4c2d25b157248d504edc00f55135dc"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/ada-url-4.1.1_1-b3c2a49e4a0b53d10dd69d3e4"
+    sha256 cellar: :any, sequoia: "95145257da85d2eebdd18f76659db92e10eee121e6dd9a5aa23d96674b2bdbdd"
   end
 
   depends_on "cmake" => :build
