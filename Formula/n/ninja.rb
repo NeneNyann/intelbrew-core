@@ -13,13 +13,8 @@ class Ninja < Formula
   end
 
   bottle do
-    rebuild 1
-    manifest_sha256 "da9a5d79fd296f97d1232dff6a3c6a146744046f213dee938d5942f154605142"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "efc5badad160831eb4bbdfd252a9cc9184e0fa901968b72e6e4f93f67a4c2057"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7bb261a70d9337d765956329580e10f16a0d1ea4eef5a106db39c9e1f8917f00"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2c07378c1ccb6cfde4bc2e12877c9f365b31c62ddc4ec631421cb80e3a7e1f11"
-    sha256 cellar: :any,                 arm64_linux:       "eff57ad5bb5055d8a76e10950ae9440203b3d902e17f6c5aa0a41d4ffaa15d52"
-    sha256 cellar: :any,                 x86_64_linux:      "e924537f9c4efbf55741478c15af88fd38b6a014cc6d124f0dbdabd52611f482"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/ninja-1.13.2-b9ec34290b77ae3092ed762c0"
+    sha256 cellar: :any_skip_relocation, sequoia: "c6fa5b59b6fc16b54cbdf802deb712ed85e9f363d3af13d03d957deb93574e28"
   end
 
   uses_from_macos "python" => [:build, :test]
