@@ -13,8 +13,8 @@ class SvtAv1 < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/svt-av1-4.3.0-b1e99fc728283846d39b69b73"
-    sha256 cellar: :any, sequoia: "0d785043161d4c1d6dd402f634b9a74d8f09d21e60c8a5de5ebddd80fe7c52a0"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/svt-av1-4.3.0-be5ad3f1bd447d4452d500e10"
+    sha256 cellar: :any, sequoia: "2e4fae964a820ad4d66385047f488db15d18c9fc4cfcd6350a432620414731bf"
   end
 
   depends_on "cmake" => :build
