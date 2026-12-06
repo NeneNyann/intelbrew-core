@@ -13,12 +13,8 @@ class Gh < Formula
   end
 
   bottle do
-    manifest_sha256 "d3a30bd550d682a401fc379cbc1bd979acb4b38248a7f3190eb6dc9de5cace98"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "def67c635ff2b7157e9c44dd22763eb4799473d73beb0cd189bf5a090d1ce463"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "214ddc5a57e518b94c03d2d5e66f27efbb1f8b3fac89bcda7cda302f2ec1773d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2c10a7e2aab910f9770719298c8145362b1f03327a57e4783ec93cde5a9c1612"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "89e79b1576a55d874b3390020edf5b658d482b2fd9ffb30e07d1ccf8314dfa25"
-    sha256 cellar: :any,                 x86_64_linux:      "f533003f1ae630e82ba5660c13933b3190430e26cf73cd8c14361b3c91830fbd"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/gh-2.106.1-b44bd94e3022c4b6df1d712fb"
+    sha256 cellar: :any_skip_relocation, sequoia: "3029007608b6c81adceb16fdf8086563f22eaefb69c9634a720536a1141e5d3d"
   end
 
   depends_on "go" => :build
