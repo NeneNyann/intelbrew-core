@@ -15,8 +15,8 @@ class Brotli < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/brotli-1.2.1-b75986e219b8134854d02fe30"
-    sha256 cellar: :any, sequoia: "dccaae22f3502daba8a9109663e7546890609e228def4586e34165b24481ff09"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/brotli-1.2.1-b3b3e0344a8801aedfe1af8fd"
+    sha256 cellar: :any, sequoia: "08978dac2d6d2471081d9e97d309b7fcdb2ecf663dc57838771473f0023df2ea"
   end
 
   depends_on "cmake" => :build
