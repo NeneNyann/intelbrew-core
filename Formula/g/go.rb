@@ -22,8 +22,8 @@ class Go < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/go-1.27.4-b62a827cad5fbc845cd8c5535"
-    sha256 cellar: :any_skip_relocation, sequoia: "820d37e0013c6ed24fa9818fdb283f4948f9bfb5e8b0fda894f280387c550e27"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/go-1.27.4-bcda2e316ddab2ff98e209d12"
+    sha256 cellar: :any_skip_relocation, sequoia: "6fdb0b9592e61950f1931c33f7fab2c72d3d1b7e50ec173edd33c2e2216af1d7"
   end
 
   on_macos do
