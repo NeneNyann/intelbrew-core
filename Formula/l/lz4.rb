@@ -15,8 +15,8 @@ class Lz4 < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/lz4-1.11.1-bdde98782d2f67624ba7b8f47"
-    sha256 cellar: :any, sequoia: "57a2a9af2dc1b7592007106c02f8a3b853abac177c6af822715ad57807246614"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/lz4-1.11.1-bf7935b34374e53f0e59802ee"
+    sha256 cellar: :any, sequoia: "6becd8891fd48d911483aa29425d34d35f14d32573b0f559c6574a970c3281f5"
   end
 
   depends_on "cmake" => :build
