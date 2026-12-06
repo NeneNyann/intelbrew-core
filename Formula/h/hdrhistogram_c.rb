@@ -7,8 +7,8 @@ class HdrhistogramC < Formula
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/hdrhistogram_c-0.12.1-b7e21063e47e22a3b0867f6f9"
-    sha256 cellar: :any, sequoia: "73b036812285ca6c5a365d8de67c8f3ec878a838ae32f205a4352f155426c1ac"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/hdrhistogram_c-0.12.1-b108d07e144b1152f07e064b8"
+    sha256 cellar: :any, sequoia: "ab3afeacdccff525c0ddb25b51b07caa889ca58b301ce0448667bdbd529a90b4"
   end
 
   depends_on "cmake" => :build
