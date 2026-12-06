@@ -13,12 +13,8 @@ class Mpg123 < Formula
   end
 
   bottle do
-    manifest_sha256 "d717b868a6aeba3324e677d19987b541e9f0cd2881aed8fa19b03489ddd333b6"
-    sha256 arm64_golden_gate: "1c6d610706d9fb9f196df992354ca8ac428293a79ce46c4e0f57d983735bf899"
-    sha256 arm64_tahoe:       "9f7ef75d41b996af35a01cc5ad83132a4625331d7719531701c8853e82eb5381"
-    sha256 arm64_sequoia:     "1321f639d916fffc2475b9f08eaf8b40676032677c23e284e691de6a7fc3fd17"
-    sha256 arm64_linux:       "a20baa2e52f56a4aa591999957ca2b06c7b56a1b233cc7e849a29985f56fd0a8"
-    sha256 x86_64_linux:      "92eccd6444578f8feb90ffa5c62e601045a601a7cb2287712bb6101f6399e2a6"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/mpg123-1.34.1-b76824327671bc1a222ba68d2"
+    sha256 cellar: "/usr/local/Cellar", sequoia: "c005d06f42a6d7ce96d07bff976cb919f2a3069defee2e5f5831ecaded3995aa"
   end
 
   deny_network_access!
