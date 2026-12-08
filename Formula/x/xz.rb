@@ -13,8 +13,8 @@ class Xz < Formula
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/xz-5.8.5-b7f240d48be3c60ec1982bff8"
-    sha256 cellar: :any, sequoia: "177c370c3a6547981cef4ae60c5140f67bd952ee776a4ffc9b8c85a843dd4b86"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/xz-5.8.5-be07bcaef8b4999b2f0ff1d96"
+    sha256 cellar: :any, sequoia: "63e7557a5271c932e3ee589dd34dcadec21c34e271b515f04c7c62fc10befc2d"
   end
 
   deny_network_access!
