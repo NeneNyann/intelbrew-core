@@ -14,8 +14,8 @@ class Libgit2 < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libgit2-1.9.7_3-bd8e68518de25b0a46df1ccde"
-    sha256 cellar: :any, sequoia: "1767f2093959ebc02f5f5dfb961ebed43a6d557e3fa413df1219122d80bc2ef3"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libgit2-1.9.7_3-b77cbd8a35d6e9aa3f7b71419"
+    sha256 cellar: :any, sequoia: "daa7a30db05abb997092e6ec1d31f7d18f7287f63a2fa9f20d2bcc403835db6c"
   end
 
   depends_on "cmake" => :build
