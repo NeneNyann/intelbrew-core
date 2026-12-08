@@ -8,8 +8,8 @@ class P11Kit < Formula
   head "https://github.com/p11-glue/p11-kit.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/p11-kit-0.26.6-bf25062d647ae3cd58145588a"
-    sha256 cellar: "/usr/local/Cellar", sequoia: "6b3c3fff2c1ad4a487b0563243ca2a1383b4ee7f9587e6d3c9efbbbef3dc67b8"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/p11-kit-0.26.6-bda8cd6a9a979ee2ab7f08004"
+    sha256 cellar: "/usr/local/Cellar", sequoia: "0b22592448a456f610564687f7857d0c2076890acd44b0ae823a318d96111f06"
   end
 
   depends_on "meson" => :build
