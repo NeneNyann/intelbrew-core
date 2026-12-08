@@ -14,8 +14,8 @@ class Sdl3 < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/sdl3-3.4.22-b306ce0ddcbb5d9adab8ddbc1"
-    sha256 cellar: :any, sequoia: "109e5174f69ba9d5cc187d9d3c01f410904d31d3dedb062146233ca3656acb61"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/sdl3-3.4.22-b91b06d22d5e036e7e5d32c28"
+    sha256 cellar: :any, sequoia: "9eab66cec37fbd9d4ebc44d7e64fce210ca9a0af115eff4824c3eefb6a23c8d6"
   end
 
   depends_on "cmake" => :build
