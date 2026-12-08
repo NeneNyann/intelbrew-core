@@ -84,8 +84,8 @@ class Rust < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/rust-1.100.1-ba9e9ad058a32456ea26768a4"
-    sha256 cellar: :any, sequoia: "6bc12559b9705822739499c6fca1aaa9d1dffd4d8bd5fbdb012fc6c9fe574e0a"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/rust-1.100.1-b0c01d8f3fff49cf6282fafd2"
+    sha256 cellar: :any, sequoia: "a1a5ec5bb134b6355e0dc33f3cfb77c49f019ce9e8ddc6aeb1721007a381ed62"
   end
 
   depends_on "libgit2"
