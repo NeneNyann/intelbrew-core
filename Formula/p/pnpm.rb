@@ -15,8 +15,8 @@ class Pnpm < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/pnpm-12.26.0-bc6a92f896457a92e1e43cc2d"
-    sha256 cellar: :any_skip_relocation, sequoia: "287dac3f21ddd4b56b1b3881c75a88ab6917ff1c44a292bbde13034d68bd656d"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/pnpm-12.26.0-bd256648ab96c76fdd1239317"
+    sha256 cellar: :any_skip_relocation, sequoia: "5472fc5f4c8f01fcd37c34df832206dd0dfe021a3883d80f2606299cad855450"
   end
 
   depends_on "esbuild" => :build
