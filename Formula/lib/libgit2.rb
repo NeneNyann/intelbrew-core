@@ -14,12 +14,8 @@ class Libgit2 < Formula
   end
 
   bottle do
-    manifest_sha256 "a8d4947d5217dadb60997ddf0791a697daf0acbd2fa991e2f43d8179f7d07eea"
-    sha256 cellar: :any, arm64_golden_gate: "ac8302a353e99e2363bade101a3c06ea9e505c0f9016d98763b912326bd6069e"
-    sha256 cellar: :any, arm64_tahoe:       "07b2c990cdbe02cbe2106a73ed4edc78b203e840f3e0871ef17a7d7726120ecf"
-    sha256 cellar: :any, arm64_sequoia:     "112875d4c14206bf4e7a771d5e0ff6d883d6815fb9c4164a666242a2031b0928"
-    sha256 cellar: :any, arm64_linux:       "cdf08ba93dfa97b0f66e0bc33650a2d96803ba7eb1641b4e5fe6b0cf43fe7d0f"
-    sha256 cellar: :any, x86_64_linux:      "02c273e1097bdf5200102e2e1682f4e8a16f78492e6438749f4f2582b8996203"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libgit2-1.9.7_3-bc7d34b6d9a1cb9a33139bb67"
+    sha256 cellar: :any, sequoia: "34e6773c82a7871035596c24d09ff9271bd9d23473989fa6ccbc4d93467349d2"
   end
 
   depends_on "cmake" => :build
