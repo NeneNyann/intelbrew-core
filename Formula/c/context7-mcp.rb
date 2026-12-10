@@ -1,16 +1,18 @@
 class Context7Mcp < Formula
   desc "Up-to-date code documentation for LLMs and AI code editors"
   homepage "https://context7.com"
-  url "https://registry.npmjs.org/@upstash/context7-mcp/-/context7-mcp-4.9.6.tgz"
-  sha256 "c4fa67a0afc30967c0a703e81da69e756855b4e91c3e4a3c67d58b18e315b54d"
+  url "https://registry.npmjs.org/@upstash/context7-mcp/-/context7-mcp-4.9.8.tgz"
+  sha256 "fab50d8b2073e7343ceafdf02c7962f5d5041f519358f7e2031148b8bd3cb8af"
   license "MIT"
 
   bottle do
-    manifest_sha256 "13f8b818849aeee588927865b80602e417c2038daef499af824209c815db00eb"
-    sha256 cellar: :any_skip_relocation, all: "6bcfdce51bd11d5eada9f56c1af4b08e3d48c68aa9bcca2636ab54efaf5375b4"
+    manifest_sha256 "e47891eeba905e25cdaa0bebcfd08a9b56d359fed91b1225e9e710f1351ca314"
+    sha256 cellar: :any_skip_relocation, all: "8b9a22a6bda2f0aae0f04ace7ff33c8fafdc351138eb5c1245d70dfe5c0695d6"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

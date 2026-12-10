@@ -1,18 +1,18 @@
 class Fallow < Formula
   desc "Codebase intelligence for TypeScript and JavaScript"
   homepage "https://docs.fallow.tools"
-  url "https://github.com/fallow-rs/fallow/archive/refs/tags/v3.54.0.tar.gz"
-  sha256 "b8f329837454408e0472b363d2aa9ba893c152e09298bb55f5fda798c1253eed"
+  url "https://github.com/fallow-rs/fallow/archive/refs/tags/v3.56.0.tar.gz"
+  sha256 "f9ada867581eb5556ac9ddb52dbe9f7ae024519c9da1ad9d2c710a86419d1dc5"
   license "MIT"
   head "https://github.com/fallow-rs/fallow.git", branch: "main"
 
   bottle do
-    manifest_sha256 "e29697e8ad9b0a6c5c452543e47b9a3d9bf34550b5ae3f38b359ea5de5398805"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "054e318fa0b5fb95ec1bffd92fb9b176adf57ceca5db24c1c66d1304de28c941"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "88694348664e638f731afc40c53af350677abf6d54b5ccae382974fccb7b119a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7ef8897b5eb52dba36d6bfa4ed89eb2607708cd6a16f9af59ea520c6a2210dba"
-    sha256 cellar: :any,                 arm64_linux:       "30f98a3471cb2fa7474d261870b9468bbe3076c4363bbee586c4a4c30b68060b"
-    sha256 cellar: :any,                 x86_64_linux:      "f631f7541486797e6fb2e01eb217f4b83fc34e35c3e89e733d57a11fdeb452e0"
+    manifest_sha256 "11fd661f0ffd40f8c2f79c7ceff0d51eb85bffaece8aba50ca97009cb02745d0"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "21051c02d86dcc0a14c5b1818140f56730ea50aa0e18a08a9d2d6e9f71a744a4"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3322a003a507917bbd2c2d9711953c4a476089472e4518ab5f9a5b86adaefc59"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "333fd90e43d4a14c86625c2a9b0791552e1ff69cb48ad256254fd34f88833fb1"
+    sha256 cellar: :any,                 arm64_linux:       "de8cbbbddf081f6958bbd3146eda484913bfdebc551e6b0dfb436ac52ff35ac8"
+    sha256 cellar: :any,                 x86_64_linux:      "52d57f7afda45e79d1415a8e46b710a410be08248e8023a92262f3b44c4f8a54"
   end
 
   depends_on "rust" => :build

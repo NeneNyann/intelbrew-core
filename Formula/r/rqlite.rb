@@ -1,18 +1,18 @@
 class Rqlite < Formula
   desc "Lightweight, distributed relational database built on SQLite"
   homepage "https://www.rqlite.io/"
-  url "https://github.com/rqlite/rqlite/archive/refs/tags/v10.8.1.tar.gz"
-  sha256 "b18cd5699f8b930c40eff1c6afb39488a1fe5e3ab228b359f213945e2f1bdc74"
+  url "https://github.com/rqlite/rqlite/archive/refs/tags/v10.9.1.tar.gz"
+  sha256 "b8a72671652aa90b4ff6ce56a8c9117f872711a194d6d6d10f9ecfd547a72e79"
   license "MIT"
   head "https://github.com/rqlite/rqlite.git", branch: "master"
 
   bottle do
-    manifest_sha256 "98e5fe78c5f456db0a1367c3af1f2233c19b6df96a9397f9b39cefe39ebe8fa3"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c37ce53b8bd608865993c1cdef9f58f3b16bbba7aa1d4e52b5020a5cbfc32fa9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "addc7477ee16447f4d7dd7dff0b4447baf12469d20403bfe7d0be1ac87ce95d3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7b070ee5ff58579425898a1f80af995c65b785160ba94cd9f44d5c0d38be9d35"
-    sha256 cellar: :any,                 arm64_linux:       "be575fb394ef32718d9411d654ec39c5839cef76b05d0260d08f3275c86bf580"
-    sha256 cellar: :any,                 x86_64_linux:      "b2eefc92c352f80631fd8bd9e366a31be47bcb5433ef90511359b536166e4bee"
+    manifest_sha256 "230f9c05c6c9051e2247afdc037eeedfbcd8d9991d904d35a98a1493a4a444ae"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "abcc48981a00a7a17a1a71819c63806f2e27155da4964ba45aa4a65dd3869a1b"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5a63e4a31399d7a8b0af2ff5a237c3ff22ae82d6894843a0de2dd41e76e8a7af"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f63016bfa171b156b3d88ecfd8363f9c66297de9b452c7b6ef514b427d367f99"
+    sha256 cellar: :any,                 arm64_linux:       "c966382413156c5796f486c2fda320e6adc127704de22447a63e3d942075fe75"
+    sha256 cellar: :any,                 x86_64_linux:      "e53c84a0c0d9b4f379dc3e6d8a68a28c6a864815432ecfea94ef65f0ce5965f6"
   end
 
   depends_on "go" => :build
