@@ -12,8 +12,8 @@ class Libffi < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libffi-3.8.3-b8fca8486ea0fc8bb3dc8c039"
-    sha256 cellar: :any, sequoia: "d5da65926505d9c7339f493df79055162e4f8710ef33f369d6e13a31730b298b"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libffi-3.8.3-bff2b3f5052c8b618fd48db15"
+    sha256 cellar: :any, sequoia: "651ef1a3a3a693a53f93a024938d514570cdff421d3f8257740c78a1e9f64ac3"
   end
 
   head do
