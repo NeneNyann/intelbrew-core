@@ -1,24 +1,27 @@
 class OpenclawCli < Formula
   desc "Your own personal AI assistant"
   homepage "https://openclaw.ai/"
-  url "https://registry.npmjs.org/openclaw/-/openclaw-2026.12.5.tgz"
-  sha256 "c993b480402ee25ce5cb0e6a9a426216b4f13f98ee90faf8a6b35bf984ecf5c3"
+  url "https://registry.npmjs.org/openclaw/-/openclaw-2026.12.10.tgz"
+  sha256 "9f7d224c872741831c35ea0c8b72294c5d061dc2348081bfb23d267dcf63abc8"
   license "MIT"
 
   bottle do
-    manifest_sha256 "409b24a588a4cedab1ec32c6c7c9333dad1bbe1a029972fe24a28de086cce21c"
-    sha256               arm64_golden_gate: "10979c22d685fc796eab2fbbef0c5494e1d5b3cead920ce8a80d80cbe213bfaa"
-    sha256               arm64_tahoe:       "10979c22d685fc796eab2fbbef0c5494e1d5b3cead920ce8a80d80cbe213bfaa"
-    sha256               arm64_sequoia:     "10979c22d685fc796eab2fbbef0c5494e1d5b3cead920ce8a80d80cbe213bfaa"
-    sha256 cellar: :any, arm64_linux:       "8b3ac8bb17e090010e0c28fd0be3c29a12be60fdca4c1f5db0d14983a7921d94"
-    sha256 cellar: :any, x86_64_linux:      "72bf8b43244ba1ce896aeecda6002683cd23c931bbf897b9bb4adf7ce6f6e426"
+    manifest_sha256 "d651c2273edc87979c0a539ce53f7b20903aea762d7a438fdc55cdb04a0ad8ba"
+    sha256               arm64_golden_gate: "0ce6b4675ff506f7ae6f3b1b8a8d7751f3258605ec6a24525464cbff5cb34777"
+    sha256               arm64_tahoe:       "0ce6b4675ff506f7ae6f3b1b8a8d7751f3258605ec6a24525464cbff5cb34777"
+    sha256               arm64_sequoia:     "0ce6b4675ff506f7ae6f3b1b8a8d7751f3258605ec6a24525464cbff5cb34777"
+    sha256 cellar: :any, arm64_linux:       "8c662613e12335fe85ba154702585d904121b970a3fbc418e4fbd5e193e7b785"
+    sha256 cellar: :any, x86_64_linux:      "f338cd0fe44d831a8384d976a574bd3e8add247466a72a9942f87b8366411fc4"
   end
 
+  depends_on "esbuild"
   depends_on "node"
 
   on_linux do
     depends_on "libxcb"
   end
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args
@@ -68,6 +71,16 @@ class OpenclawCli < Formula
 
     # Unusable prebuilt: patching it for X11 rpaths or thinning the fat Mach-O breaks its pinned digest
     node_modules.glob("@trycua/cua-driver-*").each { |dir| rm_r(dir) }
+
+    # Remove prebuilt executables
+    rm_r node_modules/"@esbuild"
+
+    os = OS.mac? ? "darwin" : "linux"
+
+    libexec.glob("lib/node_modules/openclaw/dist/extensions/beam/native/*") do |dir|
+      basename = dir.basename.to_s
+      rm_r(dir) if basename != "#{os}-#{arch}"
+    end
   end
 
   test do

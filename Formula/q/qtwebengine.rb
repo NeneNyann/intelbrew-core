@@ -35,7 +35,7 @@ class Qtwebengine < Formula
   end
 
   bottle do
-    manifest_sha256 "49dddc4b0edf60dc82f6db5dd828a44474ee5b3e64bf358f16c192cf13a6d270"
+    manifest_sha256 "9128b6423fe5499206ad6ea36f3858c028696bce9ae94f7d1d23beec9d54b8a2"
     sha256 cellar: :any, arm64_golden_gate: "f3ed0a42487a5947b51dcde8260ad263330ba09721695b09af841a1044a7a07d"
     sha256 cellar: :any, arm64_tahoe:       "06265816345aa7515a2af51dc318921b26286bdc042bc0a269ffbf4c5a9f230c"
     sha256 cellar: :any, arm64_sequoia:     "f300426e50f98e0c70fe1c465d5d1b539cc7abbb3144243667120cdd1832b994"
@@ -47,6 +47,7 @@ class Qtwebengine < Formula
   depends_on "ninja" => :build
   depends_on "node" => :build
   depends_on "pkgconf" => [:build, :test]
+  depends_on "python-setuptools" => :build
   depends_on "python@3.15" => :build
   depends_on "qttools" => :build
 
@@ -113,8 +114,14 @@ class Qtwebengine < Formula
     depends_on "zlib-ng-compat"
   end
 
+  # For build-only html5lib. Also adding flit-core to build webencodings
   pypi_packages package_name:   "",
-                extra_packages: "html5lib"
+                extra_packages: %w[flit-core html5lib]
+
+  resource "flit-core" do
+    url "https://files.pythonhosted.org/packages/d3/8b/0370578a456986d6995344967a479dd5c9d4e064681550c2a9594bb58b4a/flit_core-4.2.0.tar.gz"
+    sha256 "84e4e4d8fdd45ba2613800a3ebc6834de26d47ec9746efc3719f94181137b460"
+  end
 
   resource "html5lib" do
     url "https://files.pythonhosted.org/packages/ac/b6/b55c3f49042f1df3dcd422b7f224f939892ee94f22abcf503a9b7339eaf2/html5lib-1.1.tar.gz"
@@ -156,9 +163,11 @@ class Qtwebengine < Formula
     type :unofficial # cherry-picked from V8 but not in Qt yet
   end
 
+  deny_network_access!
+
   def install
     venv = virtualenv_create(buildpath/"venv", python3)
-    venv.pip_install resources
+    venv.pip_install resources, build_isolation: false
     ENV.prepend_path "PYTHONPATH", venv.site_packages
 
     # Allow -march options to be passed through as Chromium builds runtime

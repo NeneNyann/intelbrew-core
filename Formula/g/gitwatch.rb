@@ -7,7 +7,7 @@ class Gitwatch < Formula
   head "https://github.com/gitwatch/gitwatch.git", branch: "master"
 
   bottle do
-    manifest_sha256 "ae4cbed8e8a21466d682fd2809664d6781e27e0f6a2fc1fce4a37d2da5a9d83f"
+    manifest_sha256 "560399dfdd69d01f5c9846f1938c15a0797d2aace66e9bb17462c5623726dfdc"
     sha256 cellar: :any_skip_relocation, all: "b1cc4cb70d2d7d3aa194622c2383f66f52ab560be6d7ed981384714f1b415b5f"
   end
 
@@ -20,6 +20,8 @@ class Gitwatch < Formula
   on_linux do
     depends_on "inotify-tools"
   end
+
+  deny_network_access!
 
   def install
     bin.install "gitwatch.sh" => "gitwatch"
@@ -34,7 +36,7 @@ class Gitwatch < Formula
     system "git", "init", repo
     # The sandbox denies FSEvents, so make `fswatch` poll instead
     watcher_args = OS.mac? ? ["-e", "--monitor=poll_monitor"] : []
-    with_test_process("gitwatch", "-m", "Update", *watcher_args, repo, signal: "-TERM", pgroup: true) do
+    with_test_process(bin/"gitwatch", "-m", "Update", *watcher_args, repo, signal: "-TERM", pgroup: true) do
       sleep 15
       touch repo/"file"
       sleep 15
