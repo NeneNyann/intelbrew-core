@@ -13,8 +13,8 @@ class CAres < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/c-ares-1.34.9-b6b8da0c62bc8090005b96d75"
-    sha256 cellar: :any, sequoia: "d61709cfc941b7d999abee2c767421ddf393c029b921df33c610bb605cad8b81"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/c-ares-1.34.9-b2d6722532e676fbbff6457cb"
+    sha256 cellar: :any, sequoia: "5cd32de245f927ce5863d6c07a48cc04d6ca88e53d55dba4597e1a9ffe64d447"
   end
 
   depends_on "cmake" => :build
