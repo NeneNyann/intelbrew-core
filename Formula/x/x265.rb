@@ -8,8 +8,8 @@ class X265 < Formula
   head "https://github.com/Multicorewareinc/x265.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/x265-4.3-bf46305bed98d7959fd70fa3e"
-    sha256 cellar: :any, sequoia: "a38aa67841ca65d3f6b437a38f85e80e964b5218cc653eaf366d2890bf915bbc"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/x265-4.3-b2a0d46bdfbadb862455622d0"
+    sha256 cellar: :any, sequoia: "37d796491f9a2fed58c2a7f03886b828281040a62ac809b9ade6a462a43246fe"
   end
 
   depends_on "cmake" => :build
