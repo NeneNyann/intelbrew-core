@@ -13,8 +13,8 @@ class Tmux < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/tmux-3.8a-bfff83a16ce035fab584485f3"
-    sha256 cellar: :any, sequoia: "de568671c9a736ab7fafd79918574b0f9e822d75104c48396aa3794a1f1b678f"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/tmux-3.8a-b996386511ad9c001161d6107"
+    sha256 cellar: :any, sequoia: "19c485efa31b12356cb50c799a5ecfb7b23e7924fd6972ed9e38d57e19f81d67"
   end
 
   head do
