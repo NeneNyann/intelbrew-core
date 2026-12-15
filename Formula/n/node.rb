@@ -13,8 +13,8 @@ class Node < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/node-26.15.0-b5935254bf54fe6ee0433817f"
-    sha256 cellar: "/usr/local/Cellar", sequoia: "3079f2ee7d1aad5d1f94c29669611e9f33ecb9d4535e2b096e479c07a2a0e21e"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/node-26.15.0-bbdfd9f709236fa23627a1edf"
+    sha256 cellar: "/usr/local/Cellar", sequoia: "a2a9397551f2a22968a1f262063839d464c1e939b21176364115d75f6c1608ea"
   end
 
   depends_on "highway" => :build
