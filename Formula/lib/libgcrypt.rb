@@ -12,8 +12,8 @@ class Libgcrypt < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libgcrypt-1.12.5-be5c20947c866b779ef07446e"
-    sha256 cellar: :any, sequoia: "43dafa04d8fb4f70c01849ec2cdbaf7e65d5a40983b5b21833b86cd6835dbc40"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libgcrypt-1.12.5-b3fd1ae60d10cb539be84cc11"
+    sha256 cellar: :any, sequoia: "4314e428c5c841bc17b65172aa710cb0da9d571cf4183cee0364d09d21d865d4"
   end
 
   depends_on "libgpg-error"
