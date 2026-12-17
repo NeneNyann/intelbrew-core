@@ -84,12 +84,8 @@ class Rust < Formula
   end
 
   bottle do
-    manifest_sha256 "438ce7aea791d1f3021bcec4060cd143dcf61dea68c41d982b55ec5241a2a70d"
-    sha256 cellar: :any, arm64_golden_gate: "983df8951b0dd6f842f9467bef41f6fbe5b113b01c8b51c5105a74ffe76c490c"
-    sha256 cellar: :any, arm64_tahoe:       "ec589afbb4144a2c613282760010ba6665490ccf0db6c082e9a995eda66ff130"
-    sha256 cellar: :any, arm64_sequoia:     "dc458d36dbf85969623ed67d31fcf32747d4d8d50f3afb0ea8aa9a11ff9cac65"
-    sha256 cellar: :any, arm64_linux:       "67fd8a9bd8089d1dbb8305b3e07da2facf3fd34240ced1290b7dc1eb97ff5412"
-    sha256 cellar: :any, x86_64_linux:      "98e4598ac8271f5e388b9ae8b0d394c46a42ad500702c6ccb9189ebabd59add7"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/rust-1.100.1-b0376b0c5cbdc7c05885c3fc9"
+    sha256 cellar: :any, sequoia: "e183c351e4be39b5c3692279e4404914350ee37769f5746c9d9e817e33cef05e"
   end
 
   depends_on "libgit2"
