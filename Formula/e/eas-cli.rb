@@ -1,13 +1,17 @@
 class EasCli < Formula
   desc "Command-line tool for working with Expo Application Services"
   homepage "https://docs.expo.dev/eas/"
-  url "https://registry.npmjs.org/eas-cli/-/eas-cli-28.4.0.tgz"
-  sha256 "71ac505047816a683e4f32ec1b17bdb659e8674dda730fed708fbd9967f405df"
+  url "https://registry.npmjs.org/eas-cli/-/eas-cli-28.5.0.tgz"
+  sha256 "961d49785e872f6a3328cfd9ee315ec9902209103f98a555fbb180711873154a"
   license "MIT"
 
   bottle do
-    manifest_sha256 "7f02aa2eb385bf5683dce6ab6ff9ccdba2b5b799075f109751f79690658be50d"
-    sha256 cellar: :any_skip_relocation, all: "305e491b75389e15077d14e2d421845313cbe260896fb1057bd108f3fce1f2ca"
+    manifest_sha256 "c1437ac9e2d76d033fb544521136746b9291aebffc32b34d733dc266cc384291"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "405c678ce81ace9a82a967a9f752db5545afa51531209cf70517e41aecd989ec"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "405c678ce81ace9a82a967a9f752db5545afa51531209cf70517e41aecd989ec"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "405c678ce81ace9a82a967a9f752db5545afa51531209cf70517e41aecd989ec"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "39736f0bd8c323bbb311483ee554be96018a84598f7a057807e676d9dd06edbd"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "39736f0bd8c323bbb311483ee554be96018a84598f7a057807e676d9dd06edbd"
   end
 
   depends_on "node"
