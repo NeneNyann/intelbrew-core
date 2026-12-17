@@ -3,20 +3,21 @@ class Virtualenv < Formula
 
   desc "Tool for creating isolated virtual python environments"
   homepage "https://virtualenv.pypa.io/"
-  url "https://files.pythonhosted.org/packages/1b/2b/e71adcaa25662a60a636e09ecbddbd58fa980a3cf6a509ec2617b50166d2/virtualenv-21.17.4.tar.gz"
-  sha256 "85c4373f108e9bca4e7e4f4e02de9fc1cf03aedfbc848c5b741a59914451c6a6"
+  url "https://files.pythonhosted.org/packages/e5/d8/4b6a9b18aba5411b42b6064cba5e8fd1c9be8ee8e16b46bb7d18ad2df621/virtualenv-21.18.1.tar.gz"
+  sha256 "a7bd065c3ac0c1d22f541065acfe4eb9ca047adac454d2585e8db0a77d4ce116"
   license "MIT"
   head "https://github.com/pypa/virtualenv.git", branch: "main"
 
   bottle do
-    manifest_sha256 "8ae5b682cfaf254134eaaeb41f333b5bab31ac09bd4f5b2ddcc16278d2b78969"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1094fb9ef5773a995180d15057a7f7bfd4c3af833d00f4b39f98e141299b77b8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1094fb9ef5773a995180d15057a7f7bfd4c3af833d00f4b39f98e141299b77b8"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1094fb9ef5773a995180d15057a7f7bfd4c3af833d00f4b39f98e141299b77b8"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "57d7121535dd4694ecb62d258a2c045ff80063b430347e2aa317ab9e173ac32f"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "57d7121535dd4694ecb62d258a2c045ff80063b430347e2aa317ab9e173ac32f"
+    manifest_sha256 "50f06cf30158d15d9914a6742045431ee0db081f8c2afd52c4fc3dd886c05989"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ebbb09f1c6dd73ef3a36a09f1b59457a8b7d6f8237f5ae5b506db9cdacff7158"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ebbb09f1c6dd73ef3a36a09f1b59457a8b7d6f8237f5ae5b506db9cdacff7158"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ebbb09f1c6dd73ef3a36a09f1b59457a8b7d6f8237f5ae5b506db9cdacff7158"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "20d00305c62a885f612d36620f9f29fa4268c3402a2d5a3a979e055211b1c3c7"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "20d00305c62a885f612d36620f9f29fa4268c3402a2d5a3a979e055211b1c3c7"
   end
 
+  depends_on "rust" => :build # for filelock > python-sbom-backend > uv_build > maturin
   depends_on "python@3.15"
 
   resource "distlib" do
@@ -25,8 +26,8 @@ class Virtualenv < Formula
   end
 
   resource "filelock" do
-    url "https://files.pythonhosted.org/packages/62/2b/b397e0df0d9245c76d36a1cf494542bf4740cdfef8ffa9740cf7021e296d/filelock-4.5.1.tar.gz"
-    sha256 "12898bdcbcf55f9e8aaca891edb9d8005cec14e6526e5f8e76d35046e168d405"
+    url "https://files.pythonhosted.org/packages/33/44/5d37914469482422d81588e1fa7b887f4ce7766bff6cae20fa3c954f306e/filelock-4.6.1.tar.gz"
+    sha256 "b72b07931ad7e6033dd8c056d539727a97ada691de0b78cdc4c6cdc917fcc5c0"
   end
 
   resource "packaging" do
@@ -35,13 +36,13 @@ class Virtualenv < Formula
   end
 
   resource "platformdirs" do
-    url "https://files.pythonhosted.org/packages/d5/be/01f40680d6981259c43e296bcd52145da40fdeca1899878df8c744165430/platformdirs-4.14.10.tar.gz"
-    sha256 "4c3da89ceb5c706064290a7c1e38bda618f8efeeecb10b738312a35ed6d9e2f0"
+    url "https://files.pythonhosted.org/packages/a2/2d/ee27732f2e2f29a14cbeaebfb5ffd4cd35e1d4336116dfc868c66b8868e6/platformdirs-4.15.1.tar.gz"
+    sha256 "37a065fca59e22cfaa8774a1782e1583323c7675f6c2561f69a015d6669f6251"
   end
 
   resource "python-discovery" do
-    url "https://files.pythonhosted.org/packages/a8/94/0c9e79ea588ede8f0dd314f0198c8053fbd517cd1c3dcbf88d0ffce863ee/python_discovery-1.9.11.tar.gz"
-    sha256 "08c3b3f48ddd712f537bd7b85998529fadcc258102aaa859f2f9fcc8ee3d479e"
+    url "https://files.pythonhosted.org/packages/b3/c8/49f28623dd01ac964e3410155d73a4c08fc425aa8597343e23e003a76284/python_discovery-1.9.14.tar.gz"
+    sha256 "fe8ef14fa0cf529ff55f3a97b3b7bb271b736195cc51446fb1ba293be46d0062"
   end
 
   allow_network_access! :build

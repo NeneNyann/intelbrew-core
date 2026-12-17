@@ -3,18 +3,18 @@ class Apm < Formula
 
   desc "Dependency manager for AI agent configuration"
   homepage "https://microsoft.github.io/apm/"
-  url "https://files.pythonhosted.org/packages/50/33/761f92d548bcba6665f3c88b8719fab4c1ff2b16af8eefa878a98b836606/apm_cli-0.40.1.tar.gz"
-  sha256 "85887397afcce82a1fa3b40075f9044e7d7c72373cf4fd71e761a690ddc3891e"
+  url "https://files.pythonhosted.org/packages/c4/cd/026d1a95e44821a2afdecca2e3f5a13f64b47b985ce5f05322fc9f9bf5c4/apm_cli-0.41.0.tar.gz"
+  sha256 "3b824b76ae3452adcc04eceaa4861d419911d550679fe3145c2a2d6f7655e63f"
   license "Apache-2.0"
   head "https://github.com/microsoft/apm.git", branch: "main"
 
   bottle do
-    manifest_sha256 "69517d69a4165984cddb3ccef222ee1fe7f15291389a4c0a600d0ecbe5f9d47e"
-    sha256 cellar: :any, arm64_golden_gate: "2848ad402bd2655b8b96005e81c307956f826b0c0d67d8ea528037c9374d3e27"
-    sha256 cellar: :any, arm64_tahoe:       "93dd062dff4f3c95acbd810d7ad177c18540daffa452b0363a806184517909d1"
-    sha256 cellar: :any, arm64_sequoia:     "d65cc38e7ef44b7480627f172ef89be2023ce1557d5b36f37374a21dfd78732c"
-    sha256 cellar: :any, arm64_linux:       "170d0b040b89f8b2f801cd403dc6db9ac820a5418a63d6fc5a5646ab57d7dda5"
-    sha256 cellar: :any, x86_64_linux:      "402315fcb2b78b30d434f5aa5b96dd7cb9e418589197fe9f15d79ddc77bffaf5"
+    manifest_sha256 "6efdf64bc4b3600d4f87169bdbfee2531506137180fe204ad559db13ae92e12d"
+    sha256 cellar: :any, arm64_golden_gate: "c3cc8094dbb13dedb491a4937ecf492f4185dd3cf0c6c75d9263eb1eb5d8ff1c"
+    sha256 cellar: :any, arm64_tahoe:       "0e2e03cfa00252939ccceef16601023de3498ad3757d49385c1027d62ba60a52"
+    sha256 cellar: :any, arm64_sequoia:     "d831e80b0869b88328c08f9f2bde318ca1dc3311ae9e2e9b6f52ca39fb2572f4"
+    sha256 cellar: :any, arm64_linux:       "3a19323751729a1f0209c2872935c4c248e25a7873cc98caff530e8c7a674ade"
+    sha256 cellar: :any, x86_64_linux:      "ee5f730c882577817e886ffeadc02d646bcd353485490af53efd82fa32136fab"
   end
 
   depends_on "rust" => :build # for jiter
@@ -86,8 +86,8 @@ class Apm < Formula
   end
 
   resource "filelock" do
-    url "https://files.pythonhosted.org/packages/7c/39/51b235d04c19e43a3ab4c5ea5176449aecdb42d67ecbc0ea6cd212b4941b/filelock-4.4.2.tar.gz"
-    sha256 "e7b6e583ddc6ed5c6989122d4d01ce7b3f7a7fbcf1399397cb6a35b0bec849ce"
+    url "https://files.pythonhosted.org/packages/33/44/5d37914469482422d81588e1fa7b887f4ce7766bff6cae20fa3c954f306e/filelock-4.6.1.tar.gz"
+    sha256 "b72b07931ad7e6033dd8c056d539727a97ada691de0b78cdc4c6cdc917fcc5c0"
   end
 
   resource "frozenlist" do
@@ -121,8 +121,8 @@ class Apm < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/7b/f2/49de8a3ad60ecb57466235a74f9446cf644604ae187b9d8bde736ba95a62/idna-3.21.tar.gz"
-    sha256 "13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"
+    url "https://files.pythonhosted.org/packages/f4/93/83426e4c44739bb1a111a50d9bbb4a6153da9626b0a662a5abf646d95a02/idna-3.22.tar.gz"
+    sha256 "136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"
   end
 
   resource "isodate" do
@@ -161,8 +161,8 @@ class Apm < Formula
   end
 
   resource "openai" do
-    url "https://files.pythonhosted.org/packages/2a/bc/3c0d9bae5d46d714a40b39477eb205e2fac3fef76945865d01994b4e4c63/openai-3.66.0.tar.gz"
-    sha256 "2764e304af68a61827c3f27f9e6aaf613fbdcad7c37a34b098f5a51e5fe4c934"
+    url "https://files.pythonhosted.org/packages/fb/af/c45ce404495eeafa106e624a36a2b5cc5cbf546c03199120aae7ae342c5a/openai-3.69.1.tar.gz"
+    sha256 "9ce03e0e959ea49749fc39a83320a37d1aac6ea944bdce38f09390eaa4355c2d"
   end
 
   resource "pluggy" do
@@ -201,8 +201,8 @@ class Apm < Formula
   end
 
   resource "pyyaml" do
-    url "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz"
-    sha256 "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a"
+    url "https://files.pythonhosted.org/packages/e8/84/61687654a726c5a28b92f74c70745ee9bf769167e0222135399fe183abbe/pyyaml-6.0.5.tar.gz"
+    sha256 "0a4ff1cc504d5eb9d6b29df2b701379809d9a98a6d30c09a0ae135feb9b3b5f4"
   end
 
   resource "requests" do
@@ -246,8 +246,8 @@ class Apm < Formula
   end
 
   resource "sqlite-utils" do
-    url "https://files.pythonhosted.org/packages/ca/02/e627be6718f4fe6afc16c803d76efd2cddee47d8a929ca6ba244d8f98427/sqlite_utils-4.2.2.tar.gz"
-    sha256 "5c54dc4d77260b44e8d0ccf4461c321c40ca1451dd6b6a63398ed058722aff13"
+    url "https://files.pythonhosted.org/packages/00/92/f6d3f6878463ec5994836c43f4475d5b7c4959c1070c9cde018facdc0783/sqlite_utils-4.4.tar.gz"
+    sha256 "4c62aae2e8d491080157172dbb3cb57988d7b547f3b1a8be4b72bb646af9c2fa"
   end
 
   resource "tabulate" do
@@ -276,8 +276,8 @@ class Apm < Formula
   end
 
   resource "urllib3" do
-    url "https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz"
-    sha256 "63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63"
+    url "https://files.pythonhosted.org/packages/d4/a4/bbf89623456fed491a6620fb1983795ae40d3bdd29baa3816895f4047240/urllib3-2.8.1.tar.gz"
+    sha256 "e7d3300530d62cdca7358781619e2d9ec169098e948ec0a2c5bef45b652f6b95"
   end
 
   resource "watchdog" do

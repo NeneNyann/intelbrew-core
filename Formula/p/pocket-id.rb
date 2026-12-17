@@ -1,19 +1,18 @@
 class PocketId < Formula
   desc "Open-source identity provider for secure user authentication"
   homepage "https://pocket-id.org"
-  url "https://github.com/pocket-id/pocket-id/archive/refs/tags/v3.0.0.tar.gz"
-  sha256 "6f4e86c9920fa4955217a375a1e0d0f1ecbacca5c14f3a233ae4fa236d2ef9c8"
+  url "https://github.com/pocket-id/pocket-id/archive/refs/tags/v3.2.0.tar.gz"
+  sha256 "ba7b5763bd16cb6a76d9dfe76d53f68fc22ab3ff2a42835397ae64550d53a579"
   license "BSD-2-Clause"
   head "https://github.com/pocket-id/pocket-id.git", branch: "main"
 
   bottle do
-    rebuild 1
-    manifest_sha256 "be9c2fd0c189315b56a328dc6f302540e8310b7327204f8cc66a8ba3b4109efd"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d9f502dd573d49b7a098c2bea1c89581f3fb366f04222613062237da6cffadac"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "933ea3b8c89764734665199f4a5a69cd71bcb20a7865dabce1414c21a654c51a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "de32bca09618006d654552d028f02967d5f9a6803c7e8cb0743d01d9a0a73350"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "9b103b4269b403700854cc8d89d3cb9590b2b393448ffaeafaf2ed88d15d732a"
-    sha256 cellar: :any,                 x86_64_linux:      "45f33ed04b51e8578baed0104e2ddbe5188a439c1f1997e9e39d9886abd7f5cb"
+    manifest_sha256 "4b75c822d5e9feb444b26a155a53476b47fd9205ea0f44c50db679df457dc111"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "934e6cde6dcd5bbc3a56e13c680723ddb7ef834c79cce3fd7e306da62aabf1ce"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2d44dda84d138b04ba838d0da72d534cec6e0b4fd5eda599b9a6a88b751b8211"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d0ac3689de9accc28a2be3418ef61e0d3b6331c85be836691728d468bba39632"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "5e62f8997002609ecfb1d1e0b20448f80a5530de5904c477e49a1b0f9b7d8de7"
+    sha256 cellar: :any,                 x86_64_linux:      "ec9baf897689847243c21e6daaea579fa332315afd1a714516464d612756c807"
   end
 
   depends_on "go" => :build

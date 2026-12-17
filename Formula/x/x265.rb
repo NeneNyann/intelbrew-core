@@ -1,15 +1,19 @@
 class X265 < Formula
   desc "H.265/HEVC encoder"
   homepage "https://github.com/Multicorewareinc/x265"
-  url "https://github.com/Multicorewareinc/x265/releases/download/4.3/x265_4.3.tar.gz"
-  sha256 "83c53e4c8bbb8f1e33ed59e10a7d621d1d7801ca853910c3eb41f038b8ffb121"
+  url "https://github.com/Multicorewareinc/x265/releases/download/4.4/x265_4.4.tar.gz"
+  sha256 "b33b181351b004994cc02a92b4d24f389c2d666caf5edb8a96a43422e0989aee"
   license "GPL-2.0-or-later"
-  compatibility_version 2
+  compatibility_version 3
   head "https://github.com/Multicorewareinc/x265.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/x265-4.3-b2a0d46bdfbadb862455622d0"
-    sha256 cellar: :any, sequoia: "37d796491f9a2fed58c2a7f03886b828281040a62ac809b9ade6a462a43246fe"
+    manifest_sha256 "fe4eeaf107050a3366b992adee0d0a5ff2648c0815bdefce7500ca31a8e07435"
+    sha256 cellar: :any, arm64_golden_gate: "6d34d210d20ba4503be93f1bc758e3b20f82b8080d938efc77e13903bf924137"
+    sha256 cellar: :any, arm64_tahoe:       "5e6cf8ee46f344d17fcfb1a2d5c5ac80b08e109d4b02f4965f8b5257175df5be"
+    sha256 cellar: :any, arm64_sequoia:     "7268266dd001db61227e5d26196f2271398340de502672dea5867fc8b9844555"
+    sha256 cellar: :any, arm64_linux:       "661891756857071d477a642f23ad838bb43bc9ea66a7b1fca3214fdbc55db936"
+    sha256 cellar: :any, x86_64_linux:      "3bf8bfd9219635346ad4499a347efff176680f578e72d59778741a08b3a6c8e3"
   end
 
   depends_on "cmake" => :build

@@ -3,17 +3,17 @@ class Flexget < Formula
 
   desc "Multipurpose automation tool for content"
   homepage "https://www.flexget.com"
-  url "https://files.pythonhosted.org/packages/9c/0c/8ed2375355768e92d62444a456d1fabd69895cc4481b6a4d0616ff7a6d01/flexget-3.22.20.tar.gz"
-  sha256 "e7233259a2bf61fc1655b2b72b7ff0bbf1847f1dba0e0c75d3222d0877b9c274"
+  url "https://files.pythonhosted.org/packages/be/4f/560d8e94ac02b4c657701aede630c2d7fa87ce20384dc5c6538b78cbe549/flexget-3.22.22.tar.gz"
+  sha256 "0c50dd75e0892ade348463889fae986e17498ca55ed2ce86ea1688be3cae3ba5"
   license "MIT"
 
   bottle do
-    manifest_sha256 "3d0453d9954a4c746d7f614c4e514dc10d2fe7692c3dec0226ff5ae9cfb06b26"
-    sha256 cellar: :any, arm64_golden_gate: "e68b5edf44d8a6e80cb424ec04fe9d6674d891939a51b40793b1df41c789bf11"
-    sha256 cellar: :any, arm64_tahoe:       "35a101e0b853291665c3aaa049045c65b00b1c44879bdf69ec1e78be5772f8c5"
-    sha256 cellar: :any, arm64_sequoia:     "885aa7f8cabd0939dbe2b51e0e385b5aa38f74855414944cf6221e555260372f"
-    sha256 cellar: :any, arm64_linux:       "9ff564568fbe610682d88e66761093bc0e5cd2b4475ce690f4b75950873d985b"
-    sha256 cellar: :any, x86_64_linux:      "e8d3b563bfce3c5b80c6fa44c4a166c74d351c4299dc09f39bc2805b04cf6d55"
+    manifest_sha256 "c8a40db6a1e425a903588bbf3c17eff2638103e2d61804d6aba637419a6a5d37"
+    sha256 cellar: :any, arm64_golden_gate: "ae986dc8438ab2e7056a80ed2102a281f2dbb107e61736bad880797dc301117c"
+    sha256 cellar: :any, arm64_tahoe:       "d963b073bfe60ff4cbf71f22fcf9ea774e4c62ad6a2ed39afb75131c77a91c6c"
+    sha256 cellar: :any, arm64_sequoia:     "77c20b8128b787ce168e450facd676b00fb6a43ba0c839a86d6879f9eff98c7c"
+    sha256 cellar: :any, arm64_linux:       "006350f61a6ff0929258817952b064211f413389898faf841622b3e671674772"
+    sha256 cellar: :any, x86_64_linux:      "82d4a751b1ca28bfa2669d0656341084a2a64461fc5d8cc65e3d54a7eaccb97f"
   end
 
   depends_on "rust" => :build
@@ -300,8 +300,8 @@ class Flexget < Formula
   end
 
   resource "pyyaml" do
-    url "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz"
-    sha256 "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a"
+    url "https://files.pythonhosted.org/packages/e8/84/61687654a726c5a28b92f74c70745ee9bf769167e0222135399fe183abbe/pyyaml-6.0.5.tar.gz"
+    sha256 "0a4ff1cc504d5eb9d6b29df2b701379809d9a98a6d30c09a0ae135feb9b3b5f4"
   end
 
   resource "rebulk" do
@@ -345,8 +345,8 @@ class Flexget < Formula
   end
 
   resource "soupsieve" do
-    url "https://files.pythonhosted.org/packages/0c/68/ea74670eae744f7da505778c4e555dbd7b59bf4458342f56fded9fac09f0/soupsieve-4.1.4.tar.gz"
-    sha256 "9f12cb9fabef3bbde8eea07539412512960fe2320d67834b3c5be71d9aea522f"
+    url "https://files.pythonhosted.org/packages/6a/1a/6be7f2948e3451db491bda7a8aaa4838d93c41953a3bc450ddba343b2038/soupsieve-4.1.5.tar.gz"
+    sha256 "ecf116ecab8a6e45683751760e7b0808a830695ee0323ccb297bb25cb2f40646"
   end
 
   resource "sqlalchemy" do

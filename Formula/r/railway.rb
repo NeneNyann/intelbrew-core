@@ -1,18 +1,18 @@
 class Railway < Formula
   desc "Develop and deploy code with zero configuration"
   homepage "https://railway.com/"
-  url "https://github.com/railwayapp/cli/archive/refs/tags/v5.81.1.tar.gz"
-  sha256 "109fbc52d34153afe63cf2cf04f3785c35de024831643c26cf5b6320f1e9231e"
+  url "https://github.com/railwayapp/cli/archive/refs/tags/v5.90.0.tar.gz"
+  sha256 "16c7d2ef0354ca40e872c74622831fa4183817e9a5d4be575f9b0b8b35a62f73"
   license "MIT"
   head "https://github.com/railwayapp/cli.git", branch: "master"
 
   bottle do
-    manifest_sha256 "c8ac392d8b242b5d2dac091066edc84a35a7ac8adbd4ab21a77862f20bf9b0ae"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "22e711cf7d4784ac6b59553e5fab01e1031d67372d476bdf6e9e8a1e38fd7a4c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6a3b8f521b2a1a5e11bc4bd413432660dc9774a6308cef90d21df50ee494e57b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f7cdead8608fe9271de4e9c71e96136216bbd41890118880dd46ad3b1efb73a8"
-    sha256 cellar: :any,                 arm64_linux:       "038a27f684eed895198162db2b0a635d1f9d68557cf99d6b0c509322665ac2e7"
-    sha256 cellar: :any,                 x86_64_linux:      "2604da472bde8bde3138096a7e76d2b32e7f1c77817eb44ab962ee338444d4b6"
+    manifest_sha256 "be992efa1e615c954d377bc4916945be520f8371ee66a8a258c53def169adb86"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4b7bc006d0ea435e8c4bdd93954464e74fcb7fc4568c7f7a3c6bdc12872d6717"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ea9abe6001196823228d511900794c8c758ca4c07a3ece1257525424918beb42"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "380fa5b5e74857c8bab3334a457d6baf3b252e8733c0c9d79ede9a4eedfb41a8"
+    sha256 cellar: :any,                 arm64_linux:       "80c538a446ddc8aa5c6a1c15078b056975d40de0b4a4b973aaba4a954f986830"
+    sha256 cellar: :any,                 x86_64_linux:      "f351e36bc43be365d3c76603e7d24fb6b82d77d5fbb2a8ebcb1a0308895e40c8"
   end
 
   depends_on "rust" => :build
