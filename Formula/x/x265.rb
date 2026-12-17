@@ -8,12 +8,8 @@ class X265 < Formula
   head "https://github.com/Multicorewareinc/x265.git", branch: "master"
 
   bottle do
-    manifest_sha256 "fe4eeaf107050a3366b992adee0d0a5ff2648c0815bdefce7500ca31a8e07435"
-    sha256 cellar: :any, arm64_golden_gate: "6d34d210d20ba4503be93f1bc758e3b20f82b8080d938efc77e13903bf924137"
-    sha256 cellar: :any, arm64_tahoe:       "5e6cf8ee46f344d17fcfb1a2d5c5ac80b08e109d4b02f4965f8b5257175df5be"
-    sha256 cellar: :any, arm64_sequoia:     "7268266dd001db61227e5d26196f2271398340de502672dea5867fc8b9844555"
-    sha256 cellar: :any, arm64_linux:       "661891756857071d477a642f23ad838bb43bc9ea66a7b1fca3214fdbc55db936"
-    sha256 cellar: :any, x86_64_linux:      "3bf8bfd9219635346ad4499a347efff176680f578e72d59778741a08b3a6c8e3"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/x265-4.4-b17d9e9c646660219eb30caf0"
+    sha256 cellar: :any, sequoia: "83ec748be604af11249e8f219ab12216d04a13da1f98a6f0b51b808401882590"
   end
 
   depends_on "cmake" => :build
