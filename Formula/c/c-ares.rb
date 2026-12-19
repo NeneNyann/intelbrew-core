@@ -13,12 +13,8 @@ class CAres < Formula
   end
 
   bottle do
-    manifest_sha256 "df3f45d844977d79aed9645e6b32563635c03bdae3e90a7086246ad3195eed28"
-    sha256 cellar: :any, arm64_golden_gate: "4bbb881cf2c22728708e682a57f8c86fcd532f423be8d36a59b1500080f76820"
-    sha256 cellar: :any, arm64_tahoe:       "b14c8350a3ce4e0ee7ee87fc679bfde9e3034e47a0fe1240fd42dcb1d6a134e9"
-    sha256 cellar: :any, arm64_sequoia:     "ae8ba33a615c1738b0169d2f3f16f0d6b604bde0cd4fb05445c45c7b754d0636"
-    sha256 cellar: :any, arm64_linux:       "a0c6f872457cc05cb819deeba731f7d0becd268b609f21f8395320dc487cf0c9"
-    sha256 cellar: :any, x86_64_linux:      "294f16cb130751af8a596f93ff602004486b88f0417b45c2ba30be1372ba3d3a"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/c-ares-1.34.9-b65c136cd78cb1015ecab6c30"
+    sha256 cellar: :any, sequoia: "8fa246c0ae8931d90efa9664cfa2557fed1a9500ec2704448665620352377dc8"
   end
 
   depends_on "cmake" => :build
