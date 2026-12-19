@@ -20,12 +20,8 @@ class Zstd < Formula
   end
 
   bottle do
-    manifest_sha256 "29db8e2f1d197e85103986ca857370859f4a48d39e87152026e5d7bf71254814"
-    sha256 cellar: :any, arm64_golden_gate: "78df508100eba34ed911f4e3ced121d5d001f1a340ae800f38f2325df56bfe2a"
-    sha256 cellar: :any, arm64_tahoe:       "406c93bb4ed7d09e857ba4d00e30fb72c2f6e7d610bd5e888a498b9269c957c4"
-    sha256 cellar: :any, arm64_sequoia:     "7c49194de54641895c5c965446472552d4619e30170eb8fd9d10eef223919730"
-    sha256 cellar: :any, arm64_linux:       "0b6bc6c6f35848f5205ef7619a6f415bd149af2d5ab9e82317f12bd178c20406"
-    sha256 cellar: :any, x86_64_linux:      "f9fb6295ab9b8cbaef315f84ed29b42b86e4d54848d67153b2373b9d9a5dab47"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/zstd-1.6.0-b70799e278aaae641fdcd7dce"
+    sha256 cellar: :any, sequoia: "8edf8f62711a0bf41a23bb3747bbe2820d2ac20d1582544332c88f560eae4e75"
   end
 
   depends_on "cmake" => :build
