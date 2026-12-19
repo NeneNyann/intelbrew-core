@@ -19,12 +19,8 @@ class Gnupg < Formula
   end
 
   bottle do
-    manifest_sha256 "9b82eb98bc2822c86af090606221dc9a73f777318f2add7e6c88576bacbf1b3b"
-    sha256 arm64_golden_gate: "4dd0c4b42ab790842c5bb2640869b33cc2c9f65defe7c2c17ce635de2bc66ccf"
-    sha256 arm64_tahoe:       "0595db3544e4e50044e50a89bbcba49fb7a6683680f0e32d4396e5ded6adb38b"
-    sha256 arm64_sequoia:     "c3dab418882cd4ab135ac1b6f8eab866844da8402cd6308a629fe3556ab3fd10"
-    sha256 arm64_linux:       "5b60a8e3e05ff1e75819a6ea0b45f178bafc3569d18eaf76c5a9af4be74c8e72"
-    sha256 x86_64_linux:      "af163816f9a585a08b73a5528def370eadb49e391549db84c8705b68373287ba"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/gnupg-2.5.24_2-b4c3431c6e8ebaa9a3bdfd1dd"
+    sha256 cellar: "/usr/local/Cellar", sequoia: "2abdaadef6c14c054483e493f63fe642e21862d5c40c31275d502a0d18c00ac5"
   end
 
   depends_on "pkgconf" => :build
