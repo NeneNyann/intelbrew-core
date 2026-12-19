@@ -14,12 +14,8 @@ class Sdl3 < Formula
   end
 
   bottle do
-    manifest_sha256 "87ec7ec3460d0cc11844f7f0ea13c812e602218c423df1a83f260b71e0da199d"
-    sha256 cellar: :any, arm64_golden_gate: "58891494d59c8db48f925be8932a4b016db745e9714dbe3d2f455cfbdbe85ea6"
-    sha256 cellar: :any, arm64_tahoe:       "4b763f4c11d31f3b2dd1307d9e03e1398732f5df1ff14d9ec66b3569e9146a8e"
-    sha256 cellar: :any, arm64_sequoia:     "5182bf06d7f654fb53beac1902c8e681a7d4929243d6f0d4ec71e806813896e1"
-    sha256 cellar: :any, arm64_linux:       "de2c4359b7966f70a1ea8f8ddf4e69a67c9b41edb16dd17b78862aaed94106b1"
-    sha256 cellar: :any, x86_64_linux:      "36d81dda74a003bfcc18d4f50ac6bf9ab33ced57c9c1d36d51e368eddcfe1383"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/sdl3-3.4.22-b9ab65c47d6a908d977aa0b05"
+    sha256 cellar: :any, sequoia: "0158c6e5f9ebb8299674e7394ef1d104df13ab41df9df380ac72cd43706fabb9"
   end
 
   depends_on "cmake" => :build
