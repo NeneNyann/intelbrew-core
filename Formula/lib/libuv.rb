@@ -15,12 +15,8 @@ class Libuv < Formula
   end
 
   bottle do
-    manifest_sha256 "83fec50f302ba72f662952fba2eae5468b1b3ac04d397855a6abef87bbcb6370"
-    sha256 cellar: :any, arm64_golden_gate: "2fea505cd00bcf4b00c6f39a8a70a7b669b57db9c7ced4195c59221f4647c9b6"
-    sha256 cellar: :any, arm64_tahoe:       "76e5d3743160ff4da9a91f35f1e10614ffef9c4aeafb8f44e8e7b07a9bfa32fe"
-    sha256 cellar: :any, arm64_sequoia:     "fd36aed546040f791778940d56586bbbeaa2f8ed804f1a957b4baf83657d5b1f"
-    sha256 cellar: :any, arm64_linux:       "d0980c41c5fd765f0e2936fccc4ab0e29c147ca464601fca52d2a75621817235"
-    sha256 cellar: :any, x86_64_linux:      "5697a3e2ebf129603045c088824fb7fcf5e99fcf139eeed6239bc50375ad4cae"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libuv-1.53.0-b989f89f9becbe4449fb534bb"
+    sha256 cellar: :any, sequoia: "3933cdba6b38cb5a53762c5ebccf6c02444e1f5b45c10644b6f0ca364d5f7380"
   end
 
   depends_on "cmake" => :build
