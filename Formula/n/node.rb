@@ -1,8 +1,8 @@
 class Node < Formula
   desc "Open-source, cross-platform JavaScript runtime environment"
   homepage "https://nodejs.org/"
-  url "https://nodejs.org/dist/v26.15.0/node-v26.15.0.tar.xz"
-  sha256 "b41e7fba2d7ecb25d3a6155bb6a4308023ac1df783e05ae078d3e24340235f4b"
+  url "https://nodejs.org/dist/v26.15.1/node-v26.15.1.tar.xz"
+  sha256 "d8c56403ffefb6540335541eb03261a3bb107ada6f4f5798b39890f35556e1f7"
   license "MIT"
   compatibility_version 1
   head "https://github.com/nodejs/node.git", branch: "main"
@@ -13,8 +13,12 @@ class Node < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/node-26.15.0-bf56db22857d95e80e8b76d9c"
-    sha256 cellar: "/usr/local/Cellar", sequoia: "4336cbb6bc28a8a613e3d7787ad0f42c448df018856ed2c0708c2e73178f958b"
+    manifest_sha256 "b99d8aea02c019fa07ecee5a0ba43d4a527cd42b396f948d3d75fbbae205d2b0"
+    sha256 arm64_golden_gate: "ed7c2df14836cb77de418117e0ad8ca8d9daa8a75af0498aa3d6c81cb3bf42ee"
+    sha256 arm64_tahoe:       "707287e1bab61dfc36a6d766318ecbf71f89f369e197579c6989a46c2ceddb68"
+    sha256 arm64_sequoia:     "b541f2ccf7e8c9e666469ced4a7829f90102999ccb65d22e3e6ce2a790cb9abe"
+    sha256 arm64_linux:       "ed4cd004a4733a051d5bc99e2352fee1451f178ef17eddd56b4f393e140f89f8"
+    sha256 x86_64_linux:      "b4c05391cde0af46c057eda2382524b6a25b835783d4522b389c71d03f6ebd05"
   end
 
   depends_on "highway" => :build

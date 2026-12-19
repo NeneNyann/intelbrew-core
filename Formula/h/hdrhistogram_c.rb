@@ -7,8 +7,12 @@ class HdrhistogramC < Formula
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/hdrhistogram_c-0.12.1-b31de7ea21f0fab250856b225"
-    sha256 cellar: :any, sequoia: "1bcf8c0692ebba5d6f55038c11570aa5cb6d017624e91299b654c306f824dedb"
+    manifest_sha256 "2d17d280bd07b185227ab2bd91d49b5c856a44f923b9989894db7d2b1b66687d"
+    sha256 cellar: :any, arm64_golden_gate: "1aadec5ca79aaa35ac1a23a67d68b5890d2c94da125ee9ad3b7d6412770296c1"
+    sha256 cellar: :any, arm64_tahoe:       "4fabc58a96b5d3444a23dfdb3963aa6d8b30ce7939ee445b01891822e9236726"
+    sha256 cellar: :any, arm64_sequoia:     "9ac2a2b0243ba0f796abfb23928e0362fbaa1b447354bb24b63fb96c901d0ed2"
+    sha256 cellar: :any, arm64_linux:       "3af4fb4d544da1208e4544b933d318808e7dd0dbbc35bb309bc39afcebcab416"
+    sha256 cellar: :any, x86_64_linux:      "5c10dd53f8f44d1ae7ef10a0ba3247c159b810a418b3a232d447a394289125c3"
   end
 
   depends_on "cmake" => :build

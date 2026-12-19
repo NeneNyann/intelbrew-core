@@ -8,8 +8,13 @@ class Abseil < Formula
   head "https://github.com/abseil/abseil-cpp.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/abseil-20260817.0-bc42838ba45045ac86a1041c6"
-    sha256 cellar: :any, sequoia: "26b658e4a8491d51943d4c05c764c924cf97bbbe22460eb2042599ac2f885fa1"
+    rebuild 2
+    manifest_sha256 "74e0450da9d5298afb54bd0044a3ec9042eb36ee95f103b8d698909e449819fe"
+    sha256 cellar: :any, arm64_golden_gate: "ef98deb27b0ef7862d3e165c4f1af970cf58755894f0fe269cc495390f79d5cf"
+    sha256 cellar: :any, arm64_tahoe:       "c495b6607319fc943d633191d65344021320f6a1c355fff2c54fdd3bf62608c8"
+    sha256 cellar: :any, arm64_sequoia:     "2a8221ad3915a2cc44dcfa1161703684f45cdf4553f53541b01823a9bb8ed704"
+    sha256 cellar: :any, arm64_linux:       "3ead1cc3a5b263bef95600dbab4ba13774489a91ef521fb6df1724e061b30313"
+    sha256 cellar: :any, x86_64_linux:      "6dea888d16304b96a1a0daf107f9ce755c502e046d8dde0c0fbb00a2bf0abde9"
   end
 
   depends_on "cmake" => [:build, :test]

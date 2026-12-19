@@ -1,8 +1,8 @@
 class Marmot < Formula
   desc "Open-source data catalog exposing metadata to AI agents"
   homepage "https://marmotdata.io"
-  url "https://github.com/marmotdata/marmot/archive/refs/tags/v0.15.0.tar.gz"
-  sha256 "3c76ee2d3ad618824eba1106af8f1b22ef447c4df2ea9d1297ebe4868a611998"
+  url "https://github.com/marmotdata/marmot/archive/refs/tags/v0.16.1.tar.gz"
+  sha256 "826e4694c5f5bd694775b1aea19a2e996c3f621da2880116f1a8ad13f2fbf1e9"
   license "MIT"
   head "https://github.com/marmotdata/marmot.git", branch: "main"
 
@@ -12,12 +12,12 @@ class Marmot < Formula
   end
 
   bottle do
-    manifest_sha256 "df26162f7ae9611c2d2fb0b4381e7be3a8d6749112674537b50aab9b01a976ad"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a6100a7a413450f540e511c062e8fdc5a35618381e7a6347a4164e82b7ec4843"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a6100a7a413450f540e511c062e8fdc5a35618381e7a6347a4164e82b7ec4843"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a6100a7a413450f540e511c062e8fdc5a35618381e7a6347a4164e82b7ec4843"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f308aeed0a14e80ef6cc07cee59394b0e1f3c57efb7ae55dd73af4fc860a03df"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "98a2939291d9bb537292291bd7cf7326e34fc4fbcb6e8910abc0135b99630d1d"
+    manifest_sha256 "2fdbc334ce088cea11ff237749e04ea8e2d13cc1d3770f3786242babf7c55e28"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1d27e7e4dc410b5647e3e79374756f9480b4f9e4d29af9cf452ab8271d94eaf2"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1d27e7e4dc410b5647e3e79374756f9480b4f9e4d29af9cf452ab8271d94eaf2"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1d27e7e4dc410b5647e3e79374756f9480b4f9e4d29af9cf452ab8271d94eaf2"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "b19349396c277e88cf34c6ac0d06d7acf2d5b88c47497f97e8af49ed4e65a422"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "91fe35042f8819d1cc919acecf8a6097b847d49aa0d2002abcd445fca110bfce"
   end
 
   depends_on "go" => :build

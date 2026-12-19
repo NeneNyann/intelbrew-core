@@ -24,8 +24,13 @@ class Llvm < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/llvm-23.1.7_1-b66f4748fb772cb10cada3fa4"
-    sha256 cellar: :any, sequoia: "c1d926a08494cdb91b8cb092aee9ff8339e10baf12730713381e51886b859238"
+    rebuild 1
+    manifest_sha256 "2b484c45b41b75fccd1a1fab80c1ead4c44b1c63bfe53d48f97ff37fb9fd6ae1"
+    sha256               arm64_golden_gate: "ff27e8860945b9fc32e838103161cbf277ff6cb87496ec66ddacbd14ee536477"
+    sha256               arm64_tahoe:       "7aecc9db9bddb9916cd9ecbc7a6840f42bad5bb0aae1da3c3a3ef59fac2d1384"
+    sha256               arm64_sequoia:     "797b440e00bcd040be72a7df7cc42c438e014740f2f89cef6ba385d149ebcfcc"
+    sha256 cellar: :any, arm64_linux:       "a5b5ee2c281439e728c987d293299d5e2d0426367eda6f199145294ebf90b5e4"
+    sha256 cellar: :any, x86_64_linux:      "00b303711cb5a0d772df5d1739d3bbddbc364864fe3034f657e96f54cd310182"
   end
 
   keg_only :provided_by_macos
