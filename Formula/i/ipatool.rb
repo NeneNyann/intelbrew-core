@@ -7,12 +7,8 @@ class Ipatool < Formula
   head "https://github.com/majd/ipatool.git", branch: "main"
 
   bottle do
-    manifest_sha256 "59f5596dd34256b1477aeec759105c01af114d1591332f0192f75892fbf321e0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "831dfad7cc2c6c2d7fc8cd525feb23be5af7483514ba34a26744a4b1ebfe5c9e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ad205b77d268db2ccb9c362adbe784eb50eca0ab534e3f74bf2a33b881f1e8e1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6c838b2ae3b82ba4206d16f9db6df327e33cf6403b6f223c53cde07d2407fa80"
-    sha256 cellar: :any,                 arm64_linux:       "c9f3479cf8df58ec4476206c18614277f04d8063d065474328a262d7570215df"
-    sha256 cellar: :any,                 x86_64_linux:      "8f6452bf05e810de365a4e8e879e646f335f498cf4b4ea13f771cec7bf464852"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/ipatool-2.8.2-bed5de0928adf369ca9f42391"
+    sha256 cellar: :any_skip_relocation, sequoia: "db3cde08a3f7dd0b11b58b386e5e11d9773349bf4c89363d45b0a1d5db8d5fb9"
   end
 
   depends_on "go" => :build
