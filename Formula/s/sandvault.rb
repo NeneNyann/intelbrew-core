@@ -1,15 +1,16 @@
 class Sandvault < Formula
   desc "Run AI agents isolated in a sandboxed macOS user account"
-  homepage "https://github.com/webcoyote/sandvault"
-  url "https://github.com/webcoyote/sandvault/archive/refs/tags/v1.51.0.tar.gz"
-  sha256 "3a5fe6f66e8560a463c5eb8c449cebb4d9ebae21140b9bb72a9f92481ca6785c"
+  homepage "https://sandvault.codeofhonor.com"
+  url "https://github.com/webcoyote/sandvault/archive/refs/tags/v1.52.0.tar.gz"
+  sha256 "ee04ace941868eeb8c592576d60bb116965782c65e4e147df2169a410b147f52"
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "ae602e87adcdce184ef0ec22b6b4e06ab9815489a100e88f8d52bff956df2cb2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f9fba700a5855216edc6265493894060dd9b49bbb41a7677b4b0f8e13dbd5d6d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8d28ae59a30d593c23f420c7d68d804e2277a756ef46cfb2c529f6065f2135c4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "17d82c5944dea1626659f89bf3fb3eaf4202b843d1fae4cbcc6157082fa1b3ba"
+    rebuild 1
+    manifest_sha256 "f78004e4625902c5a41ad87e3d9649920e9d5d437e47e64475e0416abac36b2b"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6d1dc5962a3eead0a1ec50b48d04430524a8c6a237265e5f3d2b1b3d06a78183"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "863e8774ffbffffb5e3c11b32bd2f0f1e25b414f3a116b55cf7d8a5807ac6d48"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "caab68e28d1f2e13fe46590c63158defffac641a835846f60ca566816927f9a6"
   end
 
   depends_on :macos
@@ -38,6 +39,7 @@ class Sandvault < Formula
       system "cargo", "install", *std_cargo_args(root: buildpath/"helper", path: "sv2/crates/helper")
       libexec.install buildpath/"helper/bin/sv2-helper"
       (share/"sandvault2").install "sv2/agents", "sv2/browsers"
+      generate_completions_from_executable(bin/"sv2", "host", "completions")
     end
 
     libexec.install "guest", "helpers", "skills", "sv", "sv-clone", "sv-agentsview-setup", "sv-gh-token"
@@ -52,6 +54,7 @@ class Sandvault < Formula
       help = shell_output("#{bin}/sv2 help all")
       assert_match(/^AGENTS\n.*\bclaude\b/, help)
       assert_match(/^BROWSERS\n.*\bchrome\b/, help)
+      assert_match "#compdef sv2", shell_output("#{bin}/sv2 host completions zsh")
     else
       refute_path_exists bin/"sv2"
     end
