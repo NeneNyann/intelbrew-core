@@ -13,12 +13,8 @@ class Simdutf < Formula
   end
 
   bottle do
-    manifest_sha256 "17dc984d39fc0025b48f2e8d45e92ebef55307e69bd02349f5a1e91e2079c97c"
-    sha256 cellar: :any, arm64_golden_gate: "bdc54f5a20b97d526eefcb63ec0a16ecf108b7dcb5c5fcbf008b599fd7d2c934"
-    sha256 cellar: :any, arm64_tahoe:       "1807bddde7fd61df6ca2df0323d9d518fb419316d737fa45ccf98e6cde4cfbd1"
-    sha256 cellar: :any, arm64_sequoia:     "82531503fca193a279da5d4b950f5a3a2e2bbcf9a1e970c0f16cb96479fa4b50"
-    sha256 cellar: :any, arm64_linux:       "05257518aabcd3646a3e5e4cdb9bb5108737c7780cd53f5c860605e485676e70"
-    sha256 cellar: :any, x86_64_linux:      "57a287447adb0526f30be029ce1a80e0c9bdadc541c519a32e296caaf490e927"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/simdutf-9.6.0-b75ed539b0b3219fd9f0333cc"
+    sha256 cellar: :any, sequoia: "8024b8f40b677c6df8e49ba3a92d9644f139b7fb4d7625f7adf88ec383ce2b9d"
   end
 
   depends_on "aklomp-base64" => :build
