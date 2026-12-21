@@ -8,12 +8,8 @@ class Merve < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "1cc52da536f921b7ff16571b9d03c0d73547ea0355caac712d7ca0fdb78f708e"
-    sha256 cellar: :any, arm64_golden_gate: "1e8e7af6ca0d834a16d978b2a2f832e027bc6795079b2dd8355531c682a2f3cf"
-    sha256 cellar: :any, arm64_tahoe:       "ec6b2ed0f3bf298442424f7d74eeff54e46862132a49af6f293a64357ba09f06"
-    sha256 cellar: :any, arm64_sequoia:     "469030a3d1ac2ac841b48b826a9413b50f3d58c308144de5b535ddb2cbbbefcf"
-    sha256 cellar: :any, arm64_linux:       "5134da1f80fa02f744d48a5522634bc73b1482c9ab14b7d40ae432fffb0992c2"
-    sha256 cellar: :any, x86_64_linux:      "abcf2b156feac66a0a37c7aa02158b0d99f2606034106dc9549f0d7d82ec8e33"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/merve-1.2.3_1-ba742cedbd46206fc4dc38019"
+    sha256 cellar: :any, sequoia: "5ffa53fcab43592d7013e68932a70558429d63768605fbc78ac85684215d55b0"
   end
 
   depends_on "cmake" => :build
