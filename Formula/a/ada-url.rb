@@ -9,12 +9,8 @@ class AdaUrl < Formula
   head "https://github.com/ada-url/ada.git", branch: "main"
 
   bottle do
-    manifest_sha256 "386541febbda5bd1f97ce07e2ba3b22bbd5ed7cdfb2f6c0c413efe45e4cf33ed"
-    sha256 cellar: :any, arm64_golden_gate: "5f41eec9afc3b1f215afc878bc57f11a49d41c3766b0d9afd0e20a9065ca6348"
-    sha256 cellar: :any, arm64_tahoe:       "b3d898a784183ac876fef7d4ef78af0306fac91a040d24613b4d070643a00ddd"
-    sha256 cellar: :any, arm64_sequoia:     "f519126a76c9a9e63b17776e981e9e1214eac57f7a5a6b74454f4b8e441638b5"
-    sha256 cellar: :any, arm64_linux:       "e19ed249329ff2f364f245c8ac27479e429ff0b9cc100f18dc1526ae4942c70d"
-    sha256 cellar: :any, x86_64_linux:      "8df91b355b8d051a0c01b3be492a5c776ee23c1e78c3d4e885af80300218cfd2"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/ada-url-4.1.1_2-bc3bec0ead653a3f8525523a2"
+    sha256 cellar: :any, sequoia: "d07d94ea08354b5b3afb7e748c4ca0495a78feaf802e4335fd8295ed16dd4c9d"
   end
 
   depends_on "cmake" => :build
