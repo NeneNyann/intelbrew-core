@@ -8,12 +8,8 @@ class Simdjson < Formula
   head "https://github.com/simdjson/simdjson.git", branch: "master"
 
   bottle do
-    manifest_sha256 "ac3ef84c5a4e912af5f059c1813b7763ab75b7b898976112ec2daa7acad9b175"
-    sha256 cellar: :any, arm64_golden_gate: "54504ae30e561958c44d1bd9688bff18ef1f1626aca3ef09ddaee3cc149378f5"
-    sha256 cellar: :any, arm64_tahoe:       "e923874f0290eee08bd4911b12fdfc734dadf938bfd30086cbca6f2ca92ba701"
-    sha256 cellar: :any, arm64_sequoia:     "2bf29f7fddb92575ad174394481a676855538c34aad7ba941b89166cddcc0f33"
-    sha256 cellar: :any, arm64_linux:       "08d97161ef1ab8199ad2dd74bf46272a85fc2074e4cd026fe30a6b932cda9877"
-    sha256 cellar: :any, x86_64_linux:      "dd31e9d9f604be8559db09b06555d326611d9061badda67eb61f590ee16ab108"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/simdjson-5.5.0-b2310492ac46980986fb0be54"
+    sha256 cellar: :any, sequoia: "10ece8d30cf2a318b2ecc4591246bd4992f947adbd1e5bfe117224e36c197b0e"
   end
 
   depends_on "cmake" => :build
