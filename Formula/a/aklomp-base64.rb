@@ -7,8 +7,8 @@ class AklompBase64 < Formula
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/aklomp-base64-0.6.0-b437d5d7121a7bcbe0c6c4179"
-    sha256 cellar: :any, sequoia: "b56b60123af6cc0a1e8405ce6e738e9b7e2a18b0e4fd9a67d7496fdccee28996"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/aklomp-base64-0.6.0-b5c949b6bacbc1840ddf96ba0"
+    sha256 cellar: :any, sequoia: "35860bac5d2da468c1ecc4b2a863d001b2efb8eb91281ca4ada1aef2ddfec29f"
   end
 
   depends_on "cmake" => :build
