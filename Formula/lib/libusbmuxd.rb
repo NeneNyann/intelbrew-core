@@ -8,8 +8,8 @@ class Libusbmuxd < Formula
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libusbmuxd-2.1.1_1-b218d98c395a8d88f7529987a"
-    sha256 cellar: :any, sequoia: "3d7234627fe9f6e58ad92434c7b62a0bbde96761323a3775c4f10e9b7bde8e72"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libusbmuxd-2.1.1_1-bc64b8a4f865f5a71f1c0830d"
+    sha256 cellar: :any, sequoia: "bb0c5c16fbdad4c9dfbb60ef941b8fc611c96216e27165df4b2bd395bea2a014"
   end
 
   head do
