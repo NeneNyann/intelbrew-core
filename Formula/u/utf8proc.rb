@@ -8,8 +8,8 @@ class Utf8proc < Formula
   head "https://github.com/JuliaStrings/utf8proc.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/utf8proc-2.12.0-b076b45a4781d5b6823773f2f"
-    sha256 cellar: :any, sequoia: "5f3d4f42079aa8e62d4dd8fbc98248ec0c5ea11c046fcb3a8b1ce6f21abc1471"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/utf8proc-2.12.0-bbd39bb3168e52338cd50e07f"
+    sha256 cellar: :any, sequoia: "2dbd0dfbf20cfb6eb7d05a934fe71cae9609dc0dba45c6f91fc17a8ff0d3c7ba"
   end
 
   depends_on "cmake" => :build
