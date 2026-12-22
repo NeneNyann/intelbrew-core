@@ -13,8 +13,8 @@ class Simdutf < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/simdutf-9.6.0-b75ed539b0b3219fd9f0333cc"
-    sha256 cellar: :any, sequoia: "8024b8f40b677c6df8e49ba3a92d9644f139b7fb4d7625f7adf88ec383ce2b9d"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/simdutf-9.6.0-b2ceee33efae12bc9adb4f4e1"
+    sha256 cellar: :any, sequoia: "09c83fadf01bfa25236b1266d138032a5fc8045dae368c1763f0a7072c8eca74"
   end
 
   depends_on "aklomp-base64" => :build
