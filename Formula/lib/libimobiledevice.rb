@@ -21,8 +21,12 @@ class Libimobiledevice < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libimobiledevice-1.4.0_3-b84d1d47f0541326756de7981"
-    sha256 cellar: :any, sequoia: "2e6301d843fdea58f8faec16fa282c880ef95a320c59a694cefbb20b5e802853"
+    manifest_sha256 "585c39fc4808a579d866965f8594420ee7aa5158f35a2ef4cee6a6905e9dd5bd"
+    sha256 cellar: :any, arm64_golden_gate: "bc7cae16faf4ddedf0d6c75652bf0c82dd674fe96ed601917aaa3e70a714b549"
+    sha256 cellar: :any, arm64_tahoe:       "2d6452378134837c5948786665ae1084b73e26cc63ca7038775b8c8a63f0587e"
+    sha256 cellar: :any, arm64_sequoia:     "0dbe0bb370482fac0ab4198e5b0bf8b12dd81aebdfcd5bea9245987cf8054a9f"
+    sha256 cellar: :any, arm64_linux:       "4b58c01ae36e0a0ec96ed195ae542a3e495b3b4818b4940a8dfa4447a61ba02a"
+    sha256 cellar: :any, x86_64_linux:      "4ea9919dd1a53b560232ad9e9c8a955b4c6735dc2e24bcde616dc52342aec0df"
   end
 
   depends_on "autoconf" => :build

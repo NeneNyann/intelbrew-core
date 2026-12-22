@@ -1,18 +1,18 @@
 class Mddog < Formula
   desc "GitHub-style terminal Markdown viewer with big headings, diagrams, and math"
   homepage "https://github.com/qu8n/mddog"
-  url "https://github.com/qu8n/mddog/archive/refs/tags/v1.18.0.tar.gz"
-  sha256 "252520c1fe2bdd92d95d1aa4d6f36c956036e66521288a1a0c5f2df6398c21dc"
+  url "https://github.com/qu8n/mddog/archive/refs/tags/v2.0.1.tar.gz"
+  sha256 "c37d30e76fa588823f4a1c6a4ae388e3c54b1b3b78b5aaffb3cfd177b29d2ac0"
   license "MIT"
   head "https://github.com/qu8n/mddog.git", branch: "main"
 
   bottle do
-    manifest_sha256 "64141a2365f58068e8e46907de858ed2524f96243a9961237bd57afe7b130619"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2c2aa30e6d74c222a0df7ba3dd821ce99cec019875614e988cd9ff7ea5d26990"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4344f99dada7e67c6d682e681a14e852c614bfadb552dc14d371d87ff6bf50df"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "01b4a23fe9323a7ef0fd5daa90e4898149d9950a38493e6cdd8a4e55f6ddebc3"
-    sha256 cellar: :any,                 arm64_linux:       "2739d7356aeccbaf825802c6092864ba87d0f626eec41047b1ab274aa51e9b0b"
-    sha256 cellar: :any,                 x86_64_linux:      "302f80f1eb9ceeacb22005cc54852331b1bf519d3a23063269c4ee40021aa65c"
+    manifest_sha256 "536b95a6365927f446302129c6cb1c546a615d1bd55437951ea3d6a485a46b68"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bbad828b75410f0656f4ef0d1a6bb7d6827e06e2159700e633b75acf3ad4c8ca"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0cc60777e12f32a031cfe64ab1c6cbc5b28f2f0add02cb18e8cac8cfccbc174d"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ec3d14541413ee0911082b5a5c759a7aa49c742600f1e970b6dd7ec135ffbf63"
+    sha256 cellar: :any,                 arm64_linux:       "a398f4c5d7b8f65126dcd8936b0bc4e8050c9132dc2e8aff6b7097c7a1d65663"
+    sha256 cellar: :any,                 x86_64_linux:      "495c369b4e49b789bd11f23195934d00b07ce89d4fbbe89aeda76c3fb13c5fc6"
   end
 
   depends_on "rust" => :build
