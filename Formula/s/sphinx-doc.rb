@@ -11,12 +11,8 @@ class SphinxDoc < Formula
   head "https://github.com/sphinx-doc/sphinx.git", branch: "master"
 
   bottle do
-    manifest_sha256 "ab76766cdb381308dbb7ee3408ea969403925e3f7eda781fb6440ea292ab0b54"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fe0b08874f25c96f490b3f9f20419981fad8a2b9732085bba88bc8d1b34c63f1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "efa29f7412f5c3b69ae00b2c02da151657af607cc3ffdd0e1e11d949b2e44524"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "bd6575db67f1c9617a99703960e2a7ac073ac544ff4c1bce6284126a7f2f2aa4"
-    sha256 cellar: :any,                 arm64_linux:       "e9b078482368ea982a1bc6b5cccff96a3b35012071985d5760c0307ca0f53ccd"
-    sha256 cellar: :any,                 x86_64_linux:      "e3e60b9f4d1f16f5b16694aacd7f446bf66ce6d1e44af66412a550a146b5e785"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/sphinx-doc-9.2.0_1-b9d10639e95333dea9fbeee4b"
+    sha256 cellar: :any_skip_relocation, sequoia: "3b1de5458ae20821918c241048bd2cab01f1ac513ea343ec5efcc422ef194474"
   end
 
   depends_on "certifi"
