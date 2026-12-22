@@ -8,12 +8,8 @@ class Libplist < Formula
   head "https://github.com/libimobiledevice/libplist.git", branch: "master"
 
   bottle do
-    manifest_sha256 "0499ce094baf8f4b315878521180073f39c2f5e7dc05f1d8b84613fc64e6591a"
-    sha256 cellar: :any, arm64_golden_gate: "a4db7e31ae04ba91f073b718b46d3d2806d8c817b91e833332513bf9f12e7b00"
-    sha256 cellar: :any, arm64_tahoe:       "d1642033fb826c1c05b7e0e6a2304cd2b6e5a430981ec53a6ce8cadef2af10c0"
-    sha256 cellar: :any, arm64_sequoia:     "f28f6414165c35d958ba7e97cd74fbce29fa03a7588f5d58cd80158a8887d8e5"
-    sha256 cellar: :any, arm64_linux:       "b73dadc92a09364dd5ccdcf0697a3a8442671405b100af562eb1f9a1d914ec47"
-    sha256 cellar: :any, x86_64_linux:      "0673139757668aecbd679d22ce0773b4e537c2cac7b90ad32211204848cbbfab"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libplist-2.9.0-b6eb06fb1297dd817ef2c9e1b"
+    sha256 cellar: :any, sequoia: "8f5d3296c27ccaa3a4c2baa4595ace22f34e3448d309eb9a2dc7d506cd7d4191"
   end
 
   depends_on "autoconf" => :build
