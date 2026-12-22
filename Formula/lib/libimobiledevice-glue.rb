@@ -8,8 +8,8 @@ class LibimobiledeviceGlue < Formula
   head "https://github.com/libimobiledevice/libimobiledevice-glue.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libimobiledevice-glue-1.3.3-b865fd915e5d7fec453da33b8"
-    sha256 cellar: :any, sequoia: "d989c0759f13e22ded2f37dd8a44d99c6ba9f93c1c81d498b8fd3374677f3f8c"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libimobiledevice-glue-1.3.3-bc1888d3ae7bda74362026f6a"
+    sha256 cellar: :any, sequoia: "33e973e8446f5d0080ab1138ba07a83d2a4c7173b5f3d03869645a95116b273c"
   end
 
   depends_on "autoconf" => :build
