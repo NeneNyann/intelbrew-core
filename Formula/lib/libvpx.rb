@@ -8,8 +8,8 @@ class Libvpx < Formula
   head "https://chromium.googlesource.com/webm/libvpx.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libvpx-1.17.0-bfa1e2c9e0dbf851b03f369ce"
-    sha256 cellar: :any, sequoia: "c91d066b07806e9490b7e62e91bed5f7fe3bab1eef6c6476604c0d742f9073a5"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libvpx-1.17.0-b5550459651461ff4b3972511"
+    sha256 cellar: :any, sequoia: "b7e06241f4659f933486c58702b19f7018e5ccd2c5d3adf2bb72f493f8584a77"
   end
 
   on_intel do
