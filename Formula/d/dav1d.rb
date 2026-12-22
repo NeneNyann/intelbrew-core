@@ -7,8 +7,12 @@ class Dav1d < Formula
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/dav1d-1.5.5-ba9321419890762e90a057e4e"
-    sha256 cellar: :any, sequoia: "72cc653a13acc563f4fa17ec09545bbf377142c09b0202a60189eba79240457b"
+    manifest_sha256 "48c8ad95a194dc6dcc026b7eb263b8f937edd43a332d34bb49fff78b2f293445"
+    sha256 cellar: :any, arm64_golden_gate: "824ec3f105944cdd7093689462715263a67e77c5ba1b40b9f89ad519389c5232"
+    sha256 cellar: :any, arm64_tahoe:       "b6d59d5f336a5f3b053e5e4de4aecd17c0d6c2a6e38e116fa5803241f7af1019"
+    sha256 cellar: :any, arm64_sequoia:     "fb6c682102acf636d05f80ce535e9dbc3963d3940051c27fb1c51dd526b4a125"
+    sha256 cellar: :any, arm64_linux:       "fb752ed4ff2fe2d608d38728bdc341e8162a86a071915ea24eacb3da6b7e16cf"
+    sha256 cellar: :any, x86_64_linux:      "04635411a388d6c4570fd0d0276520b18f407fc023100829d8b4f82a7cd72b24"
   end
 
   depends_on "meson" => :build

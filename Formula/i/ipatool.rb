@@ -1,14 +1,18 @@
 class Ipatool < Formula
   desc "CLI tool for searching and downloading app packages from the iOS App Store"
   homepage "https://github.com/majd/ipatool"
-  url "https://github.com/majd/ipatool/archive/refs/tags/v2.8.2.tar.gz"
-  sha256 "7c560dc530f3c3308d09383ea7227fbed426c99db8e3c6c6420d00b08042240b"
+  url "https://github.com/majd/ipatool/archive/refs/tags/v2.8.3.tar.gz"
+  sha256 "3cf212a7ef0cc254fe78028f9a0db959a5fb66a9723b118dd8e20fe194e4e2ca"
   license "MIT"
   head "https://github.com/majd/ipatool.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/ipatool-2.8.2-bed5de0928adf369ca9f42391"
-    sha256 cellar: :any_skip_relocation, sequoia: "db3cde08a3f7dd0b11b58b386e5e11d9773349bf4c89363d45b0a1d5db8d5fb9"
+    manifest_sha256 "0061b0030d98cd93a26cbc240861f33672e0c4db93a4c5040d6252d1b72e3702"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bdfa50b67ae3f49a82db5ab41cb926b3810c94c2ebf0099141eeb8b2277866c8"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8b6456af4b66bb0004732139d454304a61d95547646ce84e7c68bb7a8ca50d06"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7be90834a6dae82df2d3a6285954788693b121f085efef2aefe4c4460a1cddf1"
+    sha256 cellar: :any,                 arm64_linux:       "3fa7d752bb8577f355d9e298b6ef5cd9b4f60a97a0129d0a439173c0f819af6a"
+    sha256 cellar: :any,                 x86_64_linux:      "4f365b8333f66b5675753a76282b1ad7a942f403f127e2e3aff44a4d946853c9"
   end
 
   depends_on "go" => :build

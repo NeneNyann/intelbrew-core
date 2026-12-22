@@ -1,18 +1,18 @@
 class Rclip < Formula
   desc "Local, offline image search for the terminal"
   homepage "https://github.com/yurijmikhalevich/rclip"
-  url "https://github.com/yurijmikhalevich/rclip/archive/refs/tags/v5.1.2.tar.gz"
-  sha256 "9f878be4e4f83be6518e594f910ef3a9f2e01cd8ae9436bfebb236b820ce1e71"
+  url "https://github.com/yurijmikhalevich/rclip/archive/refs/tags/v5.1.4.tar.gz"
+  sha256 "bf314abe928a301d346d62fb6c6d3228f6dd96ec70756c7389011275ba6d6575"
   license "MIT"
   head "https://github.com/yurijmikhalevich/rclip.git", branch: "main"
 
   bottle do
-    manifest_sha256 "23954205e8ee883751e4ff09e3dece5700d40639ba07532f4ef597677b7cf5b5"
-    sha256 cellar: :any, arm64_golden_gate: "928945de850d321209e0a3402f16d7366d2cc32597a4110142d45823b8b6b6f3"
-    sha256 cellar: :any, arm64_tahoe:       "723d900b013b53603736cadc278446a8dd15654c4dfcdfd1340c4b3f42a626d5"
-    sha256 cellar: :any, arm64_sequoia:     "bad052397ee7ddf075d63431316975bb43517cc17b622bfee20bba22e9235e32"
-    sha256 cellar: :any, arm64_linux:       "c41feb8d8c9b4bcb98b34ff9a319168f17bf61271e5259d672972d153cec6ff7"
-    sha256 cellar: :any, x86_64_linux:      "8d40b24beca7b88dac7cfa50ab38416f1c45146bf30cc3688979d44e57ec3b6b"
+    manifest_sha256 "b436871638791167d1ce34d7d7f5667aa939e84132bf49d68375fac99530e6e0"
+    sha256 cellar: :any, arm64_golden_gate: "c826ebc6b382afe61a0405875c68a70427ec0976521f2542c932ff83dca614ac"
+    sha256 cellar: :any, arm64_tahoe:       "33decb31c694c8339e042c1da289800925d1ae87d236fcaa752a6b2bb08a1436"
+    sha256 cellar: :any, arm64_sequoia:     "30b0a8dfad336666400dcf0e667d6e6a1c67d36bb11475e3de7d5d4ed9df683f"
+    sha256 cellar: :any, arm64_linux:       "7490eab0cbe6e2c5a2c6e991eb6e17fab2f419b83069aa629c610e6161bfeeeb"
+    sha256 cellar: :any, x86_64_linux:      "58c7193f29e17358d2a46b3cd1b4dbcd9b5f565449676beb47d8d652dd031473"
   end
 
   depends_on "cmake" => :build
