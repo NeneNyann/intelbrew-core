@@ -12,8 +12,8 @@ class Libksba < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libksba-1.9.2-b7461a114ab823aa4d296985b"
-    sha256 cellar: :any, sequoia: "b4317f9a1dfa9172d3e48d961379672b8ca35421e034d398bcb411ffe4a951f0"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libksba-1.9.2-b015e7b4542c8f546787b3d47"
+    sha256 cellar: :any, sequoia: "850de4505ac1bb44a954e53aca73a777e8a4636ebb9257e57958aebacab524de"
   end
 
   depends_on "libgpg-error"
