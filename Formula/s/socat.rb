@@ -13,8 +13,8 @@ class Socat < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/socat-1.8.1.3-b1a89cf27c081fae114be4d58"
-    sha256 cellar: :any, sequoia: "cc6c14f9812ed8ab449ead85f2d4fa2ee972b93ea5b877dc88c622a4101bcc16"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/socat-1.8.1.3-b15c1ee05852f9c8cff4bb70a"
+    sha256 cellar: :any, sequoia: "77084205d0f7f8f50eb3027eb36e7011f7eaad23b3098da8d8a0429820795383"
   end
 
   depends_on "openssl@4"
