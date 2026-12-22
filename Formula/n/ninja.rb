@@ -13,8 +13,8 @@ class Ninja < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/ninja-1.13.2-b5b1fbdc6e97d34e5c1ee3a8a"
-    sha256 cellar: :any_skip_relocation, sequoia: "3b0f7b7029e3d3c95e3099e6ec3316f36c06c5d7e21d8dea7df85494d3513c32"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/ninja-1.13.2-b9560f9ede500088f60ee1859"
+    sha256 cellar: :any_skip_relocation, sequoia: "5f8194e20ad0b69697ca09ac150e9ce4e43d80b7d3d775b647a0f435832eaaf8"
   end
 
   uses_from_macos "python" => [:build, :test]
