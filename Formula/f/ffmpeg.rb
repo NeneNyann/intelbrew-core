@@ -17,8 +17,8 @@ class Ffmpeg < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/ffmpeg-9.1_1-bafb6756da979ec4fb1f2ce81"
-    sha256 cellar: "/usr/local/Cellar", sequoia: "058ed13696c3f7b17ca2ffded59299572db2e7ced7aad808e6fdf967e0151b50"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/ffmpeg-9.1_1-bc79fbfda90a4b44215b8cb20"
+    sha256 cellar: "/usr/local/Cellar", sequoia: "853c0e635cfee70d429806ef716043361d7dac495b3f7bd90ecf8ce84816459d"
   end
 
   depends_on "pkgconf" => :build
