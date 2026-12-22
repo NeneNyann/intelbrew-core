@@ -18,8 +18,8 @@ class Cmake < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/cmake-4.5.2-bd09477c28ea3bac2928b6476"
-    sha256 cellar: :any_skip_relocation, sequoia: "530a58d5a8b8b71c26bf1700b6f13bb3e5399c5f34124c91c92e27a32ea4b19e"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/cmake-4.5.2-baa630b663c9fd2e79f5fa55c"
+    sha256 cellar: :any_skip_relocation, sequoia: "b129013def883b9dc7f934836519222a4ef2d2be7d4d1b76ffbd559a7c99d813"
   end
 
   uses_from_macos "ncurses"
