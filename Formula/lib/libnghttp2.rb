@@ -15,12 +15,8 @@ class Libnghttp2 < Formula
   end
 
   bottle do
-    manifest_sha256 "e9dfe7a9f4f69027eda16ee2cb4fa743c5ad056c67bf32cff04070551f7b7886"
-    sha256 cellar: :any, arm64_golden_gate: "ab0e383722f337558a573a0a3521c4e430214e0186e5eb818114f38bb4ac851f"
-    sha256 cellar: :any, arm64_tahoe:       "dfedc443228d046b7874a2f9e66bb3a9ee178fd110226f546fbcac70f777dbd7"
-    sha256 cellar: :any, arm64_sequoia:     "066d2dc9a61119231661882d4ea63be12aa91ce75337c833e64e3486ffc4b0d4"
-    sha256 cellar: :any, arm64_linux:       "4fe125c40eabf9b004814dc5c2ae24b03af7bb4afd5ee5657e671eb76e426edd"
-    sha256 cellar: :any, x86_64_linux:      "8e99d60023a07c5d1f69269977e115f3bab45d0f6be22792a50105f2f0b8cebb"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libnghttp2-1.72.0-bebe687a80345e1ed37ffdc14"
+    sha256 cellar: :any, sequoia: "65401df320d89807ed2ff6e9709ac9f9b58bbf3fbf42de16420e5fe8cc093ddf"
   end
 
   head do
