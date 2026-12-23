@@ -15,12 +15,8 @@ class Pnpm < Formula
   end
 
   bottle do
-    manifest_sha256 "3beccc1c43e35beac5c3c01bdb8a2fc015d2de01476a3eda3efe7f2d94694953"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c8ed6103853f22f16f192e0ede8f347ef8d14c203b2dd3fd558a35c34417baab"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9b56894c4b6d40f871185f48f4b313629bab82034599821b1bae06ef8b21b7dd"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d6edcf37816a0c9db348e9a9b2ad1175abce9d3d8ca2a397e675dd9131f38f84"
-    sha256 cellar: :any,                 arm64_linux:       "82a738725f4be474486cf0d5e83aa6815ab343459b0ee07233561a286b61bd44"
-    sha256 cellar: :any,                 x86_64_linux:      "5f3c4052b67a0d8a6ec41e9df06fdfb88fc653b196b6931a97b3955e0c2eaf3b"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/pnpm-12.30.1-b43c3a50a6f6cc1c6d16560ee"
+    sha256 cellar: :any_skip_relocation, sequoia: "1d64af0d921d6f52692048823defa76a1399e73504277aa9837c5e3a3c1530fa"
   end
 
   depends_on "esbuild" => :build
