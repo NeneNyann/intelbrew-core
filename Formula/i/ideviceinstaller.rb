@@ -8,12 +8,8 @@ class Ideviceinstaller < Formula
   head "https://github.com/libimobiledevice/ideviceinstaller.git", branch: "master"
 
   bottle do
-    manifest_sha256 "79528eab96eab180b7bd52e7a4ebb218811a72a154d7adde7dc514b82425e4bb"
-    sha256 cellar: :any, arm64_golden_gate: "783a52cd63a8bd83da70629412867b42951c032ab636a3e30c1623c3d9c6d68c"
-    sha256 cellar: :any, arm64_tahoe:       "cba84b18352c707bb4534a221338c05b19a24998de67e3320c8d175c185ddbb4"
-    sha256 cellar: :any, arm64_sequoia:     "2f2b9109bfa4982df1cd3e130ba6db7ff539a9c943811b33145b3638effb78f2"
-    sha256 cellar: :any, arm64_linux:       "0595c695d0ba36875661388078864451a7c5afbd6acb680384b1442bc75b7bd0"
-    sha256 cellar: :any, x86_64_linux:      "8390ecac85f7899e901d45f2acd5bf23fb6660bc6f5d04db02d81af89f53c76d"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/ideviceinstaller-1.2.0_1-bd5e2bb39e7580d891368f071"
+    sha256 cellar: :any, sequoia: "50a540232fdae026ff042b7649627e0f3ca34bd99c7ae388dfb83857866797d2"
   end
 
   depends_on "autoconf" => :build
