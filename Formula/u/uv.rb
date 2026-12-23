@@ -8,12 +8,8 @@ class Uv < Formula
   head "https://github.com/astral-sh/uv.git", branch: "main"
 
   bottle do
-    manifest_sha256 "fdedaa0050a801402acd6ada7f8ee7d8f8eb3685996ec74404722ce0e3a5160e"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "55e609da6436e7a1624f5cd6e058f61df738efbe58765368c3892f6b0c23a187"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6e79e45aab96699a7cea4497e27c661f6d4c42c5bc1892c027f0887288a48c8c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "30c2ad7d918d8af461b79a2396235ca1448cd81aee5da69fedd0859a49d92e9b"
-    sha256 cellar: :any,                 arm64_linux:       "09a8fc069e71f9633ca323ae3fd5e7d85246ca1e0533d9c501d914ce2aef0953"
-    sha256 cellar: :any,                 x86_64_linux:      "ee91e2641afc9b7dcb7ccb4966f371cc97d9297b4be11643eb149e51cd77f2da"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/uv-0.14.0-b303741c6a748aa690f708e14"
+    sha256 cellar: :any_skip_relocation, sequoia: "c251fc8efdb3034220714b77e4efc4839f98fe6a219de999e3a3bf11f0749806"
   end
 
   depends_on "pkgconf" => :build
