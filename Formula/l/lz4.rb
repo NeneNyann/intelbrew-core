@@ -15,12 +15,8 @@ class Lz4 < Formula
   end
 
   bottle do
-    manifest_sha256 "2a269d8a51916b85dddee53d18310b7576d8757156e936197386a04263e22579"
-    sha256 cellar: :any, arm64_golden_gate: "bdeb8fe76add1adc73400a7616a6394baa2e7eb071f6b38c03cfd26ebb631044"
-    sha256 cellar: :any, arm64_tahoe:       "39c5a14a9a3b9254faffac6a3a7dc282860a02cd13660975506c7421278e56bb"
-    sha256 cellar: :any, arm64_sequoia:     "e2405182df5da832736e4540e80eea06b9494a8bd6befe6729b8d9c9e7d3b701"
-    sha256 cellar: :any, arm64_linux:       "9042434674b5044870d3000d53c9fa78936784b59f94da5f609ad47762e17174"
-    sha256 cellar: :any, x86_64_linux:      "5b7ca6470ff304fffb1050ad0e898fed930655740b94bbc4f25051217b70d1da"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/lz4-1.12.0-bf0af97557c30764d340c1b76"
+    sha256 cellar: :any, sequoia: "4176fc984f86ecd3d8933aef74919c09c1e6ab3bcebcb3a9a38be8e8bb827cbc"
   end
 
   depends_on "cmake" => :build
