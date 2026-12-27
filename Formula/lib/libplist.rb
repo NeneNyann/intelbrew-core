@@ -1,15 +1,19 @@
 class Libplist < Formula
   desc "Library for Apple Binary- and XML-Property Lists"
   homepage "https://libimobiledevice.org/"
-  url "https://github.com/libimobiledevice/libplist/releases/download/2.9.0/libplist-2.9.0.tar.bz2"
-  sha256 "4319a1c0941d8f6613246d107943a153b54cc0cfc55ae40ab735a1fe253b915e"
+  url "https://github.com/libimobiledevice/libplist/releases/download/2.9.1/libplist-2.9.1.tar.bz2"
+  sha256 "6ce6f44bcf2127399c3613ecdb79691f3ec71692ce8e8938f1bee9420b8bd355"
   license "LGPL-2.1-or-later"
   compatibility_version 2
   head "https://github.com/libimobiledevice/libplist.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libplist-2.9.0-b6eb06fb1297dd817ef2c9e1b"
-    sha256 cellar: :any, sequoia: "8f5d3296c27ccaa3a4c2baa4595ace22f34e3448d309eb9a2dc7d506cd7d4191"
+    manifest_sha256 "ff6f1cd39a6c491b532517d12cdbd065353e5960187825bc3bac7f1a7a36179b"
+    sha256 cellar: :any, arm64_golden_gate: "ac11c03095c147ae098c44d7465c90191517de44079ff171cd80f9ee9e400946"
+    sha256 cellar: :any, arm64_tahoe:       "68edea04d09fa1579155b20bb3cc4392ff21f44efa84d3eb98c88b74a60103c5"
+    sha256 cellar: :any, arm64_sequoia:     "9f9c83f70c79b328b54b1a2bb67b203d6b5d8a3a5f7f75132df3277a47f03a45"
+    sha256 cellar: :any, arm64_linux:       "0d8b46b30564192307d1d78d026af0568c0c55802349b5c084329d2aab3f7db7"
+    sha256 cellar: :any, x86_64_linux:      "2739be1a121b4fec9ed1d5ae2d00e901ff97cc760f0c2bbf7f8c9bbe9472eefc"
   end
 
   depends_on "autoconf" => :build
