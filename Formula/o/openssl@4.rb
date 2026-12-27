@@ -13,12 +13,8 @@ class OpensslAT4 < Formula
   end
 
   bottle do
-    manifest_sha256 "b39ed6f3f12ff5409166e7017af0dd8838991d4eb8475117f68dddafbb831a90"
-    sha256 arm64_golden_gate: "a7fa87b8faa4ae940da7f0f02121d5f6fbfe9927902ee34b74b89b370ac06d33"
-    sha256 arm64_tahoe:       "6d57611572fb35a691f9ed59e1b1c40901e5db16b7db2d644b69803583444959"
-    sha256 arm64_sequoia:     "5113ce59c9aa7434c1bc3fd30e0c6d8d37454e345d1dba5fbe2d0492a88fc8b9"
-    sha256 arm64_linux:       "3c7d975bf24ad25e0f32ff19b69db43b9bd7775a9f0a789bb76cd3b4a5298335"
-    sha256 x86_64_linux:      "e4271cca849843056792ca62d185f255dd26b855ba7980b6be2c5bc183964b63"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/openssl-at-4-4.1.1-b02616c696b34b1dbeb6a74a8"
+    sha256 cellar: "/usr/local/Cellar", sequoia: "bfcea43a9fa91361946639ab22a11743449544cc1599d3ec62bf9767d83c9f03"
   end
 
   depends_on "ca-certificates" => :no_linkage
