@@ -11,8 +11,8 @@ class SphinxDoc < Formula
   head "https://github.com/sphinx-doc/sphinx.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/sphinx-doc-9.2.0_1-b1a552f2b2ee4d25061668a99"
-    sha256 cellar: :any_skip_relocation, sequoia: "da5ca92b00250bae19d61d91a5401f1491e3660fca0443aa97dceb6f7983c173"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/sphinx-doc-9.2.0_1-bcb958a215945b1d6f89289e8"
+    sha256 cellar: :any_skip_relocation, sequoia: "9d366f6f8ecb3c9854e13eebc7878b528665eb3fed5c1578569ed6d183fe3dcc"
   end
 
   depends_on "certifi"
