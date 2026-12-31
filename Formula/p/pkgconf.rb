@@ -14,8 +14,8 @@ class Pkgconf < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/pkgconf-3.0.11-b125b7e6739e18de4729ca498"
-    sha256 cellar: "/usr/local/Cellar", sequoia: "dc9ef87301760ae6010db9e8dab21254b424d23dc5bf2b8047e1f2d30eba541d"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/pkgconf-3.0.11-b86ce1df40b0ec9b65ce5aac1"
+    sha256 cellar: "/usr/local/Cellar", sequoia: "1162676fb585f8133cf0ec0dae50f79279015643cfcf73afe2af81346aec90e3"
   end
 
   head do
