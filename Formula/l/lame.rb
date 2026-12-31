@@ -12,8 +12,8 @@ class Lame < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/lame-4.1-b0211aacc025cc52580b8027a"
-    sha256 cellar: :any, sequoia: "a643da6216ca7a4fefb5f3d7c9c5ecf6846d53289abee2aa8c3bba0c659de260"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/lame-4.1-bf5a4f55332c658d43f0381c8"
+    sha256 cellar: :any, sequoia: "77349632ff35793a40fb9f48e1b3bec967444f2d0b819dd0a92848685a939135"
   end
 
   depends_on "pkgconf" => :build
