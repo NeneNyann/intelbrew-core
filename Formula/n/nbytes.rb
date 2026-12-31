@@ -7,8 +7,8 @@ class Nbytes < Formula
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/nbytes-0.1.5-beb44c56cc7ed23be528f71a5"
-    sha256 cellar: :any, sequoia: "79f57d93ca76c9c1cf50783b06c05b30394dcdec669f3a25ce7819aaa4021c53"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/nbytes-0.1.5-bf5ed0d2bad88450a6de8c30e"
+    sha256 cellar: :any, sequoia: "9b705896a68c622308c86a865d2d8d7540debbad76fd2d5178e4a54af086ad1c"
   end
 
   depends_on "cmake" => :build
