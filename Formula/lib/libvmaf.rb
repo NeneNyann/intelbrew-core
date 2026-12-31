@@ -7,8 +7,8 @@ class Libvmaf < Formula
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libvmaf-3.2.1-b1b7e5a52657986e871ddb530"
-    sha256 cellar: :any, sequoia: "9963772072b99f2cb9c1340d59ce6f853c506ca24cf9567bcb6ec1e28826c32d"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libvmaf-3.2.1-bae9c95f45e13cc4569491046"
+    sha256 cellar: :any, sequoia: "83c57b37085a13faf508085bf6eb6a09d8002d2ee6cf8faa7d8714db118d64a9"
   end
 
   depends_on "meson" => :build
