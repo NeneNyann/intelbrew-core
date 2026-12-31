@@ -18,8 +18,8 @@ class Icu4cAT79 < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/icu4c-at-79-79.1-b9f503f5c24e8a5e27e4ab865"
-    sha256 cellar: :any, sequoia: "92b0df0eb803b4380bcd71e2a1b242bc0aae804f5a1dd1b76f6dd4f7ac7e9d3f"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/icu4c-at-79-79.1-b0572018ab0f549871dbb0de9"
+    sha256 cellar: :any, sequoia: "196c580d1c37c387288e9ea731e1b79c659733d8b41595db2fba3aac607a9b98"
   end
 
   keg_only :shadowed_by_macos, "macOS provides libicucore.dylib (but nothing else)"
