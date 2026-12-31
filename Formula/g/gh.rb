@@ -13,8 +13,8 @@ class Gh < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/gh-2.108.0-b407d6601011ebc277fac1644"
-    sha256 cellar: :any_skip_relocation, sequoia: "54fc78ab4e3f68fde171d3541821bf069520914da6a1d95187a043d660f74fa0"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/gh-2.108.0-b14034e2116818a2fa70f6a63"
+    sha256 cellar: :any_skip_relocation, sequoia: "0a9dce6c8ce2740862cd950f7c01037b8fa83791c020233d558b492c01ebd318"
   end
 
   depends_on "go" => :build
