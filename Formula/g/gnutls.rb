@@ -31,8 +31,8 @@ class Gnutls < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/gnutls-3.8.14-b9791facb43544c2616b07a5c"
-    sha256 cellar: :any, sequoia: "2dd41b511a253d5d7ad1fde7857afd2cd1f7e13463fa6b2ef401c8b6a5031925"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/gnutls-3.8.14-b50f12ade1574a60598758853"
+    sha256 cellar: :any, sequoia: "57555d841f15b2d2170761349414781cd4932ea9c2ab389757e2628b1732ec59"
   end
 
   depends_on "pkgconf" => :build
