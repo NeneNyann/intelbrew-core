@@ -15,8 +15,8 @@ class Gmp < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/gmp-6.3.0-b4d20acd92697c123611e5e5d"
-    sha256 cellar: :any, sequoia: "d158e0b833c85a6e31f2c4e2221d088db41138e0c304a9e24886b9afe44db575"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/gmp-6.3.0-bb0b8bf3f93226fa2f012318a"
+    sha256 cellar: :any, sequoia: "2980c3f5449ee9caf055df6cb88bededad224eeb161bb6cb14ca987daa5266b2"
   end
 
   depends_on "autoconf" => :build
