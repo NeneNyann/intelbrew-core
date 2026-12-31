@@ -13,8 +13,8 @@ class OpensslAT4 < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/openssl-at-4-4.1.1-b02616c696b34b1dbeb6a74a8"
-    sha256 cellar: "/usr/local/Cellar", sequoia: "bfcea43a9fa91361946639ab22a11743449544cc1599d3ec62bf9767d83c9f03"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/openssl-at-4-4.1.1-b67d7510f874a56391130e75b"
+    sha256 cellar: "/usr/local/Cellar", sequoia: "f1cec347eb0a86c645c5e33afde7b769f51304406564df2e0ce38dff6b62ebd6"
   end
 
   depends_on "ca-certificates" => :no_linkage
