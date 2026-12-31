@@ -13,8 +13,8 @@ class Libevent < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libevent-2.1.13_1-b673a5d3fee6edeb0a5cb2c33"
-    sha256 cellar: :any, sequoia: "9711fa613f2925dc79dc11cc45a17d9afa8b1d06400c2fdb28c1bc6243a98635"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libevent-2.1.13_1-b7982c9661ad3b2bc9e520a0d"
+    sha256 cellar: :any, sequoia: "70180cd3e5cd12a0a30c4e21e4adc4abe907335a57da377ed1a534f89f478750"
   end
 
   depends_on "pkgconf" => :build
