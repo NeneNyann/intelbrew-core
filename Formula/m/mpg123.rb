@@ -13,8 +13,8 @@ class Mpg123 < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/mpg123-1.34.1-be4b38a5db5cc996ef987f6f2"
-    sha256 cellar: "/usr/local/Cellar", sequoia: "f888eb7ccfa4828bb88e4e707d7512b487e0d96d97f66f5b3dc9b77735fd62a5"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/mpg123-1.34.1-bf9056d8e654e4a6dcae358bf"
+    sha256 cellar: "/usr/local/Cellar", sequoia: "6a7fe3dbf34e0421c0c3d9fc5dec9e753c3cb4c09905c33bbf24bb45e5a9b3c2"
   end
 
   deny_network_access!
