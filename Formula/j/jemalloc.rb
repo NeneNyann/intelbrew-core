@@ -7,8 +7,8 @@ class Jemalloc < Formula
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/jemalloc-5.4.0-bc046af4d89340450effd0403"
-    sha256 cellar: :any, sequoia: "fbc06bc6e9cb81572077e6d4efe5e9d483e80d3096cbe825f2bfad771b774f89"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/jemalloc-5.4.0-b5fb37a4f361dfebc65b8c81b"
+    sha256 cellar: :any, sequoia: "761b5374c0a70f7c2ead3b2997ddce52daa3fe0ee4ee1ec83c9134b267490617"
   end
 
   head do
