@@ -7,8 +7,8 @@ class Ipatool < Formula
   head "https://github.com/majd/ipatool.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/ipatool-2.8.3-be19355711d3a529bf355f142"
-    sha256 cellar: :any_skip_relocation, sequoia: "e1e6ef51827a967a03ea5f5192281d4ecee8ae9d4ba311c57031829397d93468"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/ipatool-2.8.3-bc3c0ca3ca9d91ada996d4cfe"
+    sha256 cellar: :any_skip_relocation, sequoia: "5dc8d44b90d570d6ad7004aab4bb3a6987eaf95ec51dce7dcbb1fba4ea7dec26"
   end
 
   depends_on "go" => :build
