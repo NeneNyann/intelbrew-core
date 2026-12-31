@@ -15,8 +15,8 @@ class Libssh2 < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libssh2-1.11.1_7-b28d63f25b2744e463d6fe561"
-    sha256 cellar: :any, sequoia: "d384877242ea2fbb70debc92c5e4cffb35f24b931f0ced83f2376260d1a3818e"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libssh2-1.11.1_7-b0d9265e09f61e21725a44780"
+    sha256 cellar: :any, sequoia: "43c67e4672d5547d01ca85666365b6c7de43231da53269eae2b804400660283b"
   end
 
   head do
