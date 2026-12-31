@@ -15,8 +15,8 @@ class Libnghttp2 < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libnghttp2-1.72.0-bebe687a80345e1ed37ffdc14"
-    sha256 cellar: :any, sequoia: "65401df320d89807ed2ff6e9709ac9f9b58bbf3fbf42de16420e5fe8cc093ddf"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libnghttp2-1.72.0-b5511b2200df2304907805792"
+    sha256 cellar: :any, sequoia: "e0741bdda3dec6b47a27548447f84b38e14e84121c540d8033b2c6f00b271726"
   end
 
   head do
