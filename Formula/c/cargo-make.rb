@@ -1,17 +1,17 @@
 class CargoMake < Formula
   desc "Rust task runner and build tool"
   homepage "https://sagiegurari.github.io/cargo-make/"
-  url "https://github.com/sagiegurari/cargo-make/archive/refs/tags/0.38.1.tar.gz"
-  sha256 "270f2809ea51f5bd5e055a5805640e73fb7dcf558e7843c5b1a5d5b1a8773119"
+  url "https://github.com/sagiegurari/cargo-make/archive/refs/tags/0.39.0.tar.gz"
+  sha256 "95a8a6013b31aa228d4e4b1969c4ed86f6cb4ddf86f963749e73cb88f4f2d95c"
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "9fb894d9c105c42304ea609b7832376c657a125188e2cf3deeb629520cb7dd5c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "be2de4efad2ab8451163c53851a92d5d71be339465823390dab8b4884f5e922e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "41166ca1c703dbfbb2e51dd70f966e1e83fe4fc30f51d0b6158696cf37dba5ad"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e9f6655838ecc5de682afcc08acb37a7b9b0eedbc9ea84f608ba79876ea64b44"
-    sha256 cellar: :any,                 arm64_linux:       "dc942d9d1f12cfd338998ab3c4859eab77a040cde5dd8eddefaa5e6be7559ec3"
-    sha256 cellar: :any,                 x86_64_linux:      "ba8a2d041842d6fb6d11486a0f39c81d5c445806a44e735af7accc525b6c3666"
+    manifest_sha256 "5fb296362066b24b97763c4dc9315a8aee0187543b3648ec0f7e40137705f338"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f0f676d7d252730dd5430b9a2cff823e8fe22c6a3c18b3e61deca921478306a4"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "31742af108ba1ffd0685487851baed1bf9ed676c3318aa323192768b861f9183"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "19996da2a8fcb055a36f5fc73981690d7d263d7857c3d9f54132595c3036aa59"
+    sha256 cellar: :any,                 arm64_linux:       "00c63e561656fe853498b0825159837990c83e7fbee898928211d6b41a494262"
+    sha256 cellar: :any,                 x86_64_linux:      "020b5c28eb807d0acda995a5dc9099d24ee14b4dde6b57f6bf7d557f78cec919"
   end
 
   depends_on "rust" => :build

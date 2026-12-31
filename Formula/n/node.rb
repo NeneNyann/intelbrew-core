@@ -14,8 +14,12 @@ class Node < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/node-26.15.1_3-bd0913592e92109ef0d803909"
-    sha256 cellar: "/usr/local/Cellar", sequoia: "0f3b2c6cb88dad9a14ca8b6821bd2f78d51af238d7a377f4229f04c8c149dec2"
+    manifest_sha256 "0e207befb9ca2bbec0900bb1f1ef62b2f29a438ec47e30715b0ca7a020557d7f"
+    sha256 arm64_golden_gate: "d419a73e31c4484ece35795dbf3d5c1fd983d36f0da14eab092298712e54dc04"
+    sha256 arm64_tahoe:       "e41291163ab2000af16a4699573f148ee66f2aa901fa72b0607c5222d23a06e8"
+    sha256 arm64_sequoia:     "cf4cae0c721cfe3c475fd53c0ee1563ff77540683d87bcaa49b3e4f9b2e46e07"
+    sha256 arm64_linux:       "866479fc3a8a51c30e59bde064d4160f29022f82e4a3fc5106ad9a9d78cdea96"
+    sha256 x86_64_linux:      "b0af37fa6fc8d9d35b6d4e2e3d96ba3c44bb270b1576c68abcc45b6f32392c1f"
   end
 
   depends_on "highway" => :build
