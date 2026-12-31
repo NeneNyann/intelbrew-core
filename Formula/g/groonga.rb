@@ -1,10 +1,9 @@
 class Groonga < Formula
   desc "Fulltext search engine and column store"
   homepage "https://groonga.org/"
-  url "https://github.com/groonga/groonga/releases/download/v16.2.0/groonga-16.2.0.tar.gz"
-  sha256 "f5140ad3a75551e95b36bd1c14fe798cfef657b2c978d0912758b781fc279f1c"
+  url "https://github.com/groonga/groonga/releases/download/v16.2.1/groonga-16.2.1.tar.gz"
+  sha256 "467b328ea7a99d49f527b7f5f90cbc044157baa961d5bbba42af5ded117aff96"
   license "LGPL-2.1-or-later"
-  revision 1
   compatibility_version 1
   head "https://github.com/groonga/groonga.git", branch: "main"
 
@@ -14,12 +13,12 @@ class Groonga < Formula
   end
 
   bottle do
-    manifest_sha256 "4a8550efeb059e7123cbd0ef258fca70cb13407488567ccdbf3a4d270744905c"
-    sha256 arm64_golden_gate: "b4de8d5635dbcf72109e30011608effa0a8acff8ebf32b4242d1aaeeafca5111"
-    sha256 arm64_tahoe:       "cde280e4c218897eb5f1d2e54d2a8c385d37c8b8a286e6f25a004cf7c3e691ad"
-    sha256 arm64_sequoia:     "757c4369b6cad530ab5f6c90beab3a410d1e05a3194b9427794817b7e22bc0be"
-    sha256 arm64_linux:       "493c7b2c577f040fa76077f63a3edef74c9e9f82a296e20210a38e7e6cb8a3ed"
-    sha256 x86_64_linux:      "81e7209a8eb0ad3e0e799d7f49a531269d62c73069de9be74308a6fff2c6bebc"
+    manifest_sha256 "e79f4b0b172797bb5c6f0eeee4191841cb959bfbfd6b652b1b9b7a6678ae9799"
+    sha256 arm64_golden_gate: "781a4522aa1fd4165c25415fa46688c052ec7d542cddb40752974181e6e16137"
+    sha256 arm64_tahoe:       "2fbb0d6127c93f07e1bef9ecdf3d7d1318b2189d16a7f1b8322d117dbf7670cc"
+    sha256 arm64_sequoia:     "f160301fdaa6a77e24a9ff47af1d7bcf51359d3b471eac3b0ef6748bd54d498b"
+    sha256 arm64_linux:       "95512ac0c94d80f33baed84a9ff03222452a6e78a9e2df963f0e778b3f4b0f67"
+    sha256 x86_64_linux:      "04abd8e3bbfddcaed5daf73114b6e320bc2e58210393f533dd02e77e000682e2"
   end
 
   depends_on "cmake" => :build

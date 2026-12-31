@@ -1,18 +1,18 @@
 class Cookcli < Formula
   desc "CLI-tool for cooking recipes formated using Cooklang"
   homepage "https://cooklang.org"
-  url "https://github.com/cooklang/cookcli/archive/refs/tags/v0.43.1.tar.gz"
-  sha256 "8ad05153722ec0238db4cf8088457f8237f958fc82e22168248a9595ff27f85d"
+  url "https://github.com/cooklang/cookcli/archive/refs/tags/v0.45.0.tar.gz"
+  sha256 "d3524a240e9d64cfb8bb168a03647e2105212054039bdfa31cbb7af9ad9fb2b9"
   license "MIT"
   head "https://github.com/cooklang/cookcli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "1224a015cad402ef3767acbbea2d6ff852862627315fbf18b52df574fc80daf8"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "82f1514eed503cc273c918a2fff673604083876997d7a95703f09aedb54f6724"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "44bac0e7974e33a2ff8a8f59fd2ca27f64be9f73cd8655a8a97a6c5154d8eda5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e5bf206abf40f19010300bb6277fa08bad9f07e741290a475b03437a0b682fe2"
-    sha256 cellar: :any,                 arm64_linux:       "54d5bf7cd9670dbe460f2c167506b49a47a133f616dd3fbd5a75c419a9b063ba"
-    sha256 cellar: :any,                 x86_64_linux:      "55cd6a4028756aa01a31dafd51298111d29b7afb1cbd1d69fa39c6bea0816c9e"
+    manifest_sha256 "1cf910f33c0dca24c3f46ae5d3f379ed17624a9ae1452e530e2cb83eb53c701a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e78fd46f73e5a3df8b81e60e8f87f1f144e4671228bb859aae83b487f77eb776"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2c32a1ef25017fef782ade738f6e3b12435e670dc7e9e114965634ab306cadc6"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "893f7aee8ab639d266db65d095419fc700d8d7105ef65316013a1d436f757c25"
+    sha256 cellar: :any,                 arm64_linux:       "b529f2176d658c6603788a7645d3b78a3c35f036a9d8805bc02dd993d8db27a7"
+    sha256 cellar: :any,                 x86_64_linux:      "23ca583df65399bb9c885dbbecab0581658bfb8741c88690685f6afb8ac602d1"
   end
 
   depends_on "node" => :build

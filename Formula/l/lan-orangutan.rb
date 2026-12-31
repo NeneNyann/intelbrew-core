@@ -1,17 +1,17 @@
 class LanOrangutan < Formula
   desc "Self-hosted network scanner and device inventory with a web dashboard"
   homepage "https://github.com/291-Group/LAN-Orangutan"
-  url "https://github.com/291-Group/LAN-Orangutan/archive/refs/tags/v4.0.0.tar.gz"
-  sha256 "cf6a2ab8fe1363f08d153f32acbcf25b6addb1f2fa16888cab686a4c5fd09bc5"
+  url "https://github.com/291-Group/LAN-Orangutan/archive/refs/tags/v4.0.2.tar.gz"
+  sha256 "492ca0a243260bb24b913b94e75993795dd22ad6fd1e5e9b03e54e0489b07858"
   license "MIT"
 
   bottle do
-    manifest_sha256 "a1e12abbe2ef1a128d121e78a2f223250ec6b586f50b34fc5778f9c2ab6b4f80"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "77b7633bfb656aaff0da231edbef1fad22f2f84756bb680a9b914887690bce9a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "77b7633bfb656aaff0da231edbef1fad22f2f84756bb680a9b914887690bce9a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "77b7633bfb656aaff0da231edbef1fad22f2f84756bb680a9b914887690bce9a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "498b2ac2037a3d5a44bf2dd8c736623c6c46ec9f790c5c972f7e2d7d1eefd48a"
-    sha256 cellar: :any,                 x86_64_linux:      "8e9a003d298cc8bdda7812a6451ba0f45be9b5b1c9fb16387bc624b1758dfcb0"
+    manifest_sha256 "13539ada6ca870e3af9ba2e035958db4faca5d2770d8f82e7c7aa37a8ade477e"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0db4dc2b8c42161312502fb96c3035ed20db3561c0d3cd828c5344f3f6ae3c17"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0db4dc2b8c42161312502fb96c3035ed20db3561c0d3cd828c5344f3f6ae3c17"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0db4dc2b8c42161312502fb96c3035ed20db3561c0d3cd828c5344f3f6ae3c17"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "9beef3fdaf83b1eaba5fc286ed98a2a043c1aaf3e9a1b2f7f8dd5cc9a987cdd4"
+    sha256 cellar: :any,                 x86_64_linux:      "e3a265f5aa9953dc7ebb16c3f7cf58925c29727d26656e38b8a5fbfcc590e896"
   end
 
   depends_on "go" => :build

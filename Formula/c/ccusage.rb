@@ -1,25 +1,25 @@
 class Ccusage < Formula
   desc "CLI tool for analyzing Claude Code usage from local JSONL files"
   homepage "https://github.com/ccusage/ccusage"
-  url "https://github.com/ccusage/ccusage/archive/refs/tags/v20.1.4.tar.gz"
-  sha256 "411449c971e80ab38d4c012c2b5c59cab002b170ce9265e131a58f6486fe85d5"
+  url "https://github.com/ccusage/ccusage/archive/refs/tags/v20.1.7.tar.gz"
+  sha256 "c428ac1803cd0c58a381b6234dfd6de30c6af48cd52e3b62168d92741ba0454c"
   license "MIT"
 
   bottle do
-    manifest_sha256 "113353ba787ca5a384f230e21c2ff0387e1e673fa80be7ab7311259ac9b2360f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "872f01e49dfb45f6e52c140a833bf269013af2ba3800bfb9d25667f47b338d4d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "826928ced616fb5d765c08e049503f36b291aba8b0015705dd47eba4338069c9"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5fd7e90cec24bcef39dc90fb7271334764efb1ed8d361a083879a92a54e8f9f4"
-    sha256 cellar: :any,                 arm64_linux:       "24a2b5f24839004622bc4dca11719ca5abdd21bf5a93264ff3cd979ae8f005e2"
-    sha256 cellar: :any,                 x86_64_linux:      "a7616aa30968ab08867b3a936c10404ab202068ade361d238e80db20352fdc83"
+    manifest_sha256 "4b46637f684df958101be8cbad8bd887e16db2c9b76976b008f2aa649cefda5a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "72565af60faef6ea412919bf66a84bf5646794dec03c40a0527f521e0df3d03f"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fd762954918124ce865430f719de46e82077b0ad00040936dab0b809d526abb4"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "54040bf59c4bd268d1ddfd81831bbfa297239e73aa814d98a2c1e278ef5809bd"
+    sha256 cellar: :any,                 arm64_linux:       "4349f7ba1b54d95c6f1dd303f4a6f7d4e0254082d7e3fffa0ad4fca8521b572d"
+    sha256 cellar: :any,                 x86_64_linux:      "8998525d8165c5f5dd3a06da14ee8bb080f2a8f2d4292f7d609f1fed1cacdc23"
   end
 
   depends_on "rust" => :build
 
   resource "litellm-pricing-json" do
-    url "https://raw.githubusercontent.com/BerriAI/litellm/4245250aea426c9f27b39a3f75bb611a036eeb1d/model_prices_and_context_window.json"
-    version "4245250aea426c9f27b39a3f75bb611a036eeb1d"
-    sha256 "5c57274b8b388e6c5e94a22fd1b608b52363c5faebf915a6a7c05f09ce057d56"
+    url "https://raw.githubusercontent.com/BerriAI/litellm/3730a82f6dfe5e9c972058eee30517cec209c9ff/model_prices_and_context_window.json"
+    version "3730a82f6dfe5e9c972058eee30517cec209c9ff"
+    sha256 "9ad832f77e94c63de6b776f927f04277b23ea3cb7873d8d0f954b9defd2432af"
 
     # Fetch the latest available resource
     livecheck do

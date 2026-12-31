@@ -6,19 +6,21 @@ class Licensee < Formula
       tag:      "v10.1.0",
       revision: "fb924e7b69b81488092ddbc183afa5ebe45abf1a"
   license "MIT"
+  revision 1
   head "https://github.com/licensee/licensee.git", branch: "main"
 
   bottle do
-    manifest_sha256 "d643e25696c1c9d038d5844aaa5856fe8088e9b79be0ae9eff90326ce781bfb7"
-    sha256 cellar: :any, arm64_golden_gate: "795ab47b71b96b3e0a29d9775aee1ddb786bc468dab747c0cffe91e1f6006e69"
-    sha256 cellar: :any, arm64_tahoe:       "bacf988b99ae3158b2ece6936b6f51a64098b08201dd117d860683b0e532e0d6"
-    sha256 cellar: :any, arm64_sequoia:     "a21a560dbbb44a499515ba8d9855e76b02b7f564d4bd578e64b965316c284822"
-    sha256 cellar: :any, arm64_linux:       "3fb77ed96223ef5ffecb544954bd33d4ceb8a29f2ba540d3262ccdf4cbc966be"
-    sha256 cellar: :any, x86_64_linux:      "44b80fe940da793cabc81bd8c0bc2924bc7f9653fce84f702659db569cf04524"
+    rebuild 1
+    manifest_sha256 "66def1d5ce8fc720803a74d0ff9d421d32a3415e49ebee60e9edb75f373c3da8"
+    sha256 cellar: :any, arm64_golden_gate: "08036253200ab02fdf14bfa23d672dc577bde0408dd28ba1c9ad999d47d75ce2"
+    sha256 cellar: :any, arm64_tahoe:       "8e7d023a57847a6b948dd9adecd68b724bd6717f1a215b5290a92a14c628a1a4"
+    sha256 cellar: :any, arm64_sequoia:     "4271d197cf8be6ff71a1ab3f174b5a278f3e00d45647efd5231c8cb00990b316"
+    sha256 cellar: :any, arm64_linux:       "af4f3517be7ebd4743592b8912f3c3d41022514ba38885859717333f1b6c239e"
+    sha256 cellar: :any, x86_64_linux:      "c62699d2259ef1694ceedc1a1c78c2e0db6655fce54b96bb112be01a3cc09d7d"
   end
 
   depends_on "pkgconf" => :build
-  depends_on "libgit2"
+  depends_on "libgit2@1.9" # TODO: migrate to `libgit2`, https://github.com/libgit2/rugged/issues/1019
   depends_on "ruby"
 
   uses_from_macos "libxml2"

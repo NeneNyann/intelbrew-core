@@ -1,21 +1,18 @@
 class Unshield < Formula
   desc "Extract files from InstallShield cabinet files"
   homepage "https://github.com/twogood/unshield"
-  url "https://github.com/twogood/unshield/archive/refs/tags/1.6.2.tar.gz"
-  sha256 "a937ef596ad94d16e7ed2c8553ad7be305798dcdcfd65ae60210b1e54ab51a2f"
+  url "https://github.com/twogood/unshield/archive/refs/tags/1.8.0.tar.gz"
+  sha256 "09de2a5ce990ea3df2f654e40c01420d043a5fab1c41abda0098d238b244c22b"
   license "MIT"
   head "https://github.com/twogood/unshield.git", branch: "main"
 
   bottle do
-    rebuild 2
-    manifest_sha256 "a4b997be1628d110ac98f09216dcc28e864aea520c350c8bef982474726d9d54"
-    sha256 cellar: :any,                 arm64_golden_gate: "9ef07e6994a41893d935b2397f138d8de450c622b1194ec87f2856fb41547a47"
-    sha256 cellar: :any,                 arm64_tahoe:       "514e1303fb016b6d992a623aba29ae24ee49afcb23a1ce920b3019be881cc257"
-    sha256 cellar: :any,                 arm64_sequoia:     "a73e18ad8dc26a08d17407ff380f8ea0916bc82defb10642e2d0c5d762ee2d38"
-    sha256 cellar: :any,                 arm64_sonoma:      "c09b334a22d22b168419ce8d4baa9ae20ce43f894ab218e0343c8341b63234e0"
-    sha256 cellar: :any,                 sonoma:            "d6cea6a06ee0aaa549a7fd124733839eaeb078df6b5bbf18be9222550aa77a11"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "88d0b260f43f9d5d0749fb0625244ccf78443f02549cf4c23aab3b9f458639e3"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "1689300dc52442fcba8de2ed3c07c8eeecc2430bf6f95861354e14c5f01ab23c"
+    manifest_sha256 "4ae853a118c75b0b241c11be453ee29f73478c20fa63ae7e71022856b3a3877b"
+    sha256 cellar: :any, arm64_golden_gate: "e099107956623edb5433d569eca300e3e71bd78967744b4282b328d3e90eaf8b"
+    sha256 cellar: :any, arm64_tahoe:       "28b0348ae06f3917a67055fef8c3488536892823ebe63ba134354311ec0d5a8e"
+    sha256 cellar: :any, arm64_sequoia:     "c34a0300f58fb55458eda25f3d61f928dc3c88dde6976c6684652a26cc65f8b0"
+    sha256 cellar: :any, arm64_linux:       "dd9ea1d8c176da6f3c4c7483e4c1cf5885ca685b5dd2654c8a3043ea1a7dbea1"
+    sha256 cellar: :any, x86_64_linux:      "da956551623a1cabf9e801ee4e2bed7acc4cce63a8396dd6fcc741cd5f18b72b"
   end
 
   depends_on "cmake" => :build

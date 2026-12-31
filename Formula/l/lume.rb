@@ -1,8 +1,8 @@
 class Lume < Formula
   desc "Create and manage Apple Silicon-native virtual machines"
   homepage "https://cua.ai"
-  url "https://github.com/trycua/cua/archive/refs/tags/lume-v0.11.7.tar.gz"
-  sha256 "70e16c738b6d52a2522f528cd7cf49841ba35605a59cc393de4e3d4219c52b79"
+  url "https://github.com/trycua/cua/archive/refs/tags/lume-v0.11.24.tar.gz"
+  sha256 "bc9f5b00c1e3b3aaac0ebbfe4aa12e34b606f14fba3d7dd82bde0a96304d45bc"
   license "MIT"
   version_scheme 2
   head "https://github.com/trycua/cua.git", branch: "main"
@@ -17,10 +17,10 @@ class Lume < Formula
   end
 
   bottle do
-    manifest_sha256 "5220ef0e9710a3ff037822385ba48d04103d28a8d79fe62d7ffaf3a164c88e37"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c1d8fd8b781129853f762570ba0c40f37ad24831d064f4ba4b5f0fa5a5e66395"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3c23ba8827529cb7f1bf9eb26ed4e5c76737eab1bb75d1e6b855794385b24e46"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "bee60fb5d22a04ab4df3aae91d11d5d280ae1758b59f51b8f8424d6a8f905cea"
+    manifest_sha256 "f3c26788ec1f1e3908dfe250cee5037234daf3c10a9767dd9c4e418acbd22b0e"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3f6b8a5871a8a2a771454cfe4c286d3327b639ab583fb3a826e650c532ec4eda"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "75b319afcc0f724edd2b3e50120193e32df5bc70016580e00b6dc21dbf9ccd51"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f91c3bd16cbdc2db64e9465cceaee779bda1262d23833c9cfbbd7867a0a8afa0"
   end
 
   depends_on xcode: ["16.0", :build]
@@ -37,8 +37,7 @@ class Lume < Formula
 
   def install
     cd "libs/lume" do
-      # Swift Build bypasses our compiler and linker shims, so use the native build system.
-      system "swift", "build", "--build-system", "native", "--product", "lume", *std_swift_args
+      system "swift", "build", "--product", "lume", *std_swift_args
       system "/usr/bin/codesign", "-f", "-s", "-",
              "--entitlements", "resources/lume.local.entitlements", # Avoid SIGKILL with ad-hoc signing.
              ".build/release/lume"
@@ -66,11 +65,14 @@ class Lume < Formula
     assert_match "No virtual machines found", shell_output("#{bin}/lume ls")
 
     # Test management HTTP server
+    ENV["LUME_HOME"] = testpath # for `server.token`
     port = free_port
     with_test_process(bin/"lume", "serve", "--port", port.to_s) do
       sleep 5
+      token = (testpath/"server.token").read.chomp
       # Serves 404 Not found if no machines created
-      assert_match %r{^HTTP/\d(.\d)? (200|404)}, shell_output("curl -si localhost:#{port}/lume").lines.first
+      assert_match %r{^HTTP/\d(.\d)? (200|404)},
+                   shell_output("curl -si -H 'Authorization: Bearer #{token}' localhost:#{port}/lume").lines.first
     end
   end
 end

@@ -3,17 +3,17 @@ class Mycli < Formula
 
   desc "CLI for MySQL with auto-completion and syntax highlighting"
   homepage "https://www.mycli.net/"
-  url "https://files.pythonhosted.org/packages/d9/66/b2d74784e19146662fa60fb6ca03f7d77ec8586486515ff58610317f1ea6/mycli-2.34.0.tar.gz"
-  sha256 "e94e9b570fe47a606694dd6541ebf421c58cbba5bf961c3f2d6a63ebcc053206"
+  url "https://files.pythonhosted.org/packages/e2/57/bb30fba1f96339af7d1102a1390f0673cebd9618438b974ebb89a64236b2/mycli-2.36.0.tar.gz"
+  sha256 "72205c83c7039b072b01f457b953c4c3c93f3504646ac9ce50ea9bf31ab4880e"
   license "BSD-3-Clause"
 
   bottle do
-    manifest_sha256 "ad49dbe4b1b3061ef7ecd5458b98121b26428d67d68f289113b1c399a5ffdc5b"
-    sha256 cellar: :any, arm64_golden_gate: "91cf765dcd593b681f737243b656ec443994de8533d8b5d4e7f91013cd056bd2"
-    sha256 cellar: :any, arm64_tahoe:       "b193b8c067632fb54d93b1d251a6636cd6f8d5dc3f41a0197478f62315731185"
-    sha256 cellar: :any, arm64_sequoia:     "7a9e8eae6fc61bf90535d34269d1ad45e058901df544ec01a6dae594e59166a4"
-    sha256 cellar: :any, arm64_linux:       "83ab7eabc48eded756b90d9029cd765122690279877017ab805ed7e08de95874"
-    sha256 cellar: :any, x86_64_linux:      "4996434af1117a77bd0df1145e6d7d525ba66d20c094417adf08f6279fea72e1"
+    manifest_sha256 "15818a243080dbcd399d3c2c453cc3e900b86880580d013a42f4f99954823264"
+    sha256 cellar: :any, arm64_golden_gate: "2cf909cc3b6eb16acd7431cbf20e7b176a8ccddd8f6fe1980d5369fa22e79663"
+    sha256 cellar: :any, arm64_tahoe:       "402da5b632f7eb9679bff8c1b7b13a301da4fd9b30b319fc8f058698c9bd14eb"
+    sha256 cellar: :any, arm64_sequoia:     "b7e85585ef5b33179ce553ff90f3581459b3435ac3ddbeca1777f89c8b228c0a"
+    sha256 cellar: :any, arm64_linux:       "ed22aa8d79ff9c9b923766432513abda3d663e510a161ef555852332cf218aa3"
+    sha256 cellar: :any, x86_64_linux:      "f8c55b285c5a2eb2b256b4d35396c021df72be99e8e06e4c0cc5136b770f92b3"
   end
 
   depends_on "cmake" => :build # for rapidfuzz
@@ -52,8 +52,8 @@ class Mycli < Formula
   end
 
   resource "cli-helpers" do
-    url "https://files.pythonhosted.org/packages/43/5b/b7a2e82c9bc2653dbb2bfa4cf2d90cc8911376d28615fa445db7c7c8966e/cli_helpers-3.0.1.tar.gz"
-    sha256 "e981b0d4f78cca56db6757037b45eede9afaaf400bc203ef6fc6e16797989cee"
+    url "https://files.pythonhosted.org/packages/d6/bc/344aff5ec6151b047d9cfdaebf2d59e1733115f6c4338530b0199bbc540f/cli_helpers-3.1.0.tar.gz"
+    sha256 "9f45f294511ed2cb7638ae87034c781df98ac3db227776ce7bad64a491cbcd23"
   end
 
   resource "click" do
@@ -87,13 +87,13 @@ class Mycli < Formula
   end
 
   resource "httpcore2" do
-    url "https://files.pythonhosted.org/packages/b0/7d/326e14a6cefea596280dabd176cdd5c3dc81eb26e5df68105b74c6015661/httpcore2-2.18.2.tar.gz"
-    sha256 "a794e9d7aecebfa87b67cb0d1b4db07eb307ffb7775c6c95c7f9de2e7b1c791d"
+    url "https://files.pythonhosted.org/packages/da/9a/50587607177dc0b4e9dbbae00aa0d91d5a5cbbe6a8e3b1c07e83c6f63592/httpcore2-2.18.3.tar.gz"
+    sha256 "2858fe01d639a391f488c05ae5b25bf1dbda68a61ae334ec39eada14c47a16b4"
   end
 
   resource "httpx2" do
-    url "https://files.pythonhosted.org/packages/87/14/df83a1a4c537d28c33ad5aaa023e3bfb8d30ba362b11786c13e3424dcf82/httpx2-2.18.2.tar.gz"
-    sha256 "2efbda213d2f2d3dc92516b7269b18f038fde2abdaaec9a57f14fa169fee22db"
+    url "https://files.pythonhosted.org/packages/a3/e2/f52fcca84fc1aa4d298ab59933cd1de05ec31554d13a6a1d16b1f232056b/httpx2-2.18.3.tar.gz"
+    sha256 "be9122026a4477fca06babfa5f6f328e8c65049b40b3bd8544cf2b9cf7d3c1a0"
   end
 
   resource "idna" do
@@ -197,8 +197,8 @@ class Mycli < Formula
   end
 
   resource "puremagic" do
-    url "https://files.pythonhosted.org/packages/a7/8d/4d60110e23f445e2dc106340f9bd5f422bb6c540f4fb21086d3ee44b52ab/puremagic-2.3.0.tar.gz"
-    sha256 "b54e4a69dd37c50bacc879380f132382ab4e9a935529628c8975abcc73e10640"
+    url "https://files.pythonhosted.org/packages/f6/0e/ad59e8e4416de8ecec1ed3a40efd9c5846fa1f0c7aceb71957b2e2214f21/puremagic-2.3.1.tar.gz"
+    sha256 "9952f4aaba65e90f6fda5c99badc0c4c20dce475591ba2c7eefea616cc950915"
   end
 
   resource "pygments" do

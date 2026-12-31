@@ -1,9 +1,9 @@
 class OathToolkit < Formula
   desc "Tools for one-time password authentication systems"
   homepage "https://oath-toolkit.codeberg.page/"
-  url "https://download.savannah.nongnu.org/releases/oath-toolkit/oath-toolkit-2.6.15.tar.gz"
-  mirror "https://download-mirror.savannah.gnu.org/releases/oath-toolkit/oath-toolkit-2.6.15.tar.gz"
-  sha256 "8ad24aa9ff13c0edf3efc2573d90e85cf8b5ce7e82c08042574c1591f9d91eaa"
+  url "https://download.savannah.nongnu.org/releases/oath-toolkit/oath-toolkit-2.6.16.tar.gz"
+  mirror "https://download-mirror.savannah.gnu.org/releases/oath-toolkit/oath-toolkit-2.6.16.tar.gz"
+  sha256 "d43ec8f97e6eb1b43bc07e0a6ae62f355c52eb2d4433f3321d7631bfb457b8f7"
   license all_of: ["GPL-3.0-or-later", "LGPL-2.1-or-later"]
   revision 1
   compatibility_version 1
@@ -14,12 +14,12 @@ class OathToolkit < Formula
   end
 
   bottle do
-    manifest_sha256 "a2f021bf94bcf213443eaa6c3b125ac2d9e6448668dd407faf8847eb8b3164d2"
-    sha256 arm64_golden_gate: "105e3fd83b633bf6997782f273b543eca735f70486fe89372aa0bb3f41999d87"
-    sha256 arm64_tahoe:       "2bbd6a571051d2636fe7d17d6d55ac1b69ba9e04375f39dae39909b14dd5a4db"
-    sha256 arm64_sequoia:     "0615216e69455c0f2a2f6f8e2ced8e7c73da55ca2f636e43aa21c887f04ca1cc"
-    sha256 arm64_linux:       "8b1f26d6d999b30fd2df65bb1b1a6cf431fc56d3cf6abb26536a9e062b327e6f"
-    sha256 x86_64_linux:      "996eaa6198b5db2abeb586835784c2ffd98fc1964ce45a26278c35595fb83a41"
+    manifest_sha256 "89a3bc7db7a89d86680d79a7730aba4bf3f732eddfe8cb83de28e5bac3d00e52"
+    sha256 arm64_golden_gate: "c2e37a223880f5e48c01a65e050644fa66466f52b4973995dd7a17c75b18cecd"
+    sha256 arm64_tahoe:       "377cc4e735f4fb413a9bf8b504c994fa354d0c8c16ff36e8b72aa49934e3850f"
+    sha256 arm64_sequoia:     "b5151f72351c08845915d79b7b36b19ee937cecb0cc4d33c8e47753918227d0e"
+    sha256 arm64_linux:       "b41532946595bb7f14fee431b64e15dc4fa77c9d94e13ddcc58c56cb11a87ef4"
+    sha256 x86_64_linux:      "02b0688712193a47236696ccb974c52bb9338d579bd940d141907a2c155b1d2d"
   end
 
   head do

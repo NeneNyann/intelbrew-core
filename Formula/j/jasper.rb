@@ -1,10 +1,10 @@
 class Jasper < Formula
   desc "Library for manipulating JPEG-2000 images"
   homepage "https://ece.engr.uvic.ca/~frodo/jasper/"
-  url "https://github.com/jasper-software/jasper/releases/download/version-4.2.9/jasper-4.2.9.tar.gz"
-  sha256 "f71cf643937a5fcaedcfeb30a22ba406912948ad4413148214df280afc425454"
+  url "https://github.com/jasper-software/jasper/releases/download/version-4.3.1/jasper-4.3.1.tar.gz"
+  sha256 "db46f2dd921728a445ecbe278b4e7e4781fd05fded093744474aadb02835f2ec"
   license "JasPer-2.0"
-  compatibility_version 1
+  compatibility_version 2
 
   livecheck do
     url :stable
@@ -12,14 +12,12 @@ class Jasper < Formula
   end
 
   bottle do
-    manifest_sha256 "f855a9b96ffd6a5974c2050e25e29faab618e7fba14e89744fe0401a0a3ad4bc"
-    sha256 cellar: :any,                 arm64_golden_gate: "b2fd38a58326e4784c9336c4541627d35d993b90b6a84683ecc205d0933d4b94"
-    sha256 cellar: :any,                 arm64_tahoe:       "bc734fadc3ec13b979742b8be1aec388ae7ff06f514057253397af67f302ff96"
-    sha256 cellar: :any,                 arm64_sequoia:     "ff2667bbb901e39492d5e814f13d435ddc04dde4344e507cac25161c8797626b"
-    sha256 cellar: :any,                 arm64_sonoma:      "2e320a3cb0f577443687d560be32f8a82a8656a639d9048a3f5a330aced98566"
-    sha256 cellar: :any,                 sonoma:            "3405ea02f8b961bc9e3ffbe4129b3d357c8040a7290f29944d5dc875ffffd6fc"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "55dd397df06c897cd1809379a46a825266001fc180ed5543014c30aaa4d0564e"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "42e56bdae47308719c6a31f311c8b5a0ffd11cb4d98e69e7a81309ab0245562d"
+    manifest_sha256 "bbe9a46301919e6c354742651628f11b5bb476b466d8a6decafcf63228b3d145"
+    sha256 cellar: :any, arm64_golden_gate: "9c0087941c221df7231f28d9ba18ec802d43300d88f7be6b42cd400488539e22"
+    sha256 cellar: :any, arm64_tahoe:       "d0f42e9680dadcff05f88611248ced26fc1ff5b44629090c90b25f09a6c33226"
+    sha256 cellar: :any, arm64_sequoia:     "c246020287b5f21b0c2465aa5e8eaa71d37592cfa4d1c2deb88b19e024ad206e"
+    sha256 cellar: :any, arm64_linux:       "b6fceded8c450828ae2c6309e100fc5de4f89f5773cf86063ee03b08db9d27c0"
+    sha256 cellar: :any, x86_64_linux:      "ef70b0bfe69f231dab882c1b7046072a00c09e67c3349dc429a7c8e42ec98126"
   end
 
   depends_on "cmake" => :build
