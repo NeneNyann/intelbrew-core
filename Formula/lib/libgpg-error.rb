@@ -12,8 +12,8 @@ class LibgpgError < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libgpg-error-1.62-b209962fecd095b89504a1ff9"
-    sha256 cellar: "/usr/local/Cellar", sequoia: "e70a9260846b70ba00c93ec79b78a07b0cd41f46ec311536cd75932843f72b73"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libgpg-error-1.62-b566901493a58f6f3cac6e296"
+    sha256 cellar: "/usr/local/Cellar", sequoia: "d95138709d41841855c51ccee0b799184af26651339898890fd45831dbc6e885"
   end
 
   on_macos do
