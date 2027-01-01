@@ -8,8 +8,8 @@ class Ideviceinstaller < Formula
   head "https://github.com/libimobiledevice/ideviceinstaller.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/ideviceinstaller-1.2.0_1-b7fcd2a4916443357716cdc1d"
-    sha256 cellar: :any, sequoia: "53b4bc8f2c73fdde3e66ea6517046d8191b28bcd2b1d4b34827f72a358b546a8"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/ideviceinstaller-1.2.0_1-b772f970ff72eca8163026e5e"
+    sha256 cellar: :any, sequoia: "c1c1d013ef7492f162a2e64f46d584d2fdfd3522bd7c444619ed139eb8108bd4"
   end
 
   depends_on "autoconf" => :build
