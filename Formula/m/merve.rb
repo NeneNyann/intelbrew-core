@@ -7,8 +7,8 @@ class Merve < Formula
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/merve-1.2.4-bea002b98e508c25150bcb56a"
-    sha256 cellar: :any, sequoia: "6ed0a97e69976ce5f18fbb91ac4d437b8d8718b3a432cad44356c4ff2569cfae"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/merve-1.2.4-baac9c404a1d3bffddcb8fe21"
+    sha256 cellar: :any, sequoia: "fed8cdc79cf85d04e85e908c94523c9503e7fe270419795185621a64238cb926"
   end
 
   depends_on "cmake" => :build
