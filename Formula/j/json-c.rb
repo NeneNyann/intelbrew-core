@@ -13,8 +13,8 @@ class JsonC < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/json-c-0.19-b5e7e65de8ef911692079c24f"
-    sha256 cellar: :any, sequoia: "fc9c2fff92157bcf141e4b9c43c3e035ec8fb90bdaa1bdd028424c1bd5f61f93"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/json-c-0.19-bf71d9dfdb78e37954412fdb9"
+    sha256 cellar: :any, sequoia: "ac4e6c7051833dba4bdb9891e34dd05072ca53222c3a2b6e55c4ee386fbb73de"
   end
 
   depends_on "cmake" => :build
