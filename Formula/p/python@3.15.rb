@@ -12,8 +12,8 @@ class PythonAT315 < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/python-at-3.15-3.15.3-b1dd1d0463c5ae9ff7ad79eeb"
-    sha256 cellar: "/usr/local/Cellar", sequoia: "2c30842d16994bfec944bbdfa80b28ea868a371c65413c8cbb97d30a03accbba"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/python-at-3.15-3.15.3-bc0d9d3998c957c978660cef2"
+    sha256 cellar: "/usr/local/Cellar", sequoia: "252a3ae8a2f0506be1bb1a9b7261b35d95cf6f49e35edece5062d43571e39291"
   end
 
   # https://devguide.python.org/versions/#versions
