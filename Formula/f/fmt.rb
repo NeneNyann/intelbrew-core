@@ -8,8 +8,8 @@ class Fmt < Formula
   head "https://github.com/fmtlib/fmt.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/fmt-12.2.1-b7181253d33c3c3f326ac322a"
-    sha256 cellar: :any, sequoia: "2b1445a4b3688bbf7e6310f349388e1a424eacd28c5662e35810d1a073346a1f"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/fmt-12.2.1-b657d4c647b9fe91e9e3b14c2"
+    sha256 cellar: :any, sequoia: "70087de3aaa2acb7428862ef4c0a0c108b03b7449c533cca38313e4604ad1016"
   end
 
   depends_on "cmake" => :build
