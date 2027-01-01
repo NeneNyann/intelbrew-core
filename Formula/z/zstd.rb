@@ -20,8 +20,8 @@ class Zstd < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/zstd-1.6.0-bc6a4199abb47e593d4535031"
-    sha256 cellar: :any, sequoia: "30a3e6d101718cdc7c4dc5283f27e63fa4917d9d6d9447e9973128da5d924df8"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/zstd-1.6.0-b015ef830621f18ffa0163681"
+    sha256 cellar: :any, sequoia: "319b89f29dd0cb27a189d284e5195e3eeb2618e46384bb3b932ffd85484df270"
   end
 
   depends_on "cmake" => :build
