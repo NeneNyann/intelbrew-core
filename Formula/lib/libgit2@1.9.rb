@@ -12,8 +12,12 @@ class Libgit2AT19 < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libgit2-at-1.9-1.9.8-b6f45d60f7a95998f00d2a429"
-    sha256 cellar: :any, sequoia: "16d354596a23522f2eaa43dc96de80be13aff3bae5014c1f8bc5694acf0dd1ef"
+    manifest_sha256 "116b1e2119473f870796307937611898461c3276463879cb9c817e154858b5f9"
+    sha256 cellar: :any, arm64_golden_gate: "1e5634132315c9c7bf3bdb2b2f4ef56a687f623c08ca7137937e4b1f0d6a95b7"
+    sha256 cellar: :any, arm64_tahoe:       "203084a3ccebf22952e4e042f07b2f67e07122c24da909f4520e2eaf692a55c9"
+    sha256 cellar: :any, arm64_sequoia:     "743dbcaf5c97e2f8009e4cd6c476fab43c88b2690afa35709aa934d8e8c556d7"
+    sha256 cellar: :any, arm64_linux:       "51639267347d547ce6f972b07bb5402c0b67c5b670deeedd75f9785da7765804"
+    sha256 cellar: :any, x86_64_linux:      "604b60b7480969543f49f5a057d7cb76ace65a761d5bd038a6b84282675af3bd"
   end
 
   keg_only :versioned_formula
