@@ -12,8 +12,8 @@ class Mpdecimal < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/mpdecimal-4.0.1-b6f5132695201a40235ea8ce0"
-    sha256 cellar: :any, sequoia: "b801019ec80a95ebd2f9427e01af5e57e53ca9fa97ab182b3aa5a8cb3ee7c35a"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/mpdecimal-4.0.1-b5f903eec186e784b70d3c93b"
+    sha256 cellar: :any, sequoia: "b4a6e60263e4ed7560c77b87d00d3111ab922c310942476df59200fbcc480f3a"
   end
 
   deny_network_access!
