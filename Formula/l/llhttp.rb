@@ -7,8 +7,8 @@ class Llhttp < Formula
   compatibility_version 3
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/llhttp-9.5.0-bf4c206e5e9584ebfc28db764"
-    sha256 cellar: :any, sequoia: "282fb6dcc684c79addbb8093312a00c43b11d4f5e9f72f2df9cdccbd82b03b7e"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/llhttp-9.5.0-be9939d3afcfe9e3ce96bad60"
+    sha256 cellar: :any, sequoia: "bda88ee57291739f8a4ff47252b76ec6555c8def3816d0891a33867ad880119c"
   end
 
   depends_on "cmake" => :build
