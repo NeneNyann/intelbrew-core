@@ -8,8 +8,8 @@ class Libtatsu < Formula
   head "https://github.com/libimobiledevice/libtatsu.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libtatsu-1.2.0-b49cfbc42cf3604dba1f75bb4"
-    sha256 cellar: :any, sequoia: "e67a061f949204ae73dbd5c42f324123442ed5c7185951aa152754f3487a7eb3"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libtatsu-1.2.0-bc4af08e2e7f428c3685a02d5"
+    sha256 cellar: :any, sequoia: "467db119664ae7a3dbc52b987fd9429a69d7233e1bac559b71c9d8de11644d28"
   end
 
   depends_on "autoconf" => :build
