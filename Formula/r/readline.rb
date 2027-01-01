@@ -75,8 +75,8 @@ class Readline < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/readline-8.3.6-b87812bf23387d0b7efb38660"
-    sha256 cellar: :any, sequoia: "815dcf562bc03471876a8ea9e902e079b6d7960eb812b0ae06737ce079440855"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/readline-8.3.6-b6499c4f7a1ad05cae585477a"
+    sha256 cellar: :any, sequoia: "c284a9b0d0d1453dcfc82d0548a084847ac9f583d94b921bc94acca68001801b"
   end
 
   keg_only :shadowed_by_macos, "macOS provides BSD libedit"
