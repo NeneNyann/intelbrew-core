@@ -21,8 +21,8 @@ class Libimobiledevice < Formula
   end
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libimobiledevice-1.4.0_3-b851c04729e569e9376cf303b"
-    sha256 cellar: :any, sequoia: "0a0e03b906a8b3c87dc539ade1819d11fd189cc9d7f2671c898317ffc38d7f42"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libimobiledevice-1.4.0_3-b6feed1c47274584c90eb2c0b"
+    sha256 cellar: :any, sequoia: "10bd974bcddccb39cf7c74ce2d6caedcd8fdd8360f0be5714988ce5920df34dc"
   end
 
   depends_on "autoconf" => :build
