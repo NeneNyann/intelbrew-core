@@ -18,8 +18,8 @@ class Sqlite < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/sqlite-3.55.0-b4556f6a3ce5a9e06696848d1"
-    sha256 cellar: :any, sequoia: "cb5ca82867fb0cf8cfffb10156cb58e108f897751270cd0b172a03e9b2e10c64"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/sqlite-3.55.0-b39d435978f3c7ffd48dfc4c2"
+    sha256 cellar: :any, sequoia: "8bf2db0f80407a4b04e125173d3e6f4e0109430590e3adc91638219dbb80ec81"
   end
 
   keg_only :provided_by_macos
