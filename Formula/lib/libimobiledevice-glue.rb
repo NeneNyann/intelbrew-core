@@ -8,12 +8,8 @@ class LibimobiledeviceGlue < Formula
   head "https://github.com/libimobiledevice/libimobiledevice-glue.git", branch: "master"
 
   bottle do
-    manifest_sha256 "d2849e83a9b13ad92162157669fbf9333e23d76bd84756fa5029e0b2f364b73a"
-    sha256 cellar: :any, arm64_golden_gate: "0af6c04a3487181833e5abbe9f07d41d1fbcedc8cdb164bae2060752667a003c"
-    sha256 cellar: :any, arm64_tahoe:       "722e52d8cab17f72272c7cec533ad2fe73b45770112ffdc4170dc538d12b4b92"
-    sha256 cellar: :any, arm64_sequoia:     "e887ee00853a776716df0ac65ec97e2e8a63a3c29e245bd86210f960694c29f2"
-    sha256 cellar: :any, arm64_linux:       "e25956604bcef4556bc81eb49c7c3b9f644ca0fbb2e7483722bdca5a454b4a1f"
-    sha256 cellar: :any, x86_64_linux:      "54404455520b5d4fff44e094cae7c1eb14454985fb3a586af8105309c79ace84"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/libimobiledevice-glue-1.4.0-b94efab7ca9693757e9a2fe74"
+    sha256 cellar: :any, sequoia: "22e002199f50078d69d16f07342c980267c5f168750a6fa6d5baf598ecd6733d"
   end
 
   depends_on "autoconf" => :build
