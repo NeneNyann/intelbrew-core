@@ -13,12 +13,8 @@ class Tmux < Formula
   end
 
   bottle do
-    manifest_sha256 "5785930ac493fffb5baea82ba823be48a208e751c5827f165d555018dc5be1b2"
-    sha256 cellar: :any, arm64_golden_gate: "0194ae20398865b7d91e5344d7feb1f7f9c05e0d69232f9761b47d6f3bf62793"
-    sha256 cellar: :any, arm64_tahoe:       "b9f0857e8023ea2d34de67dcae1f0a48945ecfb69cf8855a392f6b8cdea60b48"
-    sha256 cellar: :any, arm64_sequoia:     "6e6f603edf07247cb5a476e814eb74f525b6a3febc4f6508769cfa2dbc932c7b"
-    sha256 cellar: :any, arm64_linux:       "8acc6866668be6d0668ffd20a78838c0b5182b86edcde618501ae1a0d55adcb7"
-    sha256 cellar: :any, x86_64_linux:      "a78319ca5814c7600115798896a418716a378f3ae9cd17f81986fda086892c9d"
+    root_url "https://github.com/NeneNyann/intelbrew-core/releases/download/tmux-3.8b-bc7e222ff6fa44d180b4955b9"
+    sha256 cellar: :any, sequoia: "d6c2298d41c2ec8273d22ce5828cbde0cc3fa905101fb832d449eb09aaee1858"
   end
 
   head do
